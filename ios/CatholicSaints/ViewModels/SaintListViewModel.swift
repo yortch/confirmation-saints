@@ -72,9 +72,7 @@ final class SaintListViewModel {
     func saints(on date: Date, timeZone: TimeZone) -> [Saint] {
         var calendar = Calendar(identifier: .gregorian)
         calendar.timeZone = timeZone
-        let month = calendar.component(.month, from: date)
-        let day = calendar.component(.day, from: date)
-        let feastDay = String(format: "%02d-%02d", month, day)
+        let feastDay = SaintDateFormatter.feastDayKey(date, calendar: calendar)
         return saints.filter { $0.feastDay == feastDay }
     }
 

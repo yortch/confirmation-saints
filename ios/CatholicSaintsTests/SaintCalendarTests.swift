@@ -1,3 +1,5 @@
+import SwiftUI
+import UIKit
 import XCTest
 @testable import CatholicSaints
 
@@ -32,6 +34,34 @@ final class SaintCalendarTests: XCTestCase {
 
         XCTAssertEqual(viewModel.saints(on: day, timeZone: west).map(\.id), ["leap-day"])
         XCTAssertTrue(viewModel.saints(on: day, timeZone: .gmt).isEmpty)
+    }
+
+    func testSpanishFeastDateCapitalizesOnlyWeekdayAndMonth() throws {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.locale = Locale(identifier: "es")
+        calendar.timeZone = .gmt
+
+        XCTAssertEqual(
+            SaintDateFormatter.feastDate(try date("2026-07-08T12:00:00Z"), calendar: calendar),
+            "Miércoles, 8 de Julio de 2026"
+        )
+    }
+
+    @MainActor
+    func testCompactCalendarFitsSixWeeksIn330Points() throws {
+        var gregorian = Calendar(identifier: .gregorian)
+        gregorian.firstWeekday = 1
+        gregorian.timeZone = .gmt
+        let calendar = FeastDayCalendar(
+            selection: .constant(try date("2026-08-01T12:00:00Z")),
+            calendar: gregorian,
+            feastDays: ["07-12"]
+        )
+        let host = UIHostingController(rootView: calendar)
+        let size = host.sizeThatFits(in: CGSize(width: 350, height: 600))
+
+        XCTAssertGreaterThanOrEqual(size.height, 6 * 44)
+        XCTAssertLessThanOrEqual(size.height, 330)
     }
 
     private func date(_ isoDate: String) throws -> Date {

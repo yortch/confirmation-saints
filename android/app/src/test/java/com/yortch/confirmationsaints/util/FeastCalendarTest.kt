@@ -4,8 +4,10 @@ import com.yortch.confirmationsaints.data.model.Saint
 import com.yortch.confirmationsaints.localization.AppLanguage
 import org.junit.Assert.assertEquals
 import org.junit.Test
-import java.time.Instant
+import java.time.DayOfWeek
 import java.time.LocalDate
+import java.time.YearMonth
+import java.util.Locale
 
 class FeastCalendarTest {
     @Test
@@ -40,13 +42,24 @@ class FeastCalendarTest {
     }
 
     @Test
-    fun `picker round trips UTC midnight on both sides of the epoch`() {
-        for (year in listOf(1940, 2026)) {
-            val date = LocalDate.of(year, 7, 12)
-            val utcMidnight = Instant.parse("$year-07-12T00:00:00Z").toEpochMilli()
-            assertEquals(utcMidnight, date.toPickerMillis())
-            assertEquals(date, pickerDate(utcMidnight))
-        }
+    fun `Spanish selected date capitalizes the weekday and month but not de`() {
+        val date = LocalDate.of(2026, 7, 8)
+
+        assertEquals("Miércoles, 8 de Julio de 2026", feastDateText(date, Locale.forLanguageTag("es")))
+        assertEquals("Wednesday, July 8, 2026", feastDateText(date, Locale.US))
+    }
+
+    @Test
+    fun `month grid uses only needed rows and respects the first weekday`() {
+        val month = YearMonth.of(2026, 2)
+        val sundayWeeks = feastMonthGrid(month, DayOfWeek.SUNDAY)
+        val mondayWeeks = feastMonthGrid(month, DayOfWeek.MONDAY)
+
+        assertEquals(4, sundayWeeks.size)
+        assertEquals(5, mondayWeeks.size)
+        assertEquals(month.atDay(1), sundayWeeks.first().first())
+        assertEquals(month.atDay(1), mondayWeeks.first().last())
+        assertEquals((1..28).map(month::atDay), mondayWeeks.flatten().filterNotNull())
     }
 
     private fun saint(name: String, feastDay: String?): Saint =
