@@ -1,42 +1,59 @@
-[
-  {
-    "persistent_name": "Gandalf",
-    "role": "Lead",
-    "universe": "lord-of-the-rings",
-    "created_at": "2026-04-12T15:47:00Z",
-    "legacy_named": false,
-    "status": "active"
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 1,
+  "generated_at": "2026-12-29T16:35:23.277Z",
+  "agents": {
+    "gandalf": {
+      "persistent_name": "Gandalf",
+      "role": "Lead",
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-12T15:47:00Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Gandalf",
+      "updated_at": "2026-04-12T15:47:00Z"
+    },
+    "frodo": {
+      "persistent_name": "Frodo",
+      "role": "iOS Dev",
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-12T15:47:00Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Frodo",
+      "updated_at": "2026-04-12T15:47:00Z"
+    },
+    "samwise": {
+      "persistent_name": "Samwise",
+      "role": "Data/Backend",
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-12T15:47:00Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Samwise",
+      "updated_at": "2026-04-12T15:47:00Z"
+    },
+    "legolas": {
+      "persistent_name": "Legolas",
+      "role": "Tester",
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-12T15:47:00Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Legolas",
+      "updated_at": "2026-04-12T15:47:00Z"
+    },
+    "aragorn": {
+      "persistent_name": "Aragorn",
+      "role": "Android Dev",
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-21T17:33:00Z",
+      "legacy_named": false,
+      "status": "active",
+      "display_name": "Aragorn",
+      "updated_at": "2026-04-21T17:33:00Z"
+    }
   },
-  {
-    "persistent_name": "Frodo",
-    "role": "iOS Dev",
-    "universe": "lord-of-the-rings",
-    "created_at": "2026-04-12T15:47:00Z",
-    "legacy_named": false,
-    "status": "active"
-  },
-  {
-    "persistent_name": "Samwise",
-    "role": "Data/Backend",
-    "universe": "lord-of-the-rings",
-    "created_at": "2026-04-12T15:47:00Z",
-    "legacy_named": false,
-    "status": "active"
-  },
-  {
-    "persistent_name": "Legolas",
-    "role": "Tester",
-    "universe": "lord-of-the-rings",
-    "created_at": "2026-04-12T15:47:00Z",
-    "legacy_named": false,
-    "status": "active"
-  },
-  {
-    "persistent_name": "Aragorn",
-    "role": "Android Dev",
-    "universe": "lord-of-the-rings",
-    "created_at": "2026-04-21T17:33:00Z",
-    "legacy_named": false,
-    "status": "active"
-  }
-]
+  "transaction_id": "603cd9bc-131e-430a-a42d-0d7aae24d3b4"
+}

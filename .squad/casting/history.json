@@ -1,14 +1,22 @@
-[
-  {
-    "assignment_id": "init-2026-04-12",
-    "universe": "lord-of-the-rings",
-    "timestamp": "2026-04-12T15:47:00Z",
-    "agents": {
-      "Gandalf": "Lead",
-      "Frodo": "iOS Dev",
-      "Samwise": "Data/Backend",
-      "Legolas": "Tester"
-    },
-    "reason": "Initial team casting for confirmation-saints iOS app"
-  }
-]
+{
+  "assignment_cast_snapshots": {
+    "init-2026-04-12": {
+      "agents": [
+        "gandalf",
+        "frodo",
+        "samwise",
+        "legolas"
+      ],
+      "universe": "lord-of-the-rings",
+      "created_at": "2026-04-12T15:47:00Z"
+    }
+  },
+  "universe_usage_history": [
+    {
+      "universe": "lord-of-the-rings",
+      "used_at": "2026-04-12T15:47:00Z"
+    }
+  ],
+  "transaction_id": "603cd9bc-131e-430a-a42d-0d7aae24d3b4",
+  "registry_revision": 1
+}

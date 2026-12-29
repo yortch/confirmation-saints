@@ -1,0 +1,22 @@
+{
+  "assignment_cast_snapshots": {
+    "init-2026-04-12": {
+      "universe": "lord-of-the-rings",
+      "timestamp": "2026-04-12T15:47:00Z",
+      "agents": {
+        "gandalf": "Gandalf",
+        "frodo": "Frodo",
+        "samwise": "Samwise",
+        "legolas": "Legolas"
+      },
+      "reason": "Initial team casting for confirmation-saints iOS app"
+    }
+  },
+  "universe_usage_history": [
+    {
+      "universe": "lord-of-the-rings",
+      "used_at": "2026-04-12T15:47:00Z",
+      "assignment_id": "init-2026-04-12"
+    }
+  ]
+}
