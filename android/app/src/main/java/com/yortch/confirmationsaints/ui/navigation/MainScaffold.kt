@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Book
+import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Settings
@@ -34,6 +35,7 @@ import com.yortch.confirmationsaints.localization.AppStrings
 import com.yortch.confirmationsaints.localization.LocalAppLanguage
 import com.yortch.confirmationsaints.viewmodel.SaintListViewModel
 import com.yortch.confirmationsaints.ui.screens.about.AboutConfirmationScreen
+import com.yortch.confirmationsaints.ui.screens.calendar.FeastCalendarScreen
 import com.yortch.confirmationsaints.ui.screens.categories.CategoryBrowseScreen
 import com.yortch.confirmationsaints.ui.screens.categories.CategorySaintsScreen
 import com.yortch.confirmationsaints.ui.screens.saints.SaintDetailScreen
@@ -41,7 +43,7 @@ import com.yortch.confirmationsaints.ui.screens.saints.SaintListScreen
 import com.yortch.confirmationsaints.ui.screens.settings.SettingsScreen
 
 /**
- * Top-level navigation scaffold — 4-tab bottom nav + per-tab back stack +
+ * Top-level navigation scaffold — bottom nav + per-tab back stack +
  * detail pushes. The nested-per-tab approach matches iOS `TabView` +
  * `NavigationStack` semantics.
  */
@@ -59,6 +61,7 @@ fun MainScaffold(
         TabItem(Screen.About, Icons.Default.Book, AppStrings.localized("About", language)),
         TabItem(Screen.Explore, Icons.Default.Explore, AppStrings.localized("Explore", language)),
         TabItem(Screen.Saints, Icons.Default.Groups, AppStrings.localized("Saints", language)),
+        TabItem(Screen.Calendar, Icons.Default.DateRange, AppStrings.localized("Calendar", language)),
         TabItem(Screen.Settings, Icons.Default.Settings, AppStrings.localized("Settings", language)),
     )
 
@@ -147,6 +150,18 @@ fun MainScaffold(
                 }
             }
 
+            navigation<Screen.Calendar>(startDestination = Screen.CalendarHome) {
+                composable<Screen.CalendarHome> {
+                    FeastCalendarScreen(
+                        onSaintClick = { id -> navController.navigate(Screen.SaintDetail(id)) },
+                    )
+                }
+                composable<Screen.SaintDetail> { entry ->
+                    val route = entry.toRoute<Screen.SaintDetail>()
+                    SaintDetailScreen(saintId = route.saintId)
+                }
+            }
+
             // Settings tab.
             navigation<Screen.Settings>(startDestination = Screen.SettingsHome) {
                 composable<Screen.SettingsHome> {
@@ -170,6 +185,7 @@ private fun resolveTitle(
         currentRoute.endsWith("AboutHome") -> AppStrings.localized("About Confirmation", language)
         currentRoute.endsWith("ExploreHome") -> AppStrings.localized("Explore", language)
         currentRoute.endsWith("SaintsHome") -> AppStrings.localized("Saints", language)
+        currentRoute.endsWith("CalendarHome") -> AppStrings.localized("Calendar", language)
         currentRoute.endsWith("SettingsHome") -> AppStrings.localized("Settings", language)
         currentRoute.contains("SaintDetail") -> {
             val saintId = runCatching {

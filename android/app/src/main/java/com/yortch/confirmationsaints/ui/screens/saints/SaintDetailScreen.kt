@@ -165,11 +165,13 @@ private fun HeaderSection(saint: Saint) {
                 textAlign = TextAlign.Center,
             )
         }
-        Text(
-            DateFormatting.formatFeastDay(saint.feastDay, language),
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+        saint.feastDay?.takeIf { it.isNotBlank() }?.let { feastDay ->
+            Text(
+                DateFormatting.formatFeastDay(feastDay, language),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
 
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             saint.country?.let { IconText(Icons.Default.Public, it) }

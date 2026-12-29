@@ -164,6 +164,17 @@
         }
       }
     },
+    "Calendar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calendario"
+          }
+        }
+      }
+    },
     "Canonized" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -307,6 +318,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Explora Santos a Tu Manera"
+          }
+        }
+      }
+    },
+    "Feast Date" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fecha de la fiesta"
           }
         }
       }
@@ -461,6 +483,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No se encontraron santos"
+          }
+        }
+      }
+    },
+    "No saints have a feast day on this date." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay santos con fiesta en esta fecha."
           }
         }
       }
@@ -714,6 +747,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Comprende la Tradición"
+          }
+        }
+      }
+    },
+    "Unknown Feast Day" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fecha de la fiesta desconocida"
           }
         }
       }

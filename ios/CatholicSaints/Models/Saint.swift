@@ -5,7 +5,7 @@ import Foundation
 struct Saint: Codable, Identifiable, Hashable, Sendable {
     let id: String
     let name: String
-    let feastDay: String
+    let feastDay: String?
     let birthDate: String?
     let deathDate: String?
     let canonizationDate: String?
@@ -32,6 +32,9 @@ struct Saint: Codable, Identifiable, Hashable, Sendable {
     }
 
     func formattedFeastDay(language: String) -> String {
+        guard let feastDay, !feastDay.isEmpty else {
+            return AppStrings.localized("Unknown Feast Day", language: language)
+        }
         let parts = feastDay.split(separator: "-")
         guard parts.count == 2,
               let month = Int(parts[0]),

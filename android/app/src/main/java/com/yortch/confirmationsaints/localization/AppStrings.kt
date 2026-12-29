@@ -21,6 +21,7 @@ object AppStrings {
         "About Confirmation" to "Sobre la Confirmación",
         "Explore" to "Explorar",
         "Saints" to "Santos",
+        "Calendar" to "Calendario",
         "Settings" to "Ajustes",
 
         // Info / metadata
@@ -53,6 +54,10 @@ object AppStrings {
         "Name, interest, country..." to "Nombre, interés, país...",
         "No Saints Found" to "No se encontraron santos",
         "No saints match this category." to "Ningún santo coincide con esta categoría.",
+        "No saints have a feast day on this date." to "No hay santos que celebren su fiesta en esta fecha.",
+        "Choose a date" to "Elegir una fecha",
+        "Cancel" to "Cancelar",
+        "OK" to "Aceptar",
         "Saints data is loading..." to "Los datos de los santos se están cargando...",
         "Content Loading..." to "Cargando contenido...",
         "Clear All" to "Limpiar todo",

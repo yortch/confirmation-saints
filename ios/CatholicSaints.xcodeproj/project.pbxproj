@@ -10,6 +10,7 @@
 		010B88371774552A6FC3AD9D /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD85954F1A379AC6AF7DD5C3 /* WelcomeView.swift */; };
 		0B20FD4952118945459963EE /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C04073373FE802FDEF4F421 /* DateFormatting.swift */; };
 		1C7569DC6A4E8A788201CAD0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4E34B3B2B01D51EE384ADB47 /* Assets.xcassets */; };
+		28E9AF598034A5457A9005AA /* SaintCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1317E66DAE047D29CA1A3CE4 /* SaintCalendarView.swift */; };
 		2D44E71A9D0627D2F9518348 /* CatholicSaintsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C2C717D5A1AD4A511CBB642 /* CatholicSaintsApp.swift */; };
 		2EBF4F859EC8BD398A9B7A60 /* AppStoreReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA27911B60D2D9EDC9256E9 /* AppStoreReview.swift */; };
 		3E491F7519158286C8E0916D /* LocalizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2B99D481CDCBAAEF2F6FFDB /* LocalizationService.swift */; };
@@ -21,6 +22,7 @@
 		622D34BD6D287DBECDEFA1FB /* AppStoreReviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208447145A5D46F3B139544D /* AppStoreReviewTests.swift */; };
 		64C3487E8B3E8EAA2CDFB34E /* SharedContent in Resources */ = {isa = PBXBuildFile; fileRef = 16A1A8F4DFE542E75C1AC9CF /* SharedContent */; };
 		64E9F8E2D98FD3088A83A0D0 /* SaintListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73AD551ABCE820B6F50CF128 /* SaintListView.swift */; };
+		7829908F357514B185809410 /* SaintCalendarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FF71E00C2DB7B2584FF0032 /* SaintCalendarTests.swift */; };
 		7C408C5CA855F805838E489E /* FilterChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D69E312BA07C5AA35FDC0EC /* FilterChip.swift */; };
 		86F702FB839AFBA3FF3E5953 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B26203F29FDC228AE96247C0 /* SettingsView.swift */; };
 		8820C0B58F222189906F1A77 /* SettingsRateReviewContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBBDDC575A7C46CCDB0DDCB0 /* SettingsRateReviewContractTests.swift */; };
@@ -46,12 +48,14 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		1317E66DAE047D29CA1A3CE4 /* SaintCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaintCalendarView.swift; sourceTree = "<group>"; };
 		16A1A8F4DFE542E75C1AC9CF /* SharedContent */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SharedContent; path = ../SharedContent; sourceTree = SOURCE_ROOT; };
 		19B4E7840FFCADCF80FA404B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		208447145A5D46F3B139544D /* AppStoreReviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreReviewTests.swift; sourceTree = "<group>"; };
 		2EF0AC5EC99B857DA2B1C579 /* SaintImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaintImageView.swift; sourceTree = "<group>"; };
 		37C608F9AD7213097AC2C327 /* CatholicSaintsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CatholicSaintsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3C04073373FE802FDEF4F421 /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		3FF71E00C2DB7B2584FF0032 /* SaintCalendarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaintCalendarTests.swift; sourceTree = "<group>"; };
 		4527737B0DA95D44D64DC7C0 /* String+Diacritics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Diacritics.swift"; sourceTree = "<group>"; };
 		4AA27911B60D2D9EDC9256E9 /* AppStoreReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreReview.swift; sourceTree = "<group>"; };
 		4D69E312BA07C5AA35FDC0EC /* FilterChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChip.swift; sourceTree = "<group>"; };
@@ -113,6 +117,7 @@
 			isa = PBXGroup;
 			children = (
 				208447145A5D46F3B139544D /* AppStoreReviewTests.swift */,
+				3FF71E00C2DB7B2584FF0032 /* SaintCalendarTests.swift */,
 				CBBDDC575A7C46CCDB0DDCB0 /* SettingsRateReviewContractTests.swift */,
 			);
 			path = CatholicSaintsTests;
@@ -129,6 +134,7 @@
 		7B90363B8766DF0C2A2A1220 /* Saints */ = {
 			isa = PBXGroup;
 			children = (
+				1317E66DAE047D29CA1A3CE4 /* SaintCalendarView.swift */,
 				861EC0C2524D955A969A7A78 /* SaintDetailView.swift */,
 				2EF0AC5EC99B857DA2B1C579 /* SaintImageView.swift */,
 				73AD551ABCE820B6F50CF128 /* SaintListView.swift */,
@@ -340,6 +346,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				622D34BD6D287DBECDEFA1FB /* AppStoreReviewTests.swift in Sources */,
+				7829908F357514B185809410 /* SaintCalendarTests.swift in Sources */,
 				8820C0B58F222189906F1A77 /* SettingsRateReviewContractTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -358,6 +365,7 @@
 				7C408C5CA855F805838E489E /* FilterChip.swift in Sources */,
 				3E491F7519158286C8E0916D /* LocalizationService.swift in Sources */,
 				4BC6F4D8B59D757D49C0BB5D /* Saint.swift in Sources */,
+				28E9AF598034A5457A9005AA /* SaintCalendarView.swift in Sources */,
 				D578D46AFBC12DC014414EE6 /* SaintDataService.swift in Sources */,
 				FAB4251226D74D156120E1DB /* SaintDetailView.swift in Sources */,
 				52ABB051BF7DBC70491310C2 /* SaintImageView.swift in Sources */,

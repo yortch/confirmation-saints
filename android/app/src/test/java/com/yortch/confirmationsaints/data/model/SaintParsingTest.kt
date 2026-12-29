@@ -61,10 +61,11 @@ class SaintParsingTest {
     @Test fun `tolerates missing optional fields`() {
         val payload = """
             {"version":"1.0","language":"en","lastUpdated":"2025-01-01",
-             "saints":[{"id":"x","name":"X","feastDay":"01-01","biography":"b"}]}
+             "saints":[{"id":"x","name":"X","biography":"b"}]}
         """.trimIndent()
         val file = json.decodeFromString(SaintsFile.serializer(), payload)
         val saint = file.saints.single()
+        assertEquals(null, saint.feastDay)
         assertEquals(emptyList<String>(), saint.patronOf)
         assertEquals(emptyList<String>(), saint.tags)
         assertEquals(null, saint.image)
