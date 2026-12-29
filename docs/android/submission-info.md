@@ -11,6 +11,8 @@ Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API
 - New **Calendar** tab: browse month by month and see which saints celebrate their feast on any date.
 - Days with a saint's feast are marked with a small dot; tap a date to see those saints directly below the compact calendar.
 - Spanish dates now capitalize the weekday and month (for example, "Miércoles, 8 de Julio de 2026").
+- 32 new bilingual saint profiles, bringing the library to 150 saints — including St. Nicholas, St. Francis Xavier, St. Bernadette, St. Vincent de Paul, St. Jerome, St. Francis de Sales, St. Damien of Molokai, St. Junípero Serra, St. John Vianney, St. Rita of Cascia, St. Martha, St. Valentine, St. Toribio Romo, St. Turibius of Mogrovejo, Bl. Zeferino Namuncurá, and Bl. Fulton Sheen.
+- New **Oceania** region in Explore, and saints from North and South America now appear under **Americas**.
 
 ### Google Play Release Notes (English)
 
@@ -18,6 +20,8 @@ Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API
 • New Calendar tab: find saints by feast day.
 • Dots mark dates that have a saint's feast — tap a date to see who is celebrated.
 • Improved Spanish date formatting.
+• 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
+• New Oceania region in Explore.
 ```
 
 ---

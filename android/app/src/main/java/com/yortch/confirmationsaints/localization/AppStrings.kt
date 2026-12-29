@@ -98,6 +98,7 @@ object AppStrings {
         "Africa" to "África",
         "Asia" to "Asia",
         "Middle East" to "Medio Oriente",
+        "Oceania" to "Oceanía",
 
         // Onboarding
         "Onboarding" to "Bienvenida",

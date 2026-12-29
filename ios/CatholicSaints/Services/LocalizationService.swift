@@ -81,6 +81,7 @@ struct AppStrings {
             "Africa": "África",
             "Asia": "Asia",
             "Middle East": "Medio Oriente",
+            "Oceania": "Oceanía",
             // Life state display values
             "married": "casado",
             "religious": "religioso",
