@@ -42,3 +42,4 @@ android/app/src/main/assets/confirmation-info-*.json
 android/app/src/main/assets/images/
 android/.kotlin/
 .squad/.cache/
+.squad/backend/
