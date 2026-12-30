@@ -198,7 +198,7 @@ private fun FilterChipsRow(
         }
 
         // Region chips — canonical ids are lowercase (viewmodel filters case-insensitively).
-        listOf("Europe", "Americas", "Africa", "Asia", "Middle East").forEach { region ->
+        listOf("Europe", "Americas", "Africa", "Asia", "Middle East", "Oceania").forEach { region ->
             val key = region.lowercase()
             AppFilterChip(
                 label = AppStrings.localized(region, language),

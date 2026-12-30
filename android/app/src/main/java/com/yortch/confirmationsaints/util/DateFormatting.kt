@@ -2,6 +2,9 @@ package com.yortch.confirmationsaints.util
 
 import com.yortch.confirmationsaints.localization.AppLanguage
 import java.text.SimpleDateFormat
+import java.time.DateTimeException
+import java.time.MonthDay
+import java.time.format.DateTimeFormatter
 import java.util.Calendar
 import java.util.Locale
 
@@ -14,13 +17,12 @@ object DateFormatting {
         if (parts.size != 2) return feastDay
         val month = parts[0].toIntOrNull() ?: return feastDay
         val day = parts[1].toIntOrNull() ?: return feastDay
-        val locale = language.locale
-        val calendar = Calendar.getInstance(locale).apply {
-            set(Calendar.MONTH, month - 1)
-            set(Calendar.DAY_OF_MONTH, day)
-        }
         val pattern = if (language == AppLanguage.ES) "d 'de' MMMM" else "MMMM d"
-        return SimpleDateFormat(pattern, locale).format(calendar.time)
+        return try {
+            MonthDay.of(month, day).format(DateTimeFormatter.ofPattern(pattern, language.locale))
+        } catch (_: DateTimeException) {
+            feastDay
+        }
     }
 
     /** Formats an ISO date ("1873-01-02") as a readable year / month-year string. */

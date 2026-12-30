@@ -2,7 +2,24 @@
 
 Estas notas son solo para el lanzamiento de iOS/App Store. Las notas de Android/Google Play se gestionan por separado en `docs/android/submission-info.md` porque las correcciones específicas de cada plataforma pueden ser diferentes.
 
-## Novedades en iOS versión 1.1.1
+## Novedades en iOS versión 1.2.0
+
+- Nueva pestaña **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
+- Los días con la fiesta de un santo se marcan con un pequeño punto; toca una fecha para ver esos santos justo debajo del calendario compacto.
+- Las fechas en español ahora muestran el día de la semana y el mes con mayúscula inicial (por ejemplo, "Miércoles, 8 de Julio de 2026").
+- 32 nuevos perfiles bilingües de santos, ampliando la biblioteca a 150 — entre ellos san Nicolás, san Francisco Javier, santa Bernardita, san Vicente de Paúl, san Jerónimo, san Francisco de Sales, san Damián de Molokai, san Junípero Serra, san Juan María Vianney, santa Rita de Casia, santa Marta, san Valentín, santo Toribio Romo, santo Toribio de Mogrovejo, el beato Ceferino Namuncurá y el beato Fulton Sheen.
+- Nueva región **Oceanía** en Explorar, y los santos de Norteamérica y Sudamérica ahora aparecen en **Américas**.
+
+### Notas de la versión para App Store Connect (español)
+
+```
+• Nueva pestaña Calendario: encuentra santos por su día de fiesta.
+• 32 nuevos santos — ahora 150 en total, entre ellos san Nicolás, santa Bernardita, san Juan María Vianney, santa Rita y el beato Fulton Sheen.
+```
+
+---
+
+## Novedades en iOS versión 1.1.1 (versión anterior — build 16)
 
 - Se agregó una acción de **Calificar y Reseñar** en Configuración (entre "Información de la app" y "Introducción") que abre directamente la página de reseñas de la App Store, para que puedas calificar la app sin salir de Configuración.
 - Se corrigió el perfil de santa María Troncatti: la atribución de su retrato ahora acredita correctamente el logotipo oficial de canonización de las FMA (Hijas de María Auxiliadora) y su uso autorizado, corrigiendo un error de etiquetado de la versión anterior.
@@ -168,12 +185,12 @@ https://yortch.github.io/confirmation-saints/privacy-policy.html
 
 ### Versión
 ```
-1.1.1
+1.2.0
 ```
 
 ### Build
 ```
-15
+17
 ```
 
 ### Bundle ID

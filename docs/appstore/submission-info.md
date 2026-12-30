@@ -2,7 +2,24 @@
 
 These notes are for the iOS/App Store release only. Android/Google Play notes are tracked separately in `docs/android/submission-info.md` because platform-specific fixes may differ.
 
-## What's New in iOS Version 1.1.1
+## What's New in iOS Version 1.2.0
+
+- New **Calendar** tab: browse month by month and see which saints celebrate their feast on any date.
+- Days with a saint's feast are marked with a small dot; tap a date to see those saints directly below the compact calendar.
+- Spanish dates now capitalize the weekday and month (for example, "Miércoles, 8 de Julio de 2026").
+- 32 new bilingual saint profiles, bringing the library to 150 saints — including St. Nicholas, St. Francis Xavier, St. Bernadette, St. Vincent de Paul, St. Jerome, St. Francis de Sales, St. Damien of Molokai, St. Junípero Serra, St. John Vianney, St. Rita of Cascia, St. Martha, St. Valentine, St. Toribio Romo, St. Turibius of Mogrovejo, Bl. Zeferino Namuncurá, and Bl. Fulton Sheen.
+- New **Oceania** region in Explore, and saints from North and South America now appear under **Americas**.
+
+### App Store Connect Release Notes (English)
+
+```
+• New Calendar tab: find saints by feast day.
+• 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
+```
+
+---
+
+## What's New in iOS Version 1.1.1 (previous release — build 16)
 
 - Added a **Rate & Review** action in Settings (between "App Info" and "Onboarding") that opens the App Store review page directly, so you can rate the app without leaving Settings.
 - Corrected St. María Troncatti's profile: her portrait attribution now correctly credits the official FMA (Salesian Sisters) canonization logo and its authorized use, fixing a labeling issue from the prior release.
@@ -168,12 +185,12 @@ https://yortch.github.io/confirmation-saints/privacy-policy.html
 
 ### Version
 ```
-1.1.1
+1.2.0
 ```
 
 ### Build
 ```
-15
+17
 ```
 
 ### Bundle ID

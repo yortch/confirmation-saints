@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "language": "es",
-  "lastUpdated": "2026-08-30",
+  "lastUpdated": "2026-12-29",
   "saints": [
     {
       "id": "therese-of-lisieux",
@@ -5423,7 +5423,7 @@
       "deathDate": "1942-07-09",
       "canonizationDate": "2002-05-19",
       "country": "Brasil",
-      "region": "South America",
+      "region": "Americas",
       "gender": "female",
       "lifeState": "religious",
       "ageCategory": "adult",
@@ -6323,7 +6323,7 @@
       "deathDate": "1955-03-03",
       "canonizationDate": "2000-10-01",
       "country": "Estados Unidos",
-      "region": "North America",
+      "region": "Americas",
       "gender": "female",
       "lifeState": "religious",
       "ageCategory": "adult",
@@ -6503,7 +6503,7 @@
       "deathDate": "1927-11-23",
       "canonizationDate": null,
       "country": "México",
-      "region": "North America",
+      "region": "Americas",
       "gender": "male",
       "lifeState": "martyr",
       "ageCategory": "adult",
@@ -7736,6 +7736,2314 @@
         {
           "name": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Stanley_Rother"
+        }
+      ]
+    },
+    {
+      "id": "nicholas-of-myra",
+      "name": "San Nicolás de Bari",
+      "feastDay": "12-06",
+      "birthDate": "0270-01-01",
+      "deathDate": "0343-12-06",
+      "canonizationDate": null,
+      "country": "Licia (actual Turquía)",
+      "region": "Middle East",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "children",
+        "seafarers",
+        "merchants",
+        "students",
+        "Greece",
+        "Russia"
+      ],
+      "displayPatronOf": [
+        "niños",
+        "navegantes",
+        "comerciantes",
+        "estudiantes",
+        "Grecia",
+        "Rusia"
+      ],
+      "tags": [
+        "bishop",
+        "early-church",
+        "miracle worker",
+        "charitable",
+        "protector"
+      ],
+      "displayTags": [
+        "obispo",
+        "Iglesia primitiva",
+        "taumaturgo",
+        "caritativo",
+        "protector"
+      ],
+      "affinities": [
+        "charity",
+        "compassion",
+        "helping others",
+        "service",
+        "faith"
+      ],
+      "displayAffinities": [
+        "caridad",
+        "compasión",
+        "ayudar a otros",
+        "servicio",
+        "fe"
+      ],
+      "quote": null,
+      "biography": "Nicolás nació a finales del siglo III en Patara, una ciudad portuaria de Licia, en la costa sur de lo que hoy es Turquía. Según la tradición, sus padres, cristianos y adinerados, murieron cuando él todavía era joven, y Nicolás decidió usar su herencia para ayudar a los pobres en lugar de quedársela. Más tarde fue obispo de la cercana ciudad de Mira, donde se le recordó como un pastor generoso y valiente con su pueblo.\n\nLa historia más conocida sobre él cuenta que un padre pobre no podía pagar la dote de sus tres hijas y estaba a punto de perderlas en una vida de miseria. Nicolás arrojó en secreto bolsas de oro por la ventana de la familia durante la noche para que las jóvenes pudieran casarse, y lo hizo en silencio, sin buscar agradecimiento. Otras tradiciones cuentan que defendió a tres inocentes de una ejecución injusta, que salvó a unos marineros en medio de una tormenta y que consiguió trigo para su ciudad durante una hambruna. Tradiciones posteriores también lo sitúan entre los obispos que defendieron la verdadera divinidad de Cristo en la época del Concilio de Nicea.\n\nNicolás murió en Mira hacia el año 343, un 6 de diciembre. La devoción a él se extendió por todo el Oriente y el Occidente cristianos, y en 1087 sus reliquias fueron trasladadas a Bari, Italia, donde todavía se veneran. Su costumbre de dar regalos en secreto inspiró innumerables tradiciones navideñas, incluida, siglos después, la figura de 'Santa Claus'. Detrás de la leyenda hay un obispo real cuya fe se desbordaba en una generosidad práctica y escondida.",
+      "whyConfirmationSaint": "San Nicolás es la prueba de que la historia real es mejor que la caricatura. Mucho antes de que 'Santa' significara listas de compras, un obispo metía oro a escondidas por la ventana de una familia pobre para que nadie supiera quién la había ayudado. Nos muestra que la mejor generosidad no necesita 'likes', reconocimiento ni público.\n\nEs un gran patrono para quien disfruta dar regalos, hacer voluntariado o defender a quienes son tratados injustamente, y también para los estudiantes, ya que desde hace siglos es patrono de los jóvenes y de los niños en edad escolar. Elegir a san Nicolás es un recordatorio de que tu fe debe notarse en lo que haces con lo que tienes.",
+      "image": {
+        "filename": "nicholas-of-myra.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/11063b.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saint_Nicholas"
+        }
+      ]
+    },
+    {
+      "id": "francis-xavier",
+      "name": "San Francisco Javier",
+      "feastDay": "12-03",
+      "birthDate": "1506-04-07",
+      "deathDate": "1552-12-03",
+      "canonizationDate": "1622-03-12",
+      "country": "España",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "missionaries",
+        "India",
+        "Japan"
+      ],
+      "displayPatronOf": [
+        "misioneros",
+        "India",
+        "Japón"
+      ],
+      "tags": [
+        "missionary",
+        "priest",
+        "Jesuit",
+        "founder",
+        "Spanish",
+        "zealous"
+      ],
+      "displayTags": [
+        "misionero",
+        "sacerdote",
+        "jesuita",
+        "fundador",
+        "español",
+        "celoso"
+      ],
+      "affinities": [
+        "adventure",
+        "travel",
+        "languages",
+        "sports",
+        "leadership",
+        "prayer"
+      ],
+      "displayAffinities": [
+        "aventura",
+        "viajes",
+        "idiomas",
+        "deportes",
+        "liderazgo",
+        "oración"
+      ],
+      "quote": "Muchísima gente de estos lugares no se hace cristiana por una sola razón: porque no hay quien los haga cristianos.",
+      "biography": "Francisco de Jasso y Javier nació el 7 de abril de 1506 en el castillo familiar de Javier, en el Reino de Navarra, al norte de España. Fue un estudiante y deportista talentoso, y se fue a la Universidad de París con la idea de hacerse un nombre y tener una carrera cómoda en la Iglesia. Allí compartió habitación con Pedro Fabro y conoció a Ignacio de Loyola, un antiguo soldado mayor que él que le repetía una pregunta del Evangelio: '¿De qué le sirve al hombre ganar el mundo entero si pierde su alma?'. Con el tiempo, Francisco entregó su vida por completo a Cristo.\n\nEn 1534 fue uno de los primeros siete compañeros que hicieron votos juntos en Montmartre, formando el núcleo de lo que sería la Compañía de Jesús (los jesuitas). En 1541 zarpó hacia Asia como misionero a petición del rey de Portugal. Durante los once años siguientes recorrió decenas de miles de kilómetros en barco y a pie —a Goa y las costas del sur de la India, a Malaca, las Molucas y Japón—, enseñando a niños y adultos, cuidando a los enfermos y bautizando a muchos miles de personas. A menudo trabajaba con intérpretes y memorizaba oraciones en las lenguas locales para poder enseñar la fe.\n\nFrancisco anhelaba llevar el Evangelio a China, que entonces estaba cerrada a los extranjeros. Llegó a la isla de Shangchuan, frente a la costa china, pero enfermó de fiebre mientras esperaba un barco que lo llevara al continente. Murió allí el 3 de diciembre de 1552, a los cuarenta y seis años. Fue canonizado junto con san Ignacio de Loyola el 12 de marzo de 1622 y, junto con santa Teresita de Lisieux, es venerado como patrono de las misiones.",
+      "whyConfirmationSaint": "San Francisco Javier empezó queriendo lo que muchos queremos: éxito, buena reputación y un futuro cómodo. Un amigo que no dejaba de hacerle preguntas difíciles lo cambió todo, y aquel estudiante ambicioso se convirtió en uno de los más grandes misioneros de la historia, cruzando océanos para compartir a Jesús con personas que nunca habían oído hablar de Él.\n\nEs un patrono perfecto para los aventureros, los viajeros, los deportistas y cualquiera que esté aprendiendo otro idioma. También nos recuerda lo mucho que importan los buenos amigos: el amigo correcto puede orientarte hacia la vida para la que Dios te creó. Si sientes inquietud por algo más grande que tú, san Francisco Javier te entiende.",
+      "image": {
+        "filename": "francis-xavier.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/06233b.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_Xavier"
+        }
+      ]
+    },
+    {
+      "id": "stephen-protomartyr",
+      "name": "San Esteban",
+      "feastDay": "12-26",
+      "birthDate": "0005-01-01",
+      "deathDate": "0034-01-01",
+      "canonizationDate": null,
+      "country": "Israel",
+      "region": "Middle East",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "deacons",
+        "altar servers"
+      ],
+      "displayPatronOf": [
+        "diáconos",
+        "monaguillos"
+      ],
+      "tags": [
+        "martyr",
+        "deacon",
+        "early-church",
+        "biblical",
+        "forgiveness"
+      ],
+      "displayTags": [
+        "mártir",
+        "diácono",
+        "Iglesia primitiva",
+        "bíblico",
+        "perdón"
+      ],
+      "affinities": [
+        "courage",
+        "forgiveness",
+        "speaking out",
+        "service",
+        "faith"
+      ],
+      "displayAffinities": [
+        "valentía",
+        "perdón",
+        "defensa de la verdad",
+        "servicio",
+        "fe"
+      ],
+      "quote": "Señor, no les tomes en cuenta este pecado.",
+      "biography": "Todo lo que sabemos de san Esteban proviene de los Hechos de los Apóstoles (capítulos 6–7). En los primeros años de la Iglesia en Jerusalén, los creyentes de lengua griega se quejaban de que sus viudas eran desatendidas en la distribución diaria de alimentos. Los apóstoles pidieron a la comunidad que eligiera a siete hombres 'llenos de Espíritu y de sabiduría' para encargarse de este servicio, y Esteban —descrito como 'hombre lleno de fe y del Espíritu Santo'— fue el primero en ser nombrado. Él y sus compañeros son recordados como los primeros diáconos de la Iglesia.\n\nEsteban hizo mucho más que servir las mesas. Los Hechos dicen que estaba 'lleno de gracia y de poder' y que realizaba grandes signos en medio del pueblo, y cuando sus adversarios discutían con él, 'no podían resistir la sabiduría y el espíritu con que hablaba'. Fue llevado ante el Sanedrín con acusaciones falsas, y allí pronunció un discurso largo y valiente en el que repasó la historia de Israel y mostró cómo el pueblo de Dios muchas veces se había resistido a los profetas que Dios le enviaba, y ahora había rechazado a Jesús, el Justo.\n\nQuienes lo escuchaban se enfurecieron. Esteban levantó la mirada y dijo que veía 'los cielos abiertos y al Hijo del hombre de pie a la derecha de Dios'. Lo arrastraron fuera de la ciudad y lo apedrearon, mientras un joven llamado Saulo —el futuro san Pablo— observaba y lo aprobaba. Al morir, Esteban oró: 'Señor Jesús, recibe mi espíritu', y luego, haciendo eco de Jesús en la cruz: 'Señor, no les tomes en cuenta este pecado'. Es venerado como el protomártir, el primer cristiano que murió por Cristo, y la Iglesia celebra su fiesta el 26 de diciembre, el día después de Navidad.",
+      "whyConfirmationSaint": "San Esteban fue elegido para lo que parecía un trabajo detrás de escena —asegurarse de que las viudas recibieran su comida— y resultó ser uno de los testigos más valientes de toda la Biblia. Nos recuerda que servir a los demás y decir la verdad van de la mano, y que el Espíritu Santo da una valentía extraordinaria a personas comunes.\n\nSobre todo, Esteban perdonó a quienes lo estaban matando. Si alguna vez te han lastimado, se han burlado de ti o te han tratado injustamente por tu fe, él te muestra un camino mejor que la venganza. Es un patrono natural para los monaguillos, para quienes piensan en servir a la Iglesia y para todo el que necesite fuerza para perdonar.",
+      "image": {
+        "filename": "stephen-protomartyr.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Acts of the Apostles 6–7 (USCCB)",
+          "url": "https://bible.usccb.org/bible/acts/7"
+        },
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/14286b.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saint_Stephen"
+        }
+      ]
+    },
+    {
+      "id": "john-of-the-cross",
+      "name": "San Juan de la Cruz",
+      "feastDay": "12-14",
+      "birthDate": "1542-06-24",
+      "deathDate": "1591-12-14",
+      "canonizationDate": "1726-12-27",
+      "country": "España",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "poets",
+        "mystics",
+        "contemplative life"
+      ],
+      "displayPatronOf": [
+        "poetas",
+        "místicos",
+        "vida contemplativa"
+      ],
+      "tags": [
+        "Doctor of the Church",
+        "Carmelite",
+        "mystic",
+        "poet",
+        "reformer",
+        "priest"
+      ],
+      "displayTags": [
+        "Doctor de la Iglesia",
+        "carmelita",
+        "místico",
+        "poeta",
+        "reformador",
+        "sacerdote"
+      ],
+      "affinities": [
+        "poetry",
+        "writing",
+        "prayer",
+        "contemplation",
+        "silence",
+        "perseverance"
+      ],
+      "displayAffinities": [
+        "poesía",
+        "escritura",
+        "oración",
+        "contemplación",
+        "silencio",
+        "perseverancia"
+      ],
+      "quote": "A la tarde te examinarán en el amor.",
+      "biography": "Juan de Yepes nació en 1542 en Fontiveros, un pequeño pueblo cerca de Ávila, España. Su padre murió cuando Juan era muy pequeño, y su madre, Catalina, luchaba para alimentar a sus hijos, mudándose de pueblo en pueblo en busca de trabajo. En Medina del Campo, Juan estudió en una escuela para niños pobres, trabajó como ayudante de enfermería en un hospital y luego estudió con los jesuitas. En 1563 ingresó en la Orden del Carmen y, después de estudiar en la Universidad de Salamanca, fue ordenado sacerdote en 1567.\n\nEse mismo año conoció a Teresa de Ávila, que trabajaba para renovar a los carmelitas con una forma de vida más sencilla y orante. Ella invitó al joven fraile —era tan bajito que ella bromeaba diciendo que, con él y otro fraile, tenía 'fraile y medio'— a llevar esta reforma a las comunidades de varones, y en 1568 él ayudó a fundar la primera casa de frailes carmelitas descalzos. No todos recibieron bien la reforma. En 1577 Juan fue secuestrado por miembros de su propia orden que se oponían a ella y encerrado en una celda diminuta y oscura en Toledo durante unos nueve meses. Fue golpeado y humillado, pero en esa prisión compuso algunos de los poemas más bellos de la lengua española antes de escapar en 1578.\n\nJuan llegó a dirigir y acompañar muchas comunidades carmelitas y escribió grandes clásicos espirituales, como Subida del Monte Carmelo, Noche oscura, Cántico espiritual y Llama de amor viva. Enseñó que Dios a veces conduce a las almas a través de la oscuridad y la sequedad para purificar su amor y acercarlas más a Él. Murió en Úbeda el 14 de diciembre de 1591, a los cuarenta y nueve años. Fue canonizado en 1726 y declarado Doctor de la Iglesia en 1926, y es considerado uno de los más grandes poetas de la literatura española.",
+      "whyConfirmationSaint": "San Juan de la Cruz sabía lo que se siente cuando Dios parece estar lejos. Encerrado en una celda diminuta por personas que debían ser sus hermanos, no se rindió con Dios: le escribió poemas de amor. Su idea de la 'noche oscura' ha ayudado a millones de personas a entender que sentirse vacío o distante en la oración no significa que Dios se haya ido.\n\nEs un gran patrono para poetas, escritores, personas reflexivas y cualquiera que esté pasando por una etapa difícil. Si te encantan las letras de canciones o la poesía, o si alguna vez te has preguntado por qué la oración a veces se siente seca, Juan de la Cruz es un amigo que ya pasó por eso y encontró a Dios del otro lado.",
+      "image": {
+        "filename": "john-of-the-cross.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08480a.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_of_the_Cross"
+        }
+      ]
+    },
+    {
+      "id": "ambrose-of-milan",
+      "name": "San Ambrosio",
+      "feastDay": "12-07",
+      "birthDate": "0339-01-01",
+      "deathDate": "0397-04-04",
+      "canonizationDate": null,
+      "country": "Galia romana (actual Alemania)",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "beekeepers",
+        "Milan",
+        "students"
+      ],
+      "displayPatronOf": [
+        "apicultores",
+        "Milán",
+        "estudiantes"
+      ],
+      "tags": [
+        "bishop",
+        "Doctor of the Church",
+        "early-church",
+        "leader",
+        "writer"
+      ],
+      "displayTags": [
+        "obispo",
+        "Doctor de la Iglesia",
+        "Iglesia primitiva",
+        "líder",
+        "escritor"
+      ],
+      "affinities": [
+        "leadership",
+        "music",
+        "law",
+        "speaking out",
+        "writing",
+        "justice"
+      ],
+      "displayAffinities": [
+        "liderazgo",
+        "música",
+        "derecho",
+        "defensa de la verdad",
+        "escritura",
+        "justicia"
+      ],
+      "quote": "Cristo lo es todo para nosotros.",
+      "biography": "Ambrosio nació hacia el año 339 en Tréveris (en la actual Alemania), donde su padre era un alto funcionario romano en la Galia. Tras la muerte de su padre, la familia se trasladó a Roma, y Ambrosio recibió una excelente formación en literatura, derecho y oratoria. Fue un abogado exitoso y, hacia el año 370, fue nombrado gobernador de la provincia de Emilia-Liguria, con residencia en Milán.\n\nEn el año 374 murió el obispo de Milán, y la ciudad estaba profundamente dividida entre católicos y arrianos sobre quién debía sucederlo. Ambrosio fue a la catedral como gobernador para mantener la paz, y la multitud comenzó a gritar: '¡Ambrosio obispo!'. Ni siquiera estaba bautizado; todavía era catecúmeno. Intentó escapar del cargo, pero finalmente aceptó. En aproximadamente una semana fue bautizado, ordenado y consagrado obispo el 7 de diciembre de 374, la fecha en que la Iglesia celebra su fiesta. Repartió sus bienes entre los pobres y se dedicó de lleno a estudiar las Escrituras y a los Padres de la Iglesia.\n\nAmbrosio se convirtió en un pastor valiente. Defendió la enseñanza de la Iglesia sobre Cristo frente a los arrianos, se negó a entregar iglesias a la corte imperial e incluso le impidió al emperador Teodosio recibir la Comunión hasta que hiciera penitencia pública por una masacre en Tesalónica. Escribió himnos que su pueblo cantaba durante largas vigilias, y su predicación ayudó a llevar a la fe a un joven y brillante profesor llamado Agustín, a quien Ambrosio bautizó en la Pascua del año 387. Ambrosio murió el 4 de abril de 397 y es venerado como uno de los cuatro grandes Doctores latinos de la Iglesia.",
+      "whyConfirmationSaint": "¡San Ambrosio pasó de gobernador a obispo en aproximadamente una semana, y ni siquiera estaba bautizado cuando la multitud lo eligió! En lugar de usar ese poder para sí mismo, repartió sus bienes y usó sus talentos de abogado y orador para defender la verdad, aunque eso significara decirle a un emperador que estaba equivocado.\n\nEs un gran patrono para futuros abogados, líderes, debatientes y músicos, y para quien algún día pueda tener influencia sobre otros. Su historia también nos recuerda que tu ejemplo importa: su predicación ayudó a san Agustín a encontrar a Dios. Nunca sabes qué vida puede cambiar tu fe.",
+      "image": {
+        "filename": "ambrose-of-milan.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/01383c.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ambrose"
+        }
+      ]
+    },
+    {
+      "id": "thomas-becket",
+      "name": "Santo Tomás Becket",
+      "feastDay": "12-29",
+      "birthDate": "1119-12-21",
+      "deathDate": "1170-12-29",
+      "canonizationDate": "1173-02-21",
+      "country": "Inglaterra",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "clergy",
+        "Portsmouth"
+      ],
+      "displayPatronOf": [
+        "el clero",
+        "Portsmouth"
+      ],
+      "tags": [
+        "martyr",
+        "bishop",
+        "medieval",
+        "leader",
+        "conversion"
+      ],
+      "displayTags": [
+        "mártir",
+        "obispo",
+        "medieval",
+        "líder",
+        "conversión"
+      ],
+      "affinities": [
+        "courage",
+        "integrity",
+        "leadership",
+        "speaking out",
+        "justice"
+      ],
+      "displayAffinities": [
+        "valentía",
+        "integridad",
+        "liderazgo",
+        "defensa de la verdad",
+        "justicia"
+      ],
+      "quote": "Por el nombre de Jesús y la protección de la Iglesia, estoy dispuesto a abrazar la muerte.",
+      "biography": "Tomás Becket nació en Londres hacia 1119 o 1120, hijo de una familia de comerciantes procedente de Normandía. Después de estudiar en Londres y en París, entró al servicio de Teobaldo, arzobispo de Canterbury, quien reconoció su talento y le confió misiones importantes. En 1155 el joven rey Enrique II nombró a Tomás su canciller. Los dos se hicieron muy amigos, y Tomás llevó la vida de un poderoso cortesano: rico, elegante y profundamente leal al rey.\n\nEn 1162 Enrique hizo que Tomás fuera nombrado arzobispo de Canterbury, esperando tener un aliado fiel al frente de la Iglesia en Inglaterra. Pero Tomás cambió. Renunció a la cancillería, adoptó una vida de oración y penitencia, sirvió a los pobres y comenzó a defender la libertad de la Iglesia frente al control del rey. Cuando Enrique exigió que los clérigos fueran juzgados en tribunales reales y que los obispos aceptaran nuevos límites para la Iglesia, Tomás se negó. Ante las amenazas, huyó a Francia en 1164 y pasó seis años en el exilio.\n\nTras una frágil reconciliación, Tomás regresó a Canterbury en diciembre de 1170, pero el conflicto volvió a encenderse rápidamente. Al oír las palabras de enojo del rey contra él, cuatro caballeros cabalgaron hasta Canterbury. El 29 de diciembre de 1170 enfrentaron a Tomás en su catedral mientras los monjes se reunían para la oración de la tarde, y él se negó a que se cerraran las puertas para impedirles el paso. Allí lo mataron. Su martirio conmocionó a toda Europa; el papa Alejandro III lo canonizó poco más de dos años después, el 21 de febrero de 1173, y el propio Enrique II hizo penitencia pública ante su tumba, que se convirtió en uno de los grandes lugares de peregrinación de la Edad Media.",
+      "whyConfirmationSaint": "Santo Tomás Becket era el mejor amigo del rey y llevaba una vida de lujos, hasta que recibió una verdadera responsabilidad en la Iglesia y decidió tomar a Dios más en serio que su amistad con el hombre más poderoso de Inglaterra. Su conversión no fue instantánea ni fácil, pero una vez que eligió hacer lo correcto, no dio marcha atrás.\n\nEs un patrono fuerte para quien siente presión de seguir a la mayoría, de quedarse callado para no perder amigos o de comprometer sus valores para salir adelante. Tomás nos muestra que nunca es tarde para cambiar y que la integridad a veces cuesta mucho, pero vale la pena.",
+      "image": {
+        "filename": "thomas-becket.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/14676a.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Becket"
+        }
+      ]
+    },
+    {
+      "id": "vincent-de-paul",
+      "name": "San Vicente de Paúl",
+      "feastDay": "09-27",
+      "birthDate": "1581-04-24",
+      "deathDate": "1660-09-27",
+      "canonizationDate": "1737-06-16",
+      "country": "Francia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "charity",
+        "the poor",
+        "hospitals",
+        "prisoners"
+      ],
+      "displayPatronOf": [
+        "caridad",
+        "los pobres",
+        "hospitales",
+        "prisioneros"
+      ],
+      "tags": [
+        "founder",
+        "priest",
+        "charitable",
+        "French",
+        "social justice"
+      ],
+      "displayTags": [
+        "fundador",
+        "sacerdote",
+        "caritativo",
+        "francés",
+        "justicia social"
+      ],
+      "affinities": [
+        "charity",
+        "community service",
+        "service",
+        "compassion",
+        "leadership"
+      ],
+      "displayAffinities": [
+        "caridad",
+        "servicio comunitario",
+        "servicio",
+        "compasión",
+        "liderazgo"
+      ],
+      "quote": "Amemos a Dios, pero que sea con la fuerza de nuestros brazos y el sudor de nuestra frente.",
+      "biography": "Vicente de Paúl nació el 24 de abril de 1581 en una familia campesina de Pouy, en la región de Gascuña, al suroeste de Francia. De niño cuidaba los animales de su familia. Su padre vendió unos bueyes para pagarle los estudios, y Vicente fue ordenado sacerdote muy joven, en 1600. Al principio, esperaba que el sacerdocio le diera unos ingresos cómodos y una buena posición para poder ayudar a su familia.\n\nCon el tiempo, Dios transformó su corazón. Mientras era capellán de la adinerada familia Gondi, Vicente escuchó la confesión de un campesino moribundo y se dio cuenta de cuántas personas pobres del campo estaban abandonadas espiritualmente. En 1617, siendo párroco en Châtillon, organizó a las mujeres del lugar para atender a una familia enferma y hambrienta: fue la primera de sus 'Cofradías de la Caridad'. Después atendió a los condenados encadenados a los remos de las galeras reales, y en 1625 fundó la Congregación de la Misión (los vicentinos o paúles) para predicar a los pobres del campo y formar buenos sacerdotes.\n\nEn 1633, junto con santa Luisa de Marillac, Vicente fundó las Hijas de la Caridad, religiosas que no vivían en clausura, sino que salían a las calles, los hogares y los hospitales para servir directamente a los enfermos y a los pobres. Organizó la atención a niños abandonados, ancianos, refugiados y víctimas de la guerra y del hambre, y convenció a personas ricas y poderosas de financiar esta obra. Murió en París el 27 de septiembre de 1660 y fue canonizado en 1737. En 1885 el papa León XIII lo nombró patrono de todas las obras de caridad, y la Sociedad de San Vicente de Paúl, fundada en su honor, sigue sirviendo a los pobres en todo el mundo.",
+      "whyConfirmationSaint": "San Vicente de Paúl no empezó siendo un héroe. Se hizo sacerdote en parte esperando una carrera cómoda, pero cuando de verdad vio a los pobres, Dios le dio la vuelta a su vida. No se quedó en sentir lástima por los necesitados: organizó voluntarios, formó equipos y creó estructuras que todavía hoy alimentan, dan techo y cuidan a muchas personas.\n\nEs el patrono perfecto para quien disfruta el voluntariado, los proyectos de servicio o quiere marcar una verdadera diferencia en su comunidad. Vicente nos muestra que la caridad no se trata solo de buenos sentimientos, sino de arremangarse, trabajar en equipo y tratar a cada persona pobre como alguien que merece respeto.",
+      "image": {
+        "filename": "vincent-de-paul.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/15434c.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vincent_de_Paul"
+        }
+      ]
+    },
+    {
+      "id": "bernadette-soubirous",
+      "name": "Santa Bernardita Soubirous",
+      "feastDay": "04-16",
+      "birthDate": "1844-01-07",
+      "deathDate": "1879-04-16",
+      "canonizationDate": "1933-12-08",
+      "country": "Francia",
+      "region": "Europe",
+      "gender": "female",
+      "lifeState": "religious",
+      "ageCategory": "young",
+      "patronOf": [
+        "the sick",
+        "shepherds",
+        "Lourdes"
+      ],
+      "displayPatronOf": [
+        "los enfermos",
+        "los pastores",
+        "Lourdes"
+      ],
+      "tags": [
+        "visionary",
+        "Marian",
+        "apparition",
+        "young",
+        "religious sister"
+      ],
+      "displayTags": [
+        "visionaria",
+        "mariana",
+        "aparición",
+        "joven",
+        "religiosa"
+      ],
+      "affinities": [
+        "prayer",
+        "simplicity",
+        "humility",
+        "faith",
+        "perseverance"
+      ],
+      "displayAffinities": [
+        "oración",
+        "sencillez",
+        "humildad",
+        "fe",
+        "perseverancia"
+      ],
+      "quote": "Me encargaron decírselo, no hacérselo creer.",
+      "biography": "Marie-Bernarde Soubirous, conocida como Bernardita, nació el 7 de enero de 1844 en Lourdes, un pequeño pueblo al pie de los Pirineos, en el sur de Francia. Era la hija mayor de un molinero cuyo negocio fracasó, y su familia cayó en una pobreza extrema; durante un tiempo vivieron en un solo cuarto húmedo que antes había sido la cárcel del pueblo. Bernardita padecía asma y otras enfermedades, apenas sabía leer y escribir, y a los catorce años todavía no había hecho su Primera Comunión porque le costaba aprender el catecismo.\n\nEl 11 de febrero de 1858, mientras recogía leña cerca de una gruta llamada Massabielle, Bernardita vio a una hermosa Señora joven vestida de blanco con una faja azul. En los meses siguientes, la Señora se le apareció dieciocho veces. Pidió oración y penitencia por los pecadores, pidió que se construyera una capilla y que la gente viniera en procesión, y llevó a Bernardita a escarbar en la tierra, donde comenzó a brotar un manantial. El 25 de marzo, la Señora se identificó en el dialecto local: 'Yo soy la Inmaculada Concepción', palabras que Bernardita no entendía pero que repitió fielmente a su párroco. Funcionarios, policías y escépticos la interrogaron una y otra vez, pero ella nunca cambió su relato ni intentó sacar provecho de él.\n\nEn 1866 Bernardita ingresó en las Hermanas de la Caridad de Nevers, donde trabajó en la enfermería y en la sacristía y vivió en silencio, lejos de las multitudes que acudían a Lourdes. Durante años sufrió tuberculosis ósea y otras enfermedades, y aceptó su dolor con paciencia y buen humor, ofreciéndolo por los pecadores. Murió el 16 de abril de 1879, a los treinta y cinco años, y fue canonizada el 8 de diciembre de 1933. En Francia, Lourdes celebra su fiesta el 18 de febrero; en muchos otros lugares se la recuerda el 16 de abril. El manantial que ella descubrió ha atraído a millones de peregrinos y enfermos que buscan sanación y esperanza.",
+      "whyConfirmationSaint": "Santa Bernardita era la chica de la que nadie esperaba nada: pobre, enferma, atrasada en la escuela y sin haber hecho todavía su Primera Comunión. Sin embargo, María la eligió. Cuando los adultos se burlaron de ella, la interrogaron y la llamaron mentirosa, ella dijo la verdad con calma y se negó a exagerar o a aprovecharse de la atención.\n\nEs una hermosa patrona para quien se siente ignorado, para quien tiene dificultades en la escuela o para quien vive con una enfermedad. Bernardita nos muestra que Dios no necesita que seas impresionante, sino honesto, humilde y dispuesto a decir que sí. Su valentía serena es un modelo para compartir tu fe sin necesidad de ganar cada discusión.",
+      "image": {
+        "filename": "bernadette-soubirous.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia — Lourdes",
+          "url": "https://www.newadvent.org/cathen/09389b.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bernadette_Soubirous"
+        }
+      ]
+    },
+    {
+      "id": "zeferino-namuncura",
+      "name": "Beato Ceferino Namuncurá",
+      "feastDay": "08-26",
+      "birthDate": "1886-08-26",
+      "deathDate": "1905-05-11",
+      "canonizationDate": null,
+      "country": "Argentina",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "single",
+      "ageCategory": "young",
+      "patronOf": [
+        "indigenous peoples",
+        "youth",
+        "students"
+      ],
+      "displayPatronOf": [
+        "pueblos indígenas",
+        "juventud",
+        "estudiantes"
+      ],
+      "tags": [
+        "young",
+        "blessed",
+        "Indigenous",
+        "Salesian",
+        "South American",
+        "student"
+      ],
+      "displayTags": [
+        "joven",
+        "beato",
+        "indígena",
+        "salesiano",
+        "sudamericano",
+        "estudiante"
+      ],
+      "affinities": [
+        "studying",
+        "music",
+        "horseback riding",
+        "prayer",
+        "perseverance"
+      ],
+      "displayAffinities": [
+        "estudio",
+        "música",
+        "equitación",
+        "oración",
+        "perseverancia"
+      ],
+      "quote": "Quiero estudiar para ser útil a mi pueblo.",
+      "biography": "Ceferino Namuncurá nació en 1886 en Chimpay, en la Patagonia argentina. Era mapuche, hijo del gran cacique Manuel Namuncurá, quien había luchado para defender las tierras de su pueblo antes de hacer finalmente la paz con el ejército argentino. Ceferino fue bautizado de pequeño por un misionero salesiano, el padre Domingo Milanesio, que había ayudado a negociar esa paz.\n\nCuando Ceferino tenía 11 años, su padre lo envió a estudiar a Buenos Aires con la esperanza de que llegara a ser un defensor de su pueblo. No se sintió a gusto en su primera escuela, así que pasó al colegio salesiano Pío IX. Allí todo cambió: se enamoró del estudio, de la oración y del catecismo. Leer la vida de Santo Domingo Savio y hacer su Primera Comunión lo llevaron a una profunda amistad con Jesús. El muchacho al que antes le costaba ponerse en fila y obedecer la campana se convirtió en un modelo para sus compañeros. Una vez, mientras pasaba a caballo como un rayo, le preguntaron qué era lo que más le gustaba, y respondió: \"¡Ser sacerdote!\"\n\nCeferino soñaba con ser sacerdote salesiano y volver a servir al pueblo mapuche. Pero enfermó de tuberculosis. Monseñor Juan Cagliero lo llevó a Italia en 1904 para que recibiera mejor atención y continuara sus estudios; allí incluso conoció al papa Pío X. Su enfermedad empeoró y murió en Roma el 11 de mayo de 1905, con apenas 18 años. El papa Benedicto XVI lo beatificó en 2007 en su pueblo natal de Chimpay, y los argentinos todavía lo llaman con cariño el \"Lirio de la Patagonia\".",
+      "whyConfirmationSaint": "El Beato Ceferino es un santo para cualquier joven que se sienta entre dos mundos. Estaba orgulloso de sus raíces indígenas y nunca dejó de amar a su pueblo, pero también abrazó una nueva escuela, una nueva ciudad y una fe viva en Jesús. Nos muestra que seguir a Cristo no borra quién eres — te ayuda a llegar a ser la mejor versión de ti mismo, por el bien de las personas que amas.\n\nTambién es prueba de que la santidad no es solo para los mayores. Ceferino era estudiante, jinete y un chico al que le costaban las reglas antes de convertirse en un joven de oración. Nunca pudo cumplir su sueño de ser sacerdote, pero su corta vida sigue bendiciendo a millones. Si quieres estudiar con ganas, servir a tu comunidad y mantenerte fiel aun cuando la vida no sale como la planeaste, Ceferino es un gran amigo para tener.",
+      "image": {
+        "filename": "zeferino-namuncura.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Vatican",
+          "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20071111_zefferino_en.html"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ceferino_Namuncur%C3%A1"
+        }
+      ]
+    },
+    {
+      "id": "jerome",
+      "name": "San Jerónimo",
+      "feastDay": "09-30",
+      "birthDate": "0347-01-01",
+      "deathDate": "0420-09-30",
+      "canonizationDate": null,
+      "country": "Dalmacia (actual Croacia)",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "librarians",
+        "translators",
+        "students",
+        "theologians"
+      ],
+      "displayPatronOf": [
+        "bibliotecarios",
+        "traductores",
+        "estudiantes",
+        "teólogos"
+      ],
+      "tags": [
+        "Doctor of the Church",
+        "priest",
+        "writer",
+        "intellectual",
+        "hermit",
+        "early-church"
+      ],
+      "displayTags": [
+        "Doctor de la Iglesia",
+        "sacerdote",
+        "escritor",
+        "intelectual",
+        "ermitaño",
+        "Iglesia primitiva"
+      ],
+      "affinities": [
+        "reading",
+        "writing",
+        "languages",
+        "studying",
+        "philosophy"
+      ],
+      "displayAffinities": [
+        "lectura",
+        "escritura",
+        "idiomas",
+        "estudio",
+        "filosofía"
+      ],
+      "quote": "Desconocer las Escrituras es desconocer a Cristo.",
+      "biography": "Jerónimo nació alrededor del año 347 en Estridón, una ciudad en la frontera entre Dalmacia y Panonia. De joven se fue a Roma a estudiar gramática, retórica y literatura clásica, y amaba tanto los libros que llevaba su biblioteca a donde fuera. Como muchos estudiantes, también se dejó llevar por la vida de fiesta de la gran ciudad — pero fue bautizado en Roma y comenzó a tomar en serio su fe.\n\nDespués de un sueño impactante en el que fue acusado de ser \"seguidor de Cicerón, no de Cristo\", Jerónimo puso su brillante inteligencia al servicio de Dios. Vivió un tiempo como ermitaño en el desierto de Siria, aprendió hebreo y fue ordenado sacerdote. En Roma llegó a ser secretario del papa Dámaso, quien le pidió preparar una traducción latina confiable de la Biblia. Jerónimo dedicó décadas a ese proyecto, traduciendo gran parte del Antiguo Testamento directamente del hebreo. Su traducción, conocida como la Vulgata, fue la Biblia de la Iglesia de Occidente durante más de mil años.\n\nJerónimo era famoso por su franqueza y su carácter fuerte, lo que le ganó críticos además de admiradores. Pasó los últimos 34 años de su vida en Belén, cerca del lugar donde nació Jesús, estudiando, escribiendo comentarios y guiando a una comunidad de monjes y monjas. Murió allí en el año 420 y es honrado como Doctor de la Iglesia.",
+      "whyConfirmationSaint": "San Jerónimo es el patrón perfecto para quien ama los libros, los idiomas o profundizar en las grandes preguntas. Nos muestra que tu inteligencia es un regalo de Dios, pensado para algo más grande que sacar buenas notas. Si alguna vez te has preguntado si la fe y el estudio serio pueden ir juntos, Jerónimo dedicó toda su vida a demostrar que sí.\n\nTambién es refrescantemente real. Jerónimo tenía la lengua afilada y poca paciencia, y tuvo que luchar contra su mal genio toda su vida. No llegó a ser santo porque fuera tranquilo por naturaleza — llegó a ser santo porque siguió entregándole a Dios sus dones y sus luchas. Elegir a Jerónimo significa comprometerte a conocer mejor a Jesús a través de las Escrituras, página por página.",
+      "image": {
+        "filename": "jerome.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08341a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-jerome/"
+        }
+      ]
+    },
+    {
+      "id": "peter-claver",
+      "name": "San Pedro Claver",
+      "feastDay": "09-09",
+      "birthDate": "1580-06-26",
+      "deathDate": "1654-09-08",
+      "canonizationDate": "1888-01-15",
+      "country": "España",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "Colombia",
+        "enslaved people",
+        "missionaries",
+        "racial justice"
+      ],
+      "displayPatronOf": [
+        "Colombia",
+        "personas esclavizadas",
+        "misioneros",
+        "justicia racial"
+      ],
+      "tags": [
+        "priest",
+        "Jesuit",
+        "missionary",
+        "social justice",
+        "Spanish",
+        "Latin American"
+      ],
+      "displayTags": [
+        "sacerdote",
+        "jesuita",
+        "misionero",
+        "justicia social",
+        "español",
+        "latinoamericano"
+      ],
+      "affinities": [
+        "service",
+        "justice",
+        "compassion",
+        "helping others",
+        "courage"
+      ],
+      "displayAffinities": [
+        "servicio",
+        "justicia",
+        "compasión",
+        "ayudar a otros",
+        "valentía"
+      ],
+      "quote": "Debemos hablarles con las manos antes de intentar hablarles con los labios.",
+      "biography": "Pedro Claver nació en 1580 en Verdú, en Cataluña, España, en una familia campesina muy creyente. Mientras estudiaba con los jesuitas, se hizo amigo de San Alonso Rodríguez, el humilde portero del colegio jesuita de Mallorca, quien lo animó a ir como misionero a América. En 1610 Pedro zarpó hacia la Nueva Granada (la actual Colombia), y después de terminar sus estudios fue ordenado sacerdote en Cartagena en 1616.\n\nCartagena era uno de los principales puertos del comercio transatlántico de esclavos, donde llegaban miles de africanos cada año después de una travesía brutal en barcos abarrotados, encadenados. Pedro firmó sus votos finales como \"Pedro Claver, esclavo de los esclavos para siempre\". Cada vez que llegaba un barco negrero, corría al muelle con comida, agua, medicinas e intérpretes. Lavaba heridas, cuidaba a los enfermos y moribundos, y les decía a los cautivos — muchas veces por primera vez — que Dios los amaba y que tenían dignidad. Se calcula que bautizó a unas 300.000 personas.\n\nPedro también acompañaba a las personas esclavizadas en las haciendas, las defendía y exigía a los dueños que las trataran con justicia, lo que lo hizo impopular entre muchos poderosos de la ciudad. Pasó casi 40 años en este ministerio. En sus últimos años enfermó gravemente y fue descuidado por quienes lo rodeaban. Murió en Cartagena el 8 de septiembre de 1654 y fue canonizado en 1888. Colombia lo honra con el Día Nacional de los Derechos Humanos en su fiesta.",
+      "whyConfirmationSaint": "San Pedro Claver es un santo para quien no soporta la injusticia y quiere hacer algo al respecto. No se quedó en sentir lástima por el sufrimiento que veía — se presentaba, día tras día, con las manos llenas de comida y medicinas. Es un recordatorio poderoso de que toda persona tiene una dignidad que viene de Dios, sin importar lo que diga la sociedad.\n\nTambién es un gran modelo de amor sencillo y práctico. Pedro creía que la bondad va antes que las palabras: uno se gana el derecho de compartir el Evangelio cuidando primero a las personas. Si quieres que tu fe marque una diferencia real para quienes son ignorados o maltratados, Pedro Claver te ayudará a ver a Cristo en cada rostro.",
+      "image": {
+        "filename": "peter-claver.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/11763a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-peter-claver/"
+        }
+      ]
+    },
+    {
+      "id": "mark-evangelist",
+      "name": "San Marcos Evangelista",
+      "feastDay": "04-25",
+      "birthDate": "0005-01-01",
+      "deathDate": "0068-04-25",
+      "canonizationDate": null,
+      "country": "Israel",
+      "region": "Middle East",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "lawyers",
+        "notaries",
+        "Venice",
+        "Egypt"
+      ],
+      "displayPatronOf": [
+        "abogados",
+        "notarios",
+        "Venecia",
+        "Egipto"
+      ],
+      "tags": [
+        "evangelist",
+        "writer",
+        "martyr",
+        "biblical",
+        "early-church"
+      ],
+      "displayTags": [
+        "evangelista",
+        "escritor",
+        "mártir",
+        "bíblico",
+        "Iglesia primitiva"
+      ],
+      "affinities": [
+        "writing",
+        "reading",
+        "travel",
+        "perseverance",
+        "forgiveness"
+      ],
+      "displayAffinities": [
+        "escritura",
+        "lectura",
+        "viajes",
+        "perseverancia",
+        "perdón"
+      ],
+      "quote": "Comienzo del Evangelio de Jesucristo, Hijo de Dios.",
+      "biography": "Marcos, también llamado Juan Marcos, creció en Jerusalén. Los Hechos de los Apóstoles nos cuentan que los primeros cristianos se reunían a orar en la casa de su madre, María, y que Pedro fue directamente allí después de que un ángel lo liberara de la cárcel. Marcos era primo de Bernabé y acompañó a Pablo y a Bernabé en su primer viaje misionero.\n\nA mitad de ese viaje, Marcos se dio la vuelta y regresó a casa. Pablo se molestó tanto que se negó a llevarlo en el siguiente viaje, lo que provocó una fuerte discusión con Bernabé. Pero la historia de Marcos no terminó ahí. Años después, Pablo escribió: \"Trae contigo a Marcos, porque me es muy útil para el ministerio\". Marcos también llegó a ser un compañero cercano de Pedro, quien lo llamaba con cariño \"mi hijo\". La tradición antigua sostiene que el Evangelio de Marcos — el más corto y probablemente el primero de los cuatro — conserva la predicación de Pedro sobre Jesús.\n\nSegún la tradición, Marcos fundó después la Iglesia de Alejandría, en Egipto, y murió allí como mártir. En el siglo IX sus reliquias fueron llevadas a Venecia, donde se construyó la famosa Basílica de San Marcos en su honor. Su símbolo es un león con alas, porque su Evangelio comienza con la voz de Juan el Bautista que clama en el desierto.",
+      "whyConfirmationSaint": "San Marcos es el patrón de las segundas oportunidades. Abandonó una misión a medio camino y decepcionó a uno de los más grandes apóstoles — y aun así no dejó que ese fracaso lo definiera. Regresó, maduró en su fe y terminó escribiendo un Evangelio que ha presentado a Jesús a miles de millones de personas. Si alguna vez la has regado y te has preguntado si Dios todavía puede contar contigo, la respuesta de Marcos es sí.\n\nSu Evangelio además es ágil y lleno de acción, perfecto para quien quiere leer la Biblia pero no sabe por dónde empezar. Elegir a Marcos significa creer que nunca es tarde para volver a comprometerse, y que tu historia puede convertirse en buena noticia para los demás.",
+      "image": {
+        "filename": "mark-evangelist.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/09672c.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-mark/"
+        }
+      ]
+    },
+    {
+      "id": "lorenzo-ruiz",
+      "name": "San Lorenzo Ruiz",
+      "feastDay": "09-28",
+      "birthDate": "1594-11-28",
+      "deathDate": "1637-09-29",
+      "canonizationDate": "1987-10-18",
+      "country": "Filipinas",
+      "region": "Asia",
+      "gender": "male",
+      "lifeState": "married",
+      "ageCategory": "adult",
+      "patronOf": [
+        "Philippines",
+        "overseas Filipino workers",
+        "altar servers",
+        "families"
+      ],
+      "displayPatronOf": [
+        "Filipinas",
+        "trabajadores filipinos en el extranjero",
+        "monaguillos",
+        "familias"
+      ],
+      "tags": [
+        "martyr",
+        "married",
+        "father",
+        "layperson",
+        "Asian",
+        "Dominican",
+        "Third Order"
+      ],
+      "displayTags": [
+        "mártir",
+        "casado",
+        "padre",
+        "laico",
+        "asiático",
+        "dominico",
+        "Tercera Orden"
+      ],
+      "affinities": [
+        "family",
+        "faith",
+        "courage",
+        "writing",
+        "prayer"
+      ],
+      "displayAffinities": [
+        "familia",
+        "fe",
+        "valentía",
+        "escritura",
+        "oración"
+      ],
+      "quote": "Soy católico y acepto de todo corazón la muerte por Dios. Si tuviera mil vidas, todas se las ofrecería a Él.",
+      "biography": "Lorenzo Ruiz nació en Binondo, Manila, alrededor del cambio al siglo XVII, hijo de padre chino y madre filipina, ambos católicos. De niño fue monaguillo en la iglesia de Binondo y estudió con los frailes dominicos. Su hermosa caligrafía le dio trabajo como calígrafo y escribano de la parroquia, y se unió a la Cofradía del Santísimo Rosario. Se casó con una mujer llamada Rosario y tuvieron dos hijos y una hija.\n\nEn 1636 Lorenzo fue acusado falsamente de un crimen. Para escapar, se subió a un barco con un grupo de misioneros dominicos que iban a Japón — sin darse cuenta del todo de que en ese tiempo Japón perseguía violentamente a los cristianos. Poco después de llegar a Okinawa, el grupo fue arrestado. En 1637 fueron llevados a Nagasaki y torturados durante días, incluso con la cruel \"horca y hoya\", en la que los prisioneros eran colgados de cabeza sobre un pozo. Siempre les dejaban una mano libre para que pudieran hacer una señal de que renunciaban a su fe.\n\nLorenzo se negó. Declaró que era católico y que moriría con gusto por Dios, y que si tuviera mil vidas se las ofrecería todas a Él. Murió en Nagasaki a fines de septiembre de 1637. San Juan Pablo II lo beatificó en Manila en 1981 — la primera beatificación celebrada fuera de Roma — y lo canonizó en 1987, convirtiéndolo en el primer santo filipino.",
+      "whyConfirmationSaint": "San Lorenzo Ruiz no era sacerdote ni misionero — era un laico común y corriente, esposo y papá con un trabajo normal. Nos muestra que no necesitas un título especial para ser valiente por Jesús. Cuando le quitaron todo y lo único que tenía que hacer era una señal de \"me rindo\", eligió mantener su fe. Ese tipo de valentía comienza con pequeñas decisiones diarias de ser fiel a Cristo.\n\nTambién es un santo para quienes están lejos de casa. Lorenzo terminó en un país extranjero que nunca planeó visitar, y muchos filipinos que hoy trabajan fuera de su país acuden a él para encontrar fuerza. Si alguna vez te sientes solo, incomprendido o presionado a esconder lo que crees, Lorenzo te recordará que tu fe vale más que todo.",
+      "image": {
+        "filename": "lorenzo-ruiz.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Vatican",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1987/documents/hf_jp-ii_hom_19871018_canonizzaz-martiri.html"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-lorenzo-ruiz-and-companions/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Ruiz"
+        }
+      ]
+    },
+    {
+      "id": "turibius-of-mogrovejo",
+      "name": "Santo Toribio de Mogrovejo",
+      "feastDay": "03-23",
+      "birthDate": "1538-11-16",
+      "deathDate": "1606-03-23",
+      "canonizationDate": "1726-12-10",
+      "country": "España",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "Latin America",
+        "Peru",
+        "indigenous peoples",
+        "bishops"
+      ],
+      "displayPatronOf": [
+        "América Latina",
+        "Perú",
+        "pueblos indígenas",
+        "obispos"
+      ],
+      "tags": [
+        "bishop",
+        "missionary",
+        "lawyer",
+        "reformer",
+        "Spanish",
+        "Latin American"
+      ],
+      "displayTags": [
+        "obispo",
+        "misionero",
+        "abogado",
+        "reformador",
+        "español",
+        "latinoamericano"
+      ],
+      "affinities": [
+        "leadership",
+        "languages",
+        "travel",
+        "teaching",
+        "service"
+      ],
+      "displayAffinities": [
+        "liderazgo",
+        "idiomas",
+        "viajes",
+        "enseñanza",
+        "servicio"
+      ],
+      "quote": "El tiempo no es nuestro, y tendremos que dar estrecha cuenta de él.",
+      "biography": "Toribio Alfonso de Mogrovejo nació en 1538 en Mayorga, España. Estudió derecho en la Universidad de Salamanca y llegó a ser un respetado profesor de leyes. El rey Felipe II quedó tan impresionado por su integridad que lo nombró juez del tribunal de la Inquisición en Granada — aunque Toribio era laico. Luego sucedió algo aún más sorprendente: el rey lo propuso como arzobispo de Lima, en el Perú. Toribio protestó que no era digno, pero finalmente aceptó, fue ordenado sacerdote y luego obispo, y llegó a Lima en 1581.\n\nSu arquidiócesis era enorme: abarcaba montañas escarpadas, selvas y costa, y muchos de sus habitantes indígenas eran explotados por los colonos. Toribio pasó años recorriéndola a pie y en mula, muchas veces solo y en peligro. Aprendió quechua para poder hablar directamente con la gente, la defendió de los abusos y llamó al clero a reformarse. Organizó el Tercer Concilio Limense, que produjo un catecismo en español, quechua y aimara — el primer libro impreso en Sudamérica — y fundó el primer seminario de América.\n\nSe dice que Toribio confirmó a cerca de medio millón de personas, entre ellas dos futuros santos: Rosa de Lima y Martín de Porres. Murió en 1606 en Saña, Perú, durante uno de sus viajes pastorales, y fue canonizado en 1726.",
+      "whyConfirmationSaint": "Santo Toribio podría ser el santo de la Confirmación por excelencia — ¡confirmó personalmente a cientos de miles de personas, entre ellas Santa Rosa de Lima y San Martín de Porres! Recorrió miles de kilómetros por montañas y selvas porque creía que toda persona merecía recibir los dones del Espíritu Santo. Elegirlo es una manera de unir tu Confirmación a una enorme familia de santos.\n\nTambién es un modelo para quien se siente poco preparado para lo que Dios le pide. Toribio era abogado, no sacerdote, cuando fue llamado a guiar toda una arquidiócesis. En lugar de esconderse detrás de excusas, aprendió nuevos idiomas, defendió a los pobres y entregó cada día a su misión. Si quieres aprovechar bien tu tiempo y liderar con valentía, Toribio es tu santo.",
+      "image": {
+        "filename": "turibius-of-mogrovejo.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/14781a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-turibius-of-mogrovejo/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Turibius_of_Mogrovejo"
+        }
+      ]
+    },
+    {
+      "id": "john-of-god",
+      "name": "San Juan de Dios",
+      "feastDay": "03-08",
+      "birthDate": "1495-03-08",
+      "deathDate": "1550-03-08",
+      "canonizationDate": "1690-10-16",
+      "country": "Portugal",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "hospitals",
+        "the sick",
+        "nurses",
+        "hospital workers",
+        "printers"
+      ],
+      "displayPatronOf": [
+        "hospitales",
+        "los enfermos",
+        "enfermeros",
+        "trabajadores de hospitales",
+        "impresores"
+      ],
+      "tags": [
+        "founder",
+        "convert",
+        "soldier",
+        "charity",
+        "healer"
+      ],
+      "displayTags": [
+        "fundador",
+        "converso",
+        "soldado",
+        "caridad",
+        "sanador"
+      ],
+      "affinities": [
+        "nursing",
+        "helping others",
+        "compassion",
+        "service",
+        "hospitality"
+      ],
+      "displayAffinities": [
+        "enfermería",
+        "ayudar a otros",
+        "compasión",
+        "servicio",
+        "hospitalidad"
+      ],
+      "quote": "Si esperamos recibir la misericordia de Dios, nunca podemos dejar de hacer el bien mientras tengamos fuerzas.",
+      "biography": "Juan de Dios nació como João Cidade en 1495 en Montemor-o-Novo, Portugal. Hacia los ocho años salió de su casa — no se sabe bien si se escapó o si un forastero se lo llevó — y terminó en España, donde creció trabajando como pastor. De joven se hizo soldado y peleó en varias guerras, llevando una vida dura y alejándose de su fe.\n\nYa en sus cuarenta, después de años de andar sin rumbo, vendía libros religiosos en Granada cuando escuchó un sermón de San Juan de Ávila. Le impactó tanto que empezó a pedir misericordia a gritos en público, regaló todo lo que tenía y se comportó de forma tan extrema que la gente pensó que había perdido la razón. Lo encerraron en un hospital para enfermos mentales, donde vio con sus propios ojos con cuánta crueldad trataban a los pacientes. Juan de Ávila lo visitó y le ayudó a convertir su intenso arrepentimiento en amor concreto.\n\nAl salir, Juan alquiló una casa en Granada y la abrió como hospital para los pobres, los enfermos y los sin techo. Pedía limosna por las calles gritando: \"¡Hermanos, hagan el bien por ustedes mismos!\". Los voluntarios que se le unieron formaron la Orden Hospitalaria de San Juan de Dios, que todavía dirige hospitales en todo el mundo. En 1550 se lanzó a un río para salvar a un joven que se ahogaba, enfermó gravemente y murió el día en que cumplía 55 años. Fue canonizado en 1690.",
+      "whyConfirmationSaint": "San Juan de Dios demuestra que nunca es tarde para darle un giro a tu vida. Pasó décadas como soldado y vagabundo, y su conversión fue tan dramática que la gente pensó que estaba loco. Pero Dios tomó toda esa intensidad y la convirtió en un fuego de amor por las personas a quienes nadie más quería cuidar.\n\nEs un patrón perfecto para quien piensa en la enfermería, la medicina o cualquier trabajo que implique cuidar a otros — y para quien ha luchado con su salud mental o se ha sentido incomprendido. Juan nos recuerda que los enfermos y los pobres no son problemas que evitar; son Cristo esperando ser amado. Si quieres una fe que se arremanga y pone manos a la obra, elige a Juan de Dios.",
+      "image": {
+        "filename": "john-of-god.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08472c.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-john-of-god/"
+        }
+      ]
+    },
+    {
+      "id": "gregory-the-great",
+      "name": "San Gregorio Magno",
+      "feastDay": "09-03",
+      "birthDate": "0540-01-01",
+      "deathDate": "0604-03-12",
+      "canonizationDate": null,
+      "country": "Italia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "musicians",
+        "singers",
+        "teachers",
+        "popes",
+        "England"
+      ],
+      "displayPatronOf": [
+        "músicos",
+        "cantantes",
+        "maestros",
+        "papas",
+        "Inglaterra"
+      ],
+      "tags": [
+        "pope",
+        "Doctor of the Church",
+        "monk",
+        "writer",
+        "leader",
+        "Italian"
+      ],
+      "displayTags": [
+        "papa",
+        "Doctor de la Iglesia",
+        "monje",
+        "escritor",
+        "líder",
+        "italiano"
+      ],
+      "affinities": [
+        "music",
+        "singing",
+        "leadership",
+        "writing",
+        "teaching"
+      ],
+      "displayAffinities": [
+        "música",
+        "canto",
+        "liderazgo",
+        "escritura",
+        "enseñanza"
+      ],
+      "quote": "La prueba del amor está en las obras. Donde existe el amor, obra grandes cosas; pero cuando deja de obrar, deja de existir.",
+      "biography": "Gregorio nació hacia el año 540 en una familia romana rica y muy creyente, en una época en que la ciudad sufría guerras, pestes y hambrunas. Culto y talentoso, llegó a ser prefecto de Roma — el cargo civil más alto de la ciudad — cuando apenas tenía poco más de treinta años. Pero sentía que Dios lo llamaba a algo más profundo. Convirtió la casa de su familia en un monasterio dedicado a San Andrés, dio gran parte de su riqueza a los pobres y se hizo monje.\n\nNo lo dejaron en paz por mucho tiempo. El papa lo envió como representante a la corte imperial de Constantinopla, y en 590, después de que una peste mortal acabara con la vida del papa Pelagio II, Gregorio fue elegido papa — muy en contra de su voluntad. Como papa alimentó a los romanos hambrientos, negoció con los lombardos invasores, reformó la Iglesia y escribió la Regla Pastoral, una guía para obispos que se leyó durante siglos. En 596 envió al monje Agustín y a un grupo de compañeros a llevar el Evangelio a los anglosajones de Inglaterra.\n\nGregorio se llamaba a sí mismo \"el siervo de los siervos de Dios\", un título que los papas todavía usan hoy. El canto tradicional de la Iglesia, el canto gregoriano, lleva su nombre por su vínculo con la liturgia y su música. Murió en 604 y es honrado como Doctor de la Iglesia y como uno de los pocos papas llamados \"Magno\".",
+      "whyConfirmationSaint": "San Gregorio es un santo para quien recibe responsabilidades que no pidió. Él quería una vida tranquila de oración, pero Dios seguía llamándolo a liderar — y lo hizo con humildad, llamándose a sí mismo el servidor de todos. Si eres líder por naturaleza, o si la gente sigue buscándote aunque prefieras quedarte en segundo plano, Gregorio te enseña a liderar como Jesús.\n\nTambién es un gran patrón para músicos y cantantes. El canto que lleva su nombre ha sostenido la oración de la Iglesia por más de mil años. Elegir a Gregorio significa creer que tus dones — ya sea la música, la organización o el cuidado de los necesitados — pueden servir a Dios y llevar belleza a un mundo herido.",
+      "image": {
+        "filename": "gregory-the-great.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/06780a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-gregory-the-great/"
+        }
+      ]
+    },
+    {
+      "id": "john-chrysostom",
+      "name": "San Juan Crisóstomo",
+      "feastDay": "09-13",
+      "birthDate": "0347-01-01",
+      "deathDate": "0407-09-14",
+      "canonizationDate": null,
+      "country": "Antioquía",
+      "region": "Asia",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "preachers",
+        "orators",
+        "epilepsy"
+      ],
+      "displayPatronOf": [
+        "predicadores",
+        "oradores",
+        "epilepsia"
+      ],
+      "tags": [
+        "Doctor of the Church",
+        "bishop",
+        "early-church",
+        "writer",
+        "reformer"
+      ],
+      "displayTags": [
+        "Doctor de la Iglesia",
+        "obispo",
+        "Iglesia primitiva",
+        "escritor",
+        "reformador"
+      ],
+      "affinities": [
+        "speaking out",
+        "writing",
+        "justice",
+        "courage",
+        "leadership"
+      ],
+      "displayAffinities": [
+        "defensa de la verdad",
+        "escritura",
+        "justicia",
+        "valentía",
+        "liderazgo"
+      ],
+      "quote": "¡Gloria a Dios por todas las cosas!",
+      "biography": "Juan nació alrededor del año 347 en Antioquía, una de las grandes ciudades del Oriente romano, y fue criado por su madre Antusa, quien enviudó cuando aún tenía poco más de veinte años y decidió no volver a casarse para dedicarse a su hijo. Estudió retórica con el famoso maestro pagano Libanio y parecía destinado a una brillante carrera pública. En cambio, se sintió atraído por Cristo, fue bautizado de joven y pasó varios años como monje y ermitaño en las montañas cercanas a Antioquía, practicando penitencias tan duras que arruinó su salud y tuvo que regresar a la ciudad.\n\nOrdenado sacerdote en el año 386, Juan fue el predicador de Antioquía durante doce años. Sus sermones sobre las Escrituras eran tan poderosos, claros y prácticos que más tarde la gente lo llamó 'Crisóstomo', que en griego significa 'boca de oro'. A veces la multitud aplaudía, y él les recordaba que lo que quería eran vidas transformadas, no aplausos. Hablaba constantemente de cuidar a los pobres, insistiendo en que Cristo no solo se honra en una iglesia hermosa, sino también en el prójimo hambriento que está a su puerta.\n\nEn el año 398 fue nombrado arzobispo de Constantinopla, la capital imperial. Eliminó los lujos de su propia casa, usó ese dinero para hospitales, reformó al clero perezoso y criticó con valentía la avaricia de los ricos, incluida la poderosa emperatriz Eudoxia. Sus enemigos lograron que fuera depuesto y desterrado, y en el año 404 fue enviado a un duro exilio lejos de la capital. Obligado a caminar a pie bajo el mal tiempo, murió cerca de Comana, en el Ponto, el 14 de septiembre del año 407, diciendo: '¡Gloria a Dios por todas las cosas!'. Es uno de los grandes Padres de la Iglesia de Oriente y Doctor de la Iglesia.",
+      "whyConfirmationSaint": "San Juan Crisóstomo es el patrono de todo aquel a quien le han dicho que 'tiene facilidad de palabra' y se pregunta qué hacer con ese don. Usó su voz para defender a los pobres y decir la verdad a los poderosos, aunque eso le costó su cargo, su hogar y finalmente su vida.\n\nEs una gran opción para jóvenes a quienes les encanta el debate, la oratoria, la escritura o las redes sociales, y que quieren que sus palabras edifiquen a los demás en lugar de destruirlos. Sus últimas palabras —'¡Gloria a Dios por todas las cosas!'— nos recuerdan que se puede seguir siendo agradecido incluso cuando todo parece salir mal.",
+      "image": {
+        "filename": "john-chrysostom.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08452b.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-john-chrysostom/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/John_Chrysostom"
+        }
+      ]
+    },
+    {
+      "id": "isidore-of-seville",
+      "name": "San Isidoro de Sevilla",
+      "feastDay": "04-04",
+      "birthDate": "0560-01-01",
+      "deathDate": "0636-04-04",
+      "canonizationDate": null,
+      "country": "España",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "students",
+        "internet",
+        "computer programmers"
+      ],
+      "displayPatronOf": [
+        "estudiantes",
+        "internet",
+        "programadores"
+      ],
+      "tags": [
+        "Doctor of the Church",
+        "bishop",
+        "intellectual",
+        "writer",
+        "medieval",
+        "Spanish"
+      ],
+      "displayTags": [
+        "Doctor de la Iglesia",
+        "obispo",
+        "intelectual",
+        "escritor",
+        "medieval",
+        "español"
+      ],
+      "affinities": [
+        "reading",
+        "studying",
+        "learning",
+        "writing",
+        "technology",
+        "science"
+      ],
+      "displayAffinities": [
+        "lectura",
+        "estudio",
+        "aprendizaje",
+        "escritura",
+        "tecnología",
+        "ciencia"
+      ],
+      "quote": "Si alguien quiere estar siempre con Dios, debe orar y leer con frecuencia. Cuando oramos, hablamos con Dios; cuando leemos, Dios nos habla.",
+      "biography": "Isidoro nació alrededor del año 560, probablemente en Cartagena, España, en una familia de santos: sus hermanos Leandro y Fulgencio llegaron a ser obispos y son venerados como santos, al igual que su hermana Florentina. Tras la muerte de sus padres, Isidoro fue criado y educado por su hermano mayor Leandro, un maestro exigente. Según una historia popular, el joven Isidoro se desanimó tanto con sus estudios que huyó de casa, hasta que notó cómo unas gotas de agua habían ido desgastando poco a poco una piedra, y comprendió que el esfuerzo constante puede lograr lo que el talento por sí solo no logra.\n\nHacia el año 600, Isidoro sucedió a Leandro como obispo de Sevilla y guió a la Iglesia en España durante más de tres décadas. Trabajó para unir a los visigodos y a la población hispanorromana en una sola fe católica, presidió importantes concilios de la Iglesia y, en el IV Concilio de Toledo del año 633, pidió que hubiera escuelas para formar al clero en cada diócesis. Amaba a los pobres y era conocido por su generosa caridad.\n\nIsidoro fue uno de los hombres más sabios de su tiempo. Su gran obra, las Etimologías, reunió conocimientos de gramática, historia, medicina, derecho, ciencias, geografía y teología en veinte libros: una especie de enciclopedia que se copió y estudió en toda Europa durante siglos. Al sentir que se acercaba la muerte, repartió sus bienes entre los pobres y pidió perdón a su pueblo. Murió el 4 de abril del año 636 y fue declarado Doctor de la Iglesia en 1722. En tiempos modernos se le ha propuesto de manera informal como patrono de internet, porque intentó organizar todo el conocimiento del mundo en un solo lugar.",
+      "whyConfirmationSaint": "San Isidoro de Sevilla es el santo de las mentes curiosas: ese tipo de persona que empieza a investigar algo y una hora después sabe todo sobre el tema. Reunió el conocimiento de todo su mundo para que otros pudieran aprender, y nunca vio la fe y el estudio como enemigos.\n\nEs un gran patrono para estudiantes a quienes les cuesta y quieren rendirse, para quienes aman la tecnología, la ciencia o la lectura, y para jóvenes que pasan mucho tiempo en línea y quieren usar internet para el bien. Su historia de la piedra desgastada por las gotas de agua nos recuerda que el pequeño esfuerzo de cada día va sumando.",
+      "image": {
+        "filename": "isidore-of-seville.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08186a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-isidore-of-seville/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Isidore_of_Seville"
+        }
+      ]
+    },
+    {
+      "id": "francis-de-sales",
+      "name": "San Francisco de Sales",
+      "feastDay": "01-24",
+      "birthDate": "1567-08-21",
+      "deathDate": "1622-12-28",
+      "canonizationDate": "1665-04-19",
+      "country": "Saboya (actual Francia)",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "journalists",
+        "writers",
+        "deaf people"
+      ],
+      "displayPatronOf": [
+        "periodistas",
+        "escritores",
+        "personas sordas"
+      ],
+      "tags": [
+        "Doctor of the Church",
+        "bishop",
+        "writer",
+        "founder",
+        "missionary"
+      ],
+      "displayTags": [
+        "Doctor de la Iglesia",
+        "obispo",
+        "escritor",
+        "fundador",
+        "misionero"
+      ],
+      "affinities": [
+        "writing",
+        "reading",
+        "friendship",
+        "patience",
+        "prayer"
+      ],
+      "displayAffinities": [
+        "escritura",
+        "lectura",
+        "amistad",
+        "paciencia",
+        "oración"
+      ],
+      "quote": "Sé quien eres, y sélo bien.",
+      "biography": "Francisco de Sales nació el 21 de agosto de 1567 en el castillo de Sales, en Saboya, como hijo mayor de una familia noble. Su padre le había planeado una carrera como abogado y político, y lo envió a estudiar a París y luego a la Universidad de Padua, donde obtuvo un doctorado en derecho. Siendo adolescente en París, Francisco pasó por una terrible crisis espiritual, convencido de que estaba condenado; solo encontró paz después de rezar ante una imagen de la Virgen y entregarse por completo al amor de Dios. Renunció al brillante futuro que su padre quería para él y fue ordenado sacerdote en 1593.\n\nSu primera misión fue en la región del Chablais, donde la mayoría de la gente se había hecho calvinista y los sacerdotes católicos no eran bienvenidos. Le cerraban las puertas en la cara e incluso lo atacaron, así que Francisco comenzó a escribir breves explicaciones de la fe y a deslizarlas por debajo de las puertas: una versión temprana de los folletos o volantes. Su paciencia, su amabilidad y su escritura clara poco a poco atrajeron de nuevo a miles de personas. En una ocasión enseñó a un hombre sordo a comunicarse y a comprender la fe, y por eso se le honra como patrono de las personas sordas.\n\nEn 1602 Francisco fue nombrado obispo de Ginebra, con residencia en Annecy. Era famoso por su bondad y por enseñar que la santidad es para todos: no solo para sacerdotes y monjas, sino también para soldados, trabajadores, padres de familia y adolescentes. Su libro Introducción a la vida devota se convirtió en un clásico espiritual. Junto con santa Juana Francisca de Chantal fundó la Orden de la Visitación. Murió en Lyon el 28 de diciembre de 1622, fue canonizado en 1665 y declarado Doctor de la Iglesia. Más tarde, san Juan Bosco puso su nombre a los salesianos.",
+      "whyConfirmationSaint": "San Francisco de Sales sabía lo que es luchar contra la ansiedad y el miedo, y salió de esa lucha convencido de que el amor de Dios es más tierno y más fuerte que cualquier cosa. Enseñó que no tienes que convertirte en otra persona para ser santo: solo necesitas llegar a ser la mejor versión de quien Dios te creó para ser.\n\nEs un patrono perfecto para escritores, blogueros, creadores de contenido y cualquiera que comparta ideas en línea, ya que llegó a la gente con escritos creativos cuando nadie quería escucharlo. También es un gran amigo para los jóvenes que son muy duros consigo mismos y necesitan aprender a tener paciencia, sobre todo con ellos mismos.",
+      "image": {
+        "filename": "francis-de-sales.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/06220a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-francis-de-sales/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_de_Sales"
+        }
+      ]
+    },
+    {
+      "id": "andre-bessette",
+      "name": "San Andrés Bessette",
+      "feastDay": "01-06",
+      "birthDate": "1845-08-09",
+      "deathDate": "1937-01-06",
+      "canonizationDate": "2010-10-17",
+      "country": "Canadá",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "the sick",
+        "healing"
+      ],
+      "displayPatronOf": [
+        "los enfermos",
+        "sanación"
+      ],
+      "tags": [
+        "modern",
+        "religious brother",
+        "humble",
+        "healer"
+      ],
+      "displayTags": [
+        "moderno",
+        "hermano religioso",
+        "humilde",
+        "sanador"
+      ],
+      "affinities": [
+        "prayer",
+        "humility",
+        "service",
+        "healing",
+        "perseverance",
+        "work"
+      ],
+      "displayAffinities": [
+        "oración",
+        "humildad",
+        "servicio",
+        "sanación",
+        "perseverancia",
+        "trabajo"
+      ],
+      "quote": "Cuando entré a la comunidad, los superiores me mostraron la puerta, y me quedé allí cuarenta años.",
+      "biography": "Alfred Bessette nació el 9 de agosto de 1845 en Saint-Grégoire d'Iberville, Quebec, Canadá, en una familia trabajadora y pobre. Era tan frágil al nacer que lo bautizaron de inmediato. Su padre, carpintero y leñador, murió en un accidente cuando Alfred tenía nueve años, y su madre murió de tuberculosis cuando él tenía doce. Con poca escuela y mala salud, apenas sabía leer y escribir, y pasó de un trabajo a otro como peón de granja, zapatero, panadero y herrero, e incluso trabajó algunos años en las fábricas textiles de Nueva Inglaterra, en Estados Unidos.\n\nEn 1870 pidió entrar a la Congregación de la Santa Cruz en Montreal, pero su salud era tan débil que la comunidad dudó en aceptarlo; con el apoyo de su párroco y del obispo Ignace Bourget fue admitido y tomó el nombre de hermano André. Lo nombraron portero del Colegio Notre-Dame, donde también limpiaba, hacía mandados y les cortaba el cabello a los alumnos. Más tarde bromeaba diciendo que sus superiores 'le mostraron la puerta', y que se quedó allí cuarenta años.\n\nEl hermano André tenía una profunda devoción a san José y rezaba con los enfermos que llegaban a la puerta, a menudo ungiéndolos con aceite de una lámpara que ardía ante la imagen de san José. Muchas personas contaban que habían sido sanadas, aunque André siempre insistía: 'Es san José quien sana'. Pronto miles de personas acudían a verlo. Con pequeños donativos, incluido el dinero que ganaba cortando el cabello, ayudó a construir una pequeña capilla en el Monte Real que llegó a convertirse en el gran Oratorio de San José. Murió el 6 de enero de 1937, a los 91 años; cerca de un millón de personas pasaron frente a su ataúd. Fue canonizado por el papa Benedicto XVI en 2010.",
+      "whyConfirmationSaint": "San Andrés Bessette es la prueba de que no necesitas ser la persona más inteligente, más fuerte o más impresionante para que Dios haga cosas increíbles a través de ti. Era enfermizo, casi sin estudios, y le dieron el trabajo más sencillo posible —abrir la puerta—, y lo convirtió en un lugar donde muchísimas personas encontraron el amor de Dios.\n\nEs un patrono perfecto para quien se siente ignorado o subestimado, para quien vive con problemas de salud o para quien piensa que su trabajo diario no importa. El hermano André muestra que la fidelidad en las cosas pequeñas, el buen humor y la confianza en la oración pueden cambiar el mundo.",
+      "image": {
+        "filename": "andre-bessette.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-andre-bessette/"
+        },
+        {
+          "name": "Saint Joseph's Oratory of Mount Royal",
+          "url": "https://www.saint-joseph.org/en/the-oratory/saint-brother-andre/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Bessette"
+        }
+      ]
+    },
+    {
+      "id": "toribio-romo",
+      "name": "Santo Toribio Romo",
+      "feastDay": "05-21",
+      "birthDate": "1900-04-16",
+      "deathDate": "1928-02-25",
+      "canonizationDate": "2000-05-21",
+      "country": "México",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "young",
+      "patronOf": [
+        "immigrants",
+        "persecuted Christians"
+      ],
+      "displayPatronOf": [
+        "inmigrantes",
+        "cristianos perseguidos"
+      ],
+      "tags": [
+        "martyr",
+        "priest",
+        "modern",
+        "Latin American"
+      ],
+      "displayTags": [
+        "mártir",
+        "sacerdote",
+        "moderno",
+        "latinoamericano"
+      ],
+      "affinities": [
+        "courage",
+        "faith",
+        "prayer",
+        "teaching",
+        "writing"
+      ],
+      "displayAffinities": [
+        "valentía",
+        "fe",
+        "oración",
+        "enseñanza",
+        "escritura"
+      ],
+      "quote": null,
+      "biography": "Toribio Romo González nació el 16 de abril de 1900 en Santa Ana de Guadalupe, un pequeño rancho cerca de Jalostotitlán, en Jalisco, México. Con apenas doce o trece años entró al seminario, y fue ordenado sacerdote el 23 de diciembre de 1922, con solo veintidós años, tan joven que necesitó un permiso especial. Como sacerdote se entregó a enseñar la fe a los pobres y a los trabajadores, y a celebrar la Eucaristía. También escribía; de joven escribió incluso una obra de teatro que advertía a los mexicanos sobre las dificultades y los peligros de dejar su tierra para irse al norte, a Estados Unidos.\n\nEn la década de 1920, el gobierno mexicano del presidente Plutarco Elías Calles persiguió duramente a la Iglesia: se cerraron templos, se prohibieron las misas públicas y los sacerdotes podían ser arrestados o asesinados. Durante esta época de la Guerra Cristera, el padre Toribio se negó a abandonar a su pueblo. Fue cambiando de escondite en escondite hasta establecerse en Agua Caliente, cerca del pueblo de Tequila, donde celebraba misa en secreto en una vieja destilería abandonada y visitaba a las familias por la noche, con la ayuda de su hermana María.\n\nEn la madrugada del 25 de febrero de 1928, después de desvelarse poniendo en orden los registros de la parroquia, unos soldados del gobierno lo encontraron dormido. Le dispararon y murió en los brazos de su hermana a los veintisiete años, mientras ella gritaba: '¡Valor, padre Toribio! ¡Cristo misericordioso, recíbelo! ¡Viva Cristo Rey!'. Fue canonizado por el papa Juan Pablo II el 21 de mayo de 2000, junto con otros mártires de la Guerra Cristera. Desde la década de 1970, muchos migrantes han contado historias de un joven amable que los ayudó en el desierto cerca de la frontera, y a quien después reconocieron como el padre Toribio; por eso es muy querido como patrono de los migrantes.",
+      "whyConfirmationSaint": "Santo Toribio Romo fue un sacerdote joven —no mucho mayor que un estudiante universitario— que eligió quedarse cerca de su pueblo aunque eso significara vivir escondido y arriesgar la vida. Su historia muestra que la verdadera valentía no consiste en no tener miedo, sino en amar a la gente lo suficiente como para quedarse.\n\nEs un patrono poderoso para las familias migrantes, para quien ha tenido que dejar su hogar o se siente extranjero en un lugar nuevo, y para los jóvenes latinos y mexicoamericanos que quieren un santo de sus propias raíces. Le recuerda a todo confirmando que vale la pena proteger y compartir la fe, incluso cuando es difícil.",
+      "image": {
+        "filename": "toribio-romo.jpg",
+        "attribution": "CC0, terri_bateman, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Vatican — Canonization Homily of Pope John Paul II (May 21, 2000)",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20000521_canonizations.html"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Toribio_Romo_Gonz%C3%A1lez"
+        },
+        {
+          "name": "Wikipedia — Saints of the Cristero War",
+          "url": "https://en.wikipedia.org/wiki/Saints_of_the_Cristero_War"
+        }
+      ]
+    },
+    {
+      "id": "elizabeth-of-hungary",
+      "name": "Santa Isabel de Hungría",
+      "feastDay": "11-17",
+      "birthDate": "1207-07-07",
+      "deathDate": "1231-11-17",
+      "canonizationDate": "1235-05-27",
+      "country": "Hungría",
+      "region": "Europe",
+      "gender": "female",
+      "lifeState": "married",
+      "ageCategory": "young",
+      "patronOf": [
+        "hospitals",
+        "nurses",
+        "widows",
+        "homeless people",
+        "charity"
+      ],
+      "displayPatronOf": [
+        "hospitales",
+        "enfermeras",
+        "viudas",
+        "personas sin hogar",
+        "caridad"
+      ],
+      "tags": [
+        "Franciscan",
+        "Third Order",
+        "married",
+        "mother",
+        "charitable",
+        "medieval",
+        "young"
+      ],
+      "displayTags": [
+        "franciscana",
+        "Tercera Orden",
+        "casada",
+        "madre",
+        "caritativa",
+        "medieval",
+        "joven"
+      ],
+      "affinities": [
+        "service",
+        "compassion",
+        "community service",
+        "charity",
+        "family"
+      ],
+      "displayAffinities": [
+        "servicio",
+        "compasión",
+        "servicio comunitario",
+        "caridad",
+        "familia"
+      ],
+      "quote": "¿Cómo podría llevar una corona de oro cuando el Señor lleva una corona de espinas, y la lleva por mí?",
+      "biography": "Isabel nació en 1207; era princesa, hija del rey Andrés II de Hungría. Como era costumbre con los hijos de la realeza, fue prometida en matrimonio desde pequeña y enviada a los cuatro años a crecer en la corte de Turingia, en Alemania. A los catorce años se casó con Luis, el joven gobernante de Turingia. Su matrimonio arreglado se convirtió en una verdadera historia de amor: Luis apoyaba su profunda fe y su generosidad, y tuvieron tres hijos.\n\nIsabel se sintió atraída por los ideales de san Francisco de Asís, que aún vivía cuando ella era niña. Vestía con sencillez, regalaba comida y dinero, y cuidaba personalmente a los enfermos y a los pobres. Durante una hambruna en 1226, mientras su esposo estaba fuera, repartió el grano de los almacenes reales y alimentó a cientos de personas cada día; también construyó un hospital cerca del castillo. Algunos miembros de la corte estaban furiosos porque 'desperdiciaba' la riqueza real, y surgieron leyendas sobre ella, como la famosa historia del pan para los pobres que se convirtió en rosas.\n\nEn 1227 Luis murió de una enfermedad cuando iba camino a las Cruzadas. Isabel, con apenas veinte años, quedó destrozada y pronto fue expulsada de la corte por la familia de su esposo. Veló por sus hijos, se hizo miembro de la Tercera Orden Franciscana y usó su dote para fundar un hospital en Marburgo, donde pasaba los días cuidando a los enfermos, limpiando y cocinando para los más pobres de los pobres. Agotada por el trabajo y la penitencia, murió el 17 de noviembre de 1231, con solo veinticuatro años. Fue canonizada apenas cuatro años después, en 1235.",
+      "whyConfirmationSaint": "Santa Isabel de Hungría lo tenía todo —realeza, riqueza, un esposo al que adoraba— y lo usó todo para amar a las personas que nadie más veía. Después perdió casi todo y siguió amando. Ella muestra que la santidad no consiste en tener una vida perfecta, sino en entregarse en la vida que uno tiene.\n\nEs una gran patrona para los jóvenes que hacen voluntariado, sirven en bancos de alimentos o sueñan con estudiar enfermería o trabajar en el área de la salud, y para quien ha sufrido una pérdida dolorosa. Vivió toda su vida de servicio antes de cumplir veinticinco años, demostrando que los jóvenes pueden cambiar el mundo desde ahora.",
+      "image": {
+        "filename": "elizabeth-of-hungary.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/05389a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-elizabeth-of-hungary/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elizabeth_of_Hungary"
+        }
+      ]
+    },
+    {
+      "id": "damien-of-molokai",
+      "name": "San Damián de Molokai",
+      "feastDay": "05-10",
+      "birthDate": "1840-01-03",
+      "deathDate": "1889-04-15",
+      "canonizationDate": "2009-10-11",
+      "country": "Bélgica",
+      "region": "Oceania",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "people with Hansen's disease",
+        "excluded people",
+        "the sick",
+        "Hawaii"
+      ],
+      "displayPatronOf": [
+        "personas con enfermedad de Hansen",
+        "personas excluidas",
+        "los enfermos",
+        "Hawái"
+      ],
+      "tags": [
+        "priest",
+        "missionary",
+        "modern",
+        "brave"
+      ],
+      "displayTags": [
+        "sacerdote",
+        "misionero",
+        "moderno",
+        "valiente"
+      ],
+      "affinities": [
+        "service",
+        "courage",
+        "compassion",
+        "work",
+        "craftsmanship"
+      ],
+      "displayAffinities": [
+        "servicio",
+        "valentía",
+        "compasión",
+        "trabajo",
+        "artesanía"
+      ],
+      "quote": "Me hago leproso con los leprosos para ganarlos a todos para Jesucristo.",
+      "biography": "Jozef De Veuster nació el 3 de enero de 1840 en Tremelo, Bélgica, el menor de siete hijos de una familia campesina flamenca. Dejó la escuela a los trece años para trabajar en la granja, pero a los dieciocho sintió el llamado a la vida religiosa y entró en la Congregación de los Sagrados Corazones de Jesús y de María, donde tomó el nombre de Damián. Al principio sus superiores pensaron que no tenía suficiente preparación para ser sacerdote, pero su hermano le enseñó latín. Cuando su hermano enfermó y no pudo ir de misión a Hawái, Damián pidió ir en su lugar. Llegó a Honolulu en marzo de 1864 y fue ordenado sacerdote allí dos meses después.\n\nEn esa época, la lepra (hoy llamada enfermedad de Hansen) se estaba propagando en Hawái, y el gobierno obligaba a las personas enfermas a vivir en un asentamiento aislado en Kalaupapa, en la isla de Molokai. Estaban separadas de sus familias, con poca atención médica, sin techo adecuado y sin esperanza. En 1873 el obispo pidió sacerdotes voluntarios, y Damián fue: llegó el 10 de mayo de 1873 y decidió quedarse para siempre.\n\nEl padre Damián se convirtió en sacerdote, enfermero, carpintero y amigo. Curaba heridas, construyó casas, una iglesia y orfanatos, cavaba tumbas y hacía ataúdes, y devolvió a los habitantes su dignidad y su fe. Comenzaba sus sermones diciendo 'Nosotros, los leprosos', y en 1884 descubrió que él mismo se había contagiado. Siguió trabajando, con la ayuda de santa Marianne Cope y otros, hasta que murió el 15 de abril de 1889, a los cuarenta y nueve años. Fue canonizado por el papa Benedicto XVI en 2009.",
+      "whyConfirmationSaint": "San Damián fue a donde nadie más quería ir y se quedó con personas que el mundo había desechado. No solo rezó por ellas desde lejos: vivió con ellas, trabajó con sus manos por ellas y al final compartió por completo su sufrimiento.\n\nEs un patrono poderoso para los jóvenes que se fijan en el compañero que está solo a la hora del almuerzo, para quienes se sienten atraídos por la medicina, las misiones o el servicio, y para quienes aman construir y reparar cosas. Damián muestra que la compasión significa acercarse a quienes sufren, no solo sentir lástima por ellos.",
+      "image": {
+        "filename": "damien-of-molokai.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-damien-de-veuster/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Father_Damien"
+        }
+      ]
+    },
+    {
+      "id": "charles-borromeo",
+      "name": "San Carlos Borromeo",
+      "feastDay": "11-04",
+      "birthDate": "1538-10-02",
+      "deathDate": "1584-11-03",
+      "canonizationDate": "1610-11-01",
+      "country": "Italia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "catechists",
+        "bishops",
+        "seminarians"
+      ],
+      "displayPatronOf": [
+        "catequistas",
+        "obispos",
+        "seminaristas"
+      ],
+      "tags": [
+        "bishop",
+        "reformer",
+        "catechesis",
+        "leader",
+        "Italian"
+      ],
+      "displayTags": [
+        "obispo",
+        "reformador",
+        "catequesis",
+        "líder",
+        "italiano"
+      ],
+      "affinities": [
+        "leadership",
+        "teaching",
+        "service",
+        "courage",
+        "prayer"
+      ],
+      "displayAffinities": [
+        "liderazgo",
+        "enseñanza",
+        "servicio",
+        "valentía",
+        "oración"
+      ],
+      "quote": "Asegúrate de predicar primero con tu manera de vivir.",
+      "biography": "Carlos Borromeo nació el 2 de octubre de 1538 en el castillo de Arona, junto al lago Mayor, en Italia, en una familia noble, rica y poderosa. Era un estudiante serio que tenía un problema del habla, pero se esforzó mucho y obtuvo un doctorado en derecho civil y canónico en la Universidad de Pavía. En 1559 su tío fue elegido papa con el nombre de Pío IV; llamó a Carlos a Roma y, cuando solo tenía veintiún años, lo nombró cardenal y le confió grandes responsabilidades en el gobierno de la Iglesia.\n\nCarlos pudo haber vivido una vida de lujo y privilegios, pero después de la muerte repentina de su hermano mayor en 1562 se entregó más profundamente a Dios y fue ordenado sacerdote. Tuvo un papel clave para llevar el Concilio de Trento a una conclusión exitosa y ayudó a preparar el Catecismo Romano. En 1564 fue nombrado arzobispo de Milán y pronto se trasladó allí: el primer arzobispo que residía en la ciudad en décadas. Fundó seminarios para formar bien a los sacerdotes, reformó al clero y la vida religiosa, y organizó la Cofradía de la Doctrina Cristiana para que niños y adultos pudieran aprender la fe. Sus reformas le ganaron enemigos: en 1569 un miembro de una orden religiosa corrupta le disparó mientras rezaba, pero sobrevivió.\n\nCuando la peste azotó Milán en 1576, muchos líderes huyeron, pero Carlos se quedó. Visitaba a los enfermos, organizaba la atención y daba de comer a miles de personas hambrientas cada día, endeudándose y regalando sus propias pertenencias para lograrlo. Agotado por el trabajo y la penitencia, murió el 3 de noviembre de 1584, con solo cuarenta y seis años. Fue canonizado en 1610 y sigue siendo un modelo de obispo que de verdad sirvió a su pueblo.",
+      "whyConfirmationSaint": "San Carlos Borromeo recibió poder y privilegios siendo muy joven, y en lugar de usarlos para sí mismo, los usó para servir, enseñar y reconstruir la Iglesia. Muestra que el liderazgo se trata de responsabilidad y servicio, no de estatus.\n\nEs un gran patrono para los jóvenes que son líderes naturales, miembros del consejo estudiantil, capitanes de equipo o futuros maestros y catequistas. Cuando llegó una crisis a su ciudad, se quedó mientras otros huían, y por eso es un modelo para quien quiere que sus acciones —no solo sus palabras— muestren lo que cree.",
+      "image": {
+        "filename": "charles-borromeo.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/03619a.htm"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-charles-borromeo/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_Borromeo"
+        }
+      ]
+    },
+    {
+      "id": "junipero-serra",
+      "name": "San Junípero Serra",
+      "feastDay": "07-01",
+      "birthDate": "1713-11-24",
+      "deathDate": "1784-08-28",
+      "canonizationDate": "2015-09-23",
+      "country": "España",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "missionaries",
+        "California",
+        "vocations",
+        "Hispanic Americans"
+      ],
+      "displayPatronOf": [
+        "los misioneros",
+        "California",
+        "las vocaciones",
+        "los hispanos en Estados Unidos"
+      ],
+      "tags": [
+        "Franciscan",
+        "missionary",
+        "priest",
+        "founder",
+        "Spanish"
+      ],
+      "displayTags": [
+        "franciscano",
+        "misionero",
+        "sacerdote",
+        "fundador",
+        "español"
+      ],
+      "affinities": [
+        "adventure",
+        "travel",
+        "hiking",
+        "leadership",
+        "perseverance",
+        "teaching"
+      ],
+      "displayAffinities": [
+        "aventura",
+        "viajes",
+        "senderismo",
+        "liderazgo",
+        "perseverancia",
+        "enseñanza"
+      ],
+      "quote": "Siempre adelante, nunca atrás.",
+      "biography": "Miguel José Serra nació el 24 de noviembre de 1713 en Petra, un pequeño pueblo agrícola de la isla de Mallorca, España. Entró con los franciscanos siendo adolescente y tomó el nombre de Junípero, en honor a uno de los compañeros más alegres y sencillos de San Francisco. Era brillante —obtuvo un doctorado y llegó a ser un respetado profesor de filosofía y teología en Palma—, pero a mediados de sus treinta años dejó su carrera académica para hacerse misionero en el Nuevo Mundo.\n\nEn 1749 navegó a México y, como acostumbraban los franciscanos, insistió en viajar a pie desde Veracruz hasta la Ciudad de México. En el camino se lastimó gravemente una pierna, posiblemente por la picadura de un insecto, y le dolió por el resto de su vida; aun así, recorrió a pie miles de kilómetros. Pasó unos nueve años sirviendo al pueblo pame en las abruptas montañas de la Sierra Gorda, y en 1769, a los 55 años, se unió a la expedición a la Alta California. El 16 de julio de 1769 fundó la Misión San Diego de Alcalá, la primera de las nueve misiones que estableció a lo largo de la costa de California.\n\nSerra bautizó a miles de personas, enseñó la fe y defendió a los habitantes de las misiones de los abusos de los soldados españoles, llegando incluso a viajar a la Ciudad de México para pedir su protección. Murió el 28 de agosto de 1784 en la Misión San Carlos Borromeo de Carmel. Fue beatificado en 1988 y canonizado por el papa Francisco el 23 de septiembre de 2015 en Washington, D.C., la primera canonización celebrada en territorio estadounidense. Su legado también es debatido, porque el sistema de misiones trajo gran sufrimiento a muchos pueblos nativos de California, y la Iglesia ha reconocido esa historia dolorosa al mismo tiempo que honra su santidad personal y su celo misionero.",
+      "whyConfirmationSaint": "San Junípero Serra pudo haberse quedado como un profesor cómodo y respetado, pero eligió una vida de aventura por Dios: cruzó un océano, caminó miles de kilómetros con una pierna lastimada y empezó de nuevo en una tierra completamente desconocida. Su lema, 'Siempre adelante, nunca atrás', es perfecto para cualquiera que esté dando el siguiente paso en su fe con la Confirmación.\n\nEs un buen patrono para quienes aman viajar, la naturaleza o el liderazgo, y para cualquiera que esté discerniendo a dónde lo llama Dios. Su historia también es honesta sobre el hecho de que los santos vivieron en tiempos complicados: seguir a Cristo significa actuar con valentía y generosidad, y también tener la humildad de respetar y proteger la dignidad de cada persona a la que sirves.",
+      "image": {
+        "filename": "junipero-serra.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-junipero-serra/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Junípero_Serra"
+        }
+      ]
+    },
+    {
+      "id": "valentine",
+      "name": "San Valentín",
+      "feastDay": "02-14",
+      "birthDate": "0199-01-01",
+      "deathDate": "0269-01-01",
+      "canonizationDate": null,
+      "country": "Italia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "engaged couples",
+        "married couples",
+        "epilepsy"
+      ],
+      "displayPatronOf": [
+        "parejas comprometidas",
+        "las parejas casadas",
+        "epilepsia"
+      ],
+      "tags": [
+        "martyr",
+        "early-church",
+        "priest",
+        "bishop"
+      ],
+      "displayTags": [
+        "mártir",
+        "Iglesia primitiva",
+        "sacerdote",
+        "obispo"
+      ],
+      "affinities": [
+        "courage",
+        "faith",
+        "family",
+        "friendship",
+        "compassion"
+      ],
+      "displayAffinities": [
+        "valentía",
+        "fe",
+        "familia",
+        "amistad",
+        "compasión"
+      ],
+      "quote": null,
+      "biography": "San Valentín es uno de los nombres más famosos del calendario, y sin embargo se sabe muy poco con certeza sobre su vida. Los registros antiguos mencionan al menos a dos mártires llamados Valentín que se recuerdan el 14 de febrero: un sacerdote de Roma y un obispo de Interamna (hoy Terni, Italia). Se dice que ambos fueron martirizados hacia el año 269 bajo el emperador Claudio II y sepultados junto a la Vía Flaminia, al norte de Roma. Muchos historiadores piensan que podrían ser en realidad dos tradiciones sobre el mismo hombre.\n\nSegún los relatos de su martirio, que se escribieron mucho después, Valentín fue arrestado por su fe y por ayudar a los cristianos perseguidos. Una historia cuenta que sanó a la hija ciega de su carcelero y llevó a toda la familia a Cristo; otra leyenda popular dice que casaba en secreto a parejas jóvenes cristianas. Estas historias no se pueden confirmar, pero la Iglesia siempre lo ha honrado como un verdadero mártir que dio su vida antes que negar a Jesús.\n\nLa relación entre San Valentín y el amor romántico no viene de la Iglesia primitiva: aparece por primera vez en los escritos del poeta inglés Geoffrey Chaucer en el siglo XIV, quien relacionó el 14 de febrero con las aves que eligen pareja. Como hay tan poca certeza histórica, su fiesta se retiró del Calendario Romano General en 1969, pero sigue en el Martirologio Romano y todavía se celebra en muchos lugares, y sus reliquias se veneran en Roma, en Terni y en otras partes.",
+      "whyConfirmationSaint": "Todo el mundo conoce el nombre de San Valentín por las tarjetas y los chocolates, pero el verdadero hombre detrás de la fiesta fue un cristiano que prefirió morir antes que renunciar a su fe. Nos recuerda que el amor verdadero no es solo un sentimiento: es estar dispuesto a darlo todo por Dios y por los demás, como lo hizo Jesús.\n\nEs un gran patrono para quien está pensando en la amistad, el noviazgo y algún día el matrimonio, y para cualquiera que quiera amar de manera fiel y valiente. Elegir a San Valentín en la Confirmación es una forma de decir que quieres que tu amor —por Dios, por tu familia y por tu futuro esposo o esposa— sea del tipo verdadero, el que se entrega por completo.",
+      "image": {
+        "filename": "valentine.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/15254a.htm"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saint_Valentine"
+        }
+      ]
+    },
+    {
+      "id": "john-vianney",
+      "name": "San Juan María Vianney",
+      "feastDay": "08-04",
+      "birthDate": "1786-05-08",
+      "deathDate": "1859-08-04",
+      "canonizationDate": "1925-05-31",
+      "country": "Francia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "parish priests",
+        "confessors",
+        "clergy"
+      ],
+      "displayPatronOf": [
+        "párrocos",
+        "confesores",
+        "el clero"
+      ],
+      "tags": [
+        "priest",
+        "humble",
+        "French",
+        "Eucharist",
+        "perseverance"
+      ],
+      "displayTags": [
+        "sacerdote",
+        "humilde",
+        "francés",
+        "Eucaristía",
+        "perseverancia"
+      ],
+      "affinities": [
+        "prayer",
+        "perseverance",
+        "studying",
+        "humility",
+        "Eucharistic adoration",
+        "forgiveness"
+      ],
+      "displayAffinities": [
+        "oración",
+        "perseverancia",
+        "estudio",
+        "humildad",
+        "adoración eucarística",
+        "perdón"
+      ],
+      "quote": "Hijos míos, su corazón es pequeño, pero la oración lo ensancha y lo hace capaz de amar a Dios.",
+      "biography": "Jean-Marie Vianney nació el 8 de mayo de 1786 en Dardilly, cerca de Lyon, Francia, en una familia de campesinos. Creció durante la Revolución francesa, cuando los sacerdotes eran perseguidos y la Misa tenía que celebrarse en secreto, así que hizo su Primera Comunión con las ventanas cerradas en una granja. Quería ser sacerdote, pero sus estudios se habían interrumpido y le costaban muchísimo, sobre todo el latín, e incluso reprobó sus exámenes del seminario.\n\nUn mentor paciente, el padre Balley, le dio clases y dio testimonio de su bondad, y finalmente fue ordenado en 1815. En 1818 lo enviaron a Ars, un pueblito de unas 230 personas donde la fe se había enfriado. Rezaba durante horas ante el Santísimo Sacramento, vivía casi sin nada, visitaba a cada familia y predicaba de manera sencilla y directa. Poco a poco el pueblo cambió, y luego gente de toda Francia empezó a venir a confesarse con él.\n\nAl final de su vida, decenas de miles de peregrinos viajaban cada año a Ars, y a menudo pasaba de once a dieciséis horas diarias en el confesionario, conocido por su don de leer los corazones. También fundó una casa para niñas huérfanas y pobres llamada La Providence. Murió el 4 de agosto de 1859, agotado por su trabajo. Fue canonizado por el papa Pío XI el 31 de mayo de 1925 y más tarde fue nombrado patrono de los párrocos.",
+      "whyConfirmationSaint": "San Juan María Vianney reprobó sus exámenes y era considerado uno de los estudiantes menos prometedores de su seminario, y llegó a ser uno de los sacerdotes más famosos de la historia. Si alguna vez te ha costado la escuela o has sentido que no eres lo bastante listo para algo, él es la prueba de que Dios mira tu corazón y tu fidelidad, no tus calificaciones.\n\nTambién es un gran patrono si quieres crecer en la oración o redescubrir el regalo de la confesión. Dedicó su vida a ayudar a la gente a experimentar la misericordia de Dios, y su ejemplo muestra que una persona sencilla, orante y constante puede cambiar a toda una comunidad.",
+      "image": {
+        "filename": "john-vianney.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-john-vianney/"
+        },
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/08326c.htm"
+        }
+      ]
+    },
+    {
+      "id": "lawrence-of-rome",
+      "name": "San Lorenzo",
+      "feastDay": "08-10",
+      "birthDate": "0225-01-01",
+      "deathDate": "0258-08-10",
+      "canonizationDate": null,
+      "country": "Italia",
+      "region": "Europe",
+      "gender": "male",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "deacons",
+        "cooks",
+        "the poor",
+        "comedians",
+        "librarians",
+        "Rome"
+      ],
+      "displayPatronOf": [
+        "diáconos",
+        "los cocineros",
+        "los pobres",
+        "comediantes",
+        "bibliotecarios",
+        "Roma"
+      ],
+      "tags": [
+        "martyr",
+        "deacon",
+        "early-church",
+        "brave",
+        "charitable"
+      ],
+      "displayTags": [
+        "mártir",
+        "diácono",
+        "Iglesia primitiva",
+        "valiente",
+        "caritativo"
+      ],
+      "affinities": [
+        "humor",
+        "cooking",
+        "service",
+        "courage",
+        "charity",
+        "community service"
+      ],
+      "displayAffinities": [
+        "humor",
+        "cocina",
+        "servicio",
+        "valentía",
+        "caridad",
+        "servicio comunitario"
+      ],
+      "quote": "¡Denme la vuelta, que de este lado ya estoy asado!",
+      "biography": "Lorenzo fue uno de los siete diáconos de la Iglesia de Roma en el siglo III, al servicio del papa Sixto II. Según la tradición, nació hacia el año 225 en España, posiblemente cerca de Huesca. Como diácono estaba a cargo de los bienes de la Iglesia y del cuidado de los pobres, las viudas y los huérfanos de Roma, una enorme responsabilidad en una ciudad donde los cristianos eran perseguidos con frecuencia.\n\nEn el año 258 el emperador Valeriano ordenó ejecutar al clero cristiano. El papa Sixto fue decapitado el 6 de agosto, y Lorenzo sabía que su turno se acercaba. Según San Ambrosio, el prefecto romano le exigió que entregara los tesoros de la Iglesia. Lorenzo pidió unos días, repartió rápidamente el dinero de la Iglesia entre los necesitados y luego se presentó ante el prefecto con una multitud de pobres, enfermos y personas con discapacidad, diciendo: 'Estos son los tesoros de la Iglesia'.\n\nLorenzo fue martirizado el 10 de agosto de 258. Una antigua tradición, recogida por San Ambrosio y el poeta Prudencio, dice que lo asaron en una parrilla y que bromeó con sus verdugos: '¡Denme la vuelta, que de este lado ya estoy asado!'. Algunos historiadores piensan que más probablemente fue decapitado, pero su valentía y su humor se volvieron legendarios. Es uno de los mártires más venerados de Roma, está sepultado en la Basílica de San Lorenzo Extramuros y su nombre se menciona en el Canon Romano de la Misa.",
+      "whyConfirmationSaint": "San Lorenzo tenía el tipo de valentía que le permitía bromear incluso bajo una presión inimaginable. Cuando las autoridades quisieron las riquezas de la Iglesia, les mostró a los pobres y dijo: 'Estos son los tesoros de la Iglesia', un recordatorio audaz de que lo que más le importa a Dios son las personas, no las cosas.\n\nEs el patrono perfecto para quien ama servir a los demás, cocinar para otros o hacerlos reír. Muestra que la fe y el humor van de la mano, y que un corazón alegre que pertenece a Dios puede enfrentar cualquier cosa.",
+      "image": {
+        "filename": "lawrence-of-rome.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-lawrence/"
+        },
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/09089a.htm"
+        }
+      ]
+    },
+    {
+      "id": "teresa-benedicta-of-the-cross",
+      "name": "Santa Teresa Benedicta de la Cruz (Edith Stein)",
+      "feastDay": "08-09",
+      "birthDate": "1891-10-12",
+      "deathDate": "1942-08-09",
+      "canonizationDate": "1998-10-11",
+      "country": "Alemania",
+      "region": "Europe",
+      "gender": "female",
+      "lifeState": "martyr",
+      "ageCategory": "adult",
+      "patronOf": [
+        "Europe",
+        "philosophers",
+        "converts",
+        "martyrs"
+      ],
+      "displayPatronOf": [
+        "Europa",
+        "filósofos",
+        "conversos",
+        "mártires"
+      ],
+      "tags": [
+        "martyr",
+        "Carmelite",
+        "convert",
+        "intellectual",
+        "modern",
+        "German"
+      ],
+      "displayTags": [
+        "mártir",
+        "carmelita",
+        "conversa",
+        "intelectual",
+        "moderna",
+        "alemana"
+      ],
+      "affinities": [
+        "philosophy",
+        "reading",
+        "writing",
+        "studying",
+        "teaching",
+        "courage"
+      ],
+      "displayAffinities": [
+        "filosofía",
+        "lectura",
+        "escritura",
+        "estudio",
+        "enseñanza",
+        "valentía"
+      ],
+      "quote": "No aceptes nada como verdad si le falta el amor. Y no aceptes nada como amor si le falta la verdad.",
+      "biography": "Edith Stein nació el 12 de octubre de 1891 —que ese año fue Yom Kipur— en Breslau, Alemania (hoy Wrocław, Polonia), la menor de once hermanos en una familia judía devota. Siendo adolescente dejó de rezar y se consideraba atea, pero tenía un deseo ardiente de encontrar la verdad. Fue una de las primeras mujeres en Alemania en obtener un doctorado en filosofía, bajo la guía del famoso filósofo Edmund Husserl, y durante la Primera Guerra Mundial se ofreció como voluntaria de enfermería en la Cruz Roja.\n\nSu búsqueda de la verdad la llevó a Cristo. En el verano de 1921 tomó la autobiografía de Santa Teresa de Ávila, la leyó en una sola noche y dijo: 'Esta es la verdad'. Fue bautizada como católica el 1 de enero de 1922. Durante años enseñó, escribió y dio conferencias por toda Europa, sobre todo acerca de la dignidad y la vocación de la mujer. Cuando los nazis llegaron al poder en 1933 perdió su puesto de profesora por ser judía, y escribió al papa Pío XI pidiéndole que denunciara la persecución de los judíos. Ese mismo año entró en el monasterio carmelita de Colonia y tomó el nombre de Teresa Benedicta de la Cruz.\n\nAl crecer la persecución, fue trasladada a un Carmelo en Echt, en los Países Bajos. Después de que los obispos holandeses condenaron públicamente la deportación de los judíos en 1942, los nazis respondieron arrestando a los católicos de origen judío. Edith y su hermana Rosa fueron detenidas el 2 de agosto de 1942; según los testigos, tomó a Rosa de la mano y le dijo: 'Ven, vamos por nuestro pueblo'. Fue asesinada en las cámaras de gas de Auschwitz el 9 de agosto de 1942. El papa Juan Pablo II la beatificó en 1987, la canonizó el 11 de octubre de 1998 y en 1999 la nombró copatrona de Europa.",
+      "whyConfirmationSaint": "Santa Teresa Benedicta de la Cruz —Edith Stein— fue una pensadora brillante que se hacía preguntas difíciles y no se conformaba con respuestas fáciles. Su búsqueda honesta de la verdad terminó llevándola a Jesús. Si eres alguien que cuestiona, duda o ama pensar a fondo, ella muestra que la fe y la razón no son enemigas: seguir la verdad hasta el final lleva a Dios.\n\nTambién es un testimonio poderoso de valentía y solidaridad. Permaneció unida a su pueblo judío hasta el final y ofreció su vida en el momento más oscuro del siglo XX. Es una patrona inspiradora para estudiantes, escritores, futuros maestros y cualquiera que quiera alzar la voz por la dignidad de los demás.",
+      "image": {
+        "filename": "teresa-benedicta-of-the-cross.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Vatican",
+          "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19981011_edith_stein_en.html"
+        },
+        {
+          "name": "Vatican — Canonization Homily",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/homilies/1998/documents/hf_jp-ii_hom_11101998_stein.html"
+        },
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-teresa-benedicta-of-the-cross/"
+        }
+      ]
+    },
+    {
+      "id": "martha-of-bethany",
+      "name": "Santa Marta",
+      "feastDay": "07-29",
+      "birthDate": "0001-01-01",
+      "deathDate": null,
+      "canonizationDate": null,
+      "country": "Israel",
+      "region": "Middle East",
+      "gender": "female",
+      "lifeState": "single",
+      "ageCategory": "adult",
+      "patronOf": [
+        "cooks",
+        "homemakers",
+        "hospitality workers"
+      ],
+      "displayPatronOf": [
+        "los cocineros",
+        "las amas de casa",
+        "los trabajadores de hostelería"
+      ],
+      "tags": [
+        "biblical",
+        "follower of Jesus",
+        "faithful",
+        "worker"
+      ],
+      "displayTags": [
+        "bíblica",
+        "seguidora de Jesús",
+        "fiel",
+        "trabajadora"
+      ],
+      "affinities": [
+        "cooking",
+        "hospitality",
+        "service",
+        "friendship",
+        "faith",
+        "community service"
+      ],
+      "displayAffinities": [
+        "cocina",
+        "hospitalidad",
+        "servicio",
+        "amistad",
+        "fe",
+        "servicio comunitario"
+      ],
+      "quote": "Sí, Señor, yo creo que tú eres el Mesías, el Hijo de Dios, el que tenía que venir al mundo.",
+      "biography": "Marta vivía en Betania, un pueblo a las afueras de Jerusalén, con su hermana María y su hermano Lázaro. Los Evangelios nos dicen que Jesús amaba a esta familia y que a menudo se quedaba en su casa: estaban entre sus amigos más cercanos. En el Evangelio de Lucas, Marta recibe a Jesús en su casa y se afana en servir, mientras María se sienta a los pies de Jesús a escucharlo. Cuando Marta se queja, Jesús le dice con cariño: 'Marta, Marta, andas inquieta y preocupada por muchas cosas, cuando una sola es necesaria'.\n\nEl momento más importante de Marta llega en el Evangelio de Juan. Cuando Lázaro enfermó y murió, Marta salió al encuentro de Jesús y le dijo con sinceridad: 'Señor, si hubieras estado aquí, mi hermano no habría muerto'. Jesús le respondió: 'Yo soy la resurrección y la vida', y Marta contestó con una de las mayores profesiones de fe de los Evangelios: 'Sí, Señor, yo creo que tú eres el Mesías, el Hijo de Dios'. Entonces Jesús resucitó a Lázaro. Más tarde, en una cena en Betania poco antes de la Pasión, Marta aparece de nuevo sirviendo.\n\nNo se sabe nada con certeza sobre el resto de su vida; una leyenda medieval dice que viajó al sur de Francia y domó a un dragón en Tarascón. Ha sido honrada como santa desde los primeros siglos de la Iglesia. En 2021 el papa Francisco añadió a su hermano y a su hermana a su fiesta, así que el 29 de julio se celebra ahora la memoria de los santos Marta, María y Lázaro.",
+      "whyConfirmationSaint": "Santa Marta es la santa de los que hacen las cosas: los que cocinan, organizan, se presentan a ayudar y se aseguran de que todos estén atendidos. Fue una amiga cercana de Jesús que no tenía miedo de ser sincera con él, incluso cuando estaba frustrada o de luto. Su historia muestra que puedes llevarle a Dios tus sentimientos reales y aun así confiar plenamente en él.\n\nTambién enseña una lección que toda persona ocupada necesita: servir es hermoso, pero tiene que nacer del tiempo que pasamos con Jesús. Si te gusta recibir a los demás, cocinar o ayudar en tu parroquia y tu comunidad, Santa Marta es una patrona que te entiende y que te recuerda mantener a Cristo en el centro.",
+      "image": {
+        "filename": "martha-of-bethany.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saints-martha-mary-and-lazarus/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martha"
+        }
+      ]
+    },
+    {
+      "id": "rita-of-cascia",
+      "name": "Santa Rita de Casia",
+      "feastDay": "05-22",
+      "birthDate": "1381-01-01",
+      "deathDate": "1457-05-22",
+      "canonizationDate": "1900-05-24",
+      "country": "Italia",
+      "region": "Europe",
+      "gender": "female",
+      "lifeState": "married",
+      "ageCategory": "adult",
+      "patronOf": [
+        "difficult marriages",
+        "abuse victims",
+        "lost causes",
+        "desperate situations",
+        "mothers",
+        "widows"
+      ],
+      "displayPatronOf": [
+        "matrimonios difíciles",
+        "víctimas de abuso",
+        "causas perdidas",
+        "situaciones desesperadas",
+        "madres",
+        "viudas"
+      ],
+      "tags": [
+        "married",
+        "mother",
+        "religious sister",
+        "peacemaker",
+        "forgiveness",
+        "stigmata"
+      ],
+      "displayTags": [
+        "casada",
+        "madre",
+        "religiosa",
+        "pacificadora",
+        "perdón",
+        "estigmas"
+      ],
+      "affinities": [
+        "forgiveness",
+        "reconciliation",
+        "prayer",
+        "perseverance",
+        "family",
+        "gardening"
+      ],
+      "displayAffinities": [
+        "perdón",
+        "reconciliación",
+        "oración",
+        "perseverancia",
+        "familia",
+        "jardinería"
+      ],
+      "quote": null,
+      "biography": "Rita nació hacia el año 1381 en Roccaporena, un pueblo de montaña cerca de Cascia (Casia), en el centro de Italia, hija de padres conocidos como pacificadores en su comunidad. De niña deseaba ser monja, pero sus padres arreglaron que se casara joven. Su esposo, Paolo Mancini, era según muchos relatos un hombre de mal carácter y duro, pero Rita respondió con paciencia, oración y bondad durante unos dieciocho años, y la tradición dice que poco a poco él cambió. Tuvieron dos hijos.\n\nLa región estaba dividida por violentas venganzas entre familias, y Paolo terminó siendo asesinado. Rita perdonó públicamente a los asesinos, pero sus hijos querían vengarse. Ella rezó para que no cometieran un asesinato y perdieran su alma; ambos murieron de enfermedad en el plazo de un año aproximadamente, reconciliados con Dios. Ya viuda y sin hijos, Rita pidió entrar al convento agustino de Santa María Magdalena en Cascia, pero la rechazaron, en parte por miedo a la enemistad entre las familias. Según la tradición, primero trabajó para lograr la paz entre las familias enfrentadas, y solo entonces fue aceptada.\n\nRita vivió como monja agustina unos cuarenta años, dedicada a la oración y la penitencia. Hacia 1442, mientras meditaba en la Pasión de Cristo, recibió en la frente una herida como la de una espina de su corona, que le duró hasta su muerte. Estando a punto de morir, pidió una rosa del jardín de su familia en pleno invierno, y allí encontraron una sola rosa en flor. Murió el 22 de mayo de 1457. Su cuerpo se venera en Cascia, y fue canonizada por el papa León XIII el 24 de mayo de 1900. Es famosa en todo el mundo como patrona de las causas 'imposibles'.",
+      "whyConfirmationSaint": "Santa Rita vivió cosas que mucha gente enfrenta hoy: una situación familiar difícil, violencia, dolor y rechazo. En lugar de amargarse, eligió el perdón una y otra vez, incluso hacia quienes mataron a su esposo. Muestra que la paz no empieza cuando los demás cambian, sino en un corazón que se niega a odiar.\n\nEs una patrona poderosa para quien está pasando por una situación difícil en casa, una relación rota o un problema que parece imposible. Elegir a Santa Rita en la Confirmación es una forma de confiar en que, con Dios, ninguna situación es desesperada y ningún corazón está fuera del alcance de la sanación.",
+      "image": {
+        "filename": "rita-of-cascia.jpg",
+        "attribution": "Dominio público, vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Franciscan Media",
+          "url": "https://www.franciscanmedia.org/saint-of-the-day/saint-rita-of-cascia/"
+        },
+        {
+          "name": "Catholic Encyclopedia",
+          "url": "https://www.newadvent.org/cathen/13064a.htm"
+        }
+      ]
+    },
+    {
+      "id": "fulton-sheen",
+      "name": "Beato Fulton J. Sheen",
+      "feastDay": "12-09",
+      "birthDate": "1895-05-08",
+      "deathDate": "1979-12-09",
+      "canonizationDate": null,
+      "country": "Estados Unidos",
+      "region": "Americas",
+      "gender": "male",
+      "lifeState": "religious",
+      "ageCategory": "adult",
+      "patronOf": [
+        "broadcasters",
+        "television",
+        "communications workers"
+      ],
+      "displayPatronOf": [
+        "comunicadores",
+        "televisión",
+        "trabajadores de comunicaciones"
+      ],
+      "tags": [
+        "blessed",
+        "bishop",
+        "media",
+        "modern",
+        "writer",
+        "American"
+      ],
+      "displayTags": [
+        "beato",
+        "obispo",
+        "medios",
+        "moderno",
+        "escritor",
+        "estadounidense"
+      ],
+      "affinities": [
+        "media",
+        "teaching",
+        "writing",
+        "humor",
+        "philosophy",
+        "Eucharistic adoration"
+      ],
+      "displayAffinities": [
+        "medios de comunicación",
+        "enseñanza",
+        "escritura",
+        "humor",
+        "filosofía",
+        "adoración eucarística"
+      ],
+      "quote": "No hay ni cien personas en Estados Unidos que odien a la Iglesia católica. Hay millones de personas que odian lo que equivocadamente creen que es la Iglesia católica.",
+      "biography": "Peter John Sheen nació el 8 de mayo de 1895 en El Paso, Illinois, y creció en Peoria; más tarde adoptó el apellido de soltera de su madre, Fulton. Fue ordenado sacerdote para la Diócesis de Peoria en 1919 y obtuvo un doctorado en filosofía en la Universidad de Lovaina, en Bélgica. El día de su ordenación prometió pasar una hora santa en oración ante el Santísimo Sacramento cada día, una promesa que cumplió por el resto de su vida.\n\nDurante décadas enseñó filosofía en la Universidad Católica de América y se hizo famoso como orador en el programa de radio 'The Catholic Hour'. En 1951 fue nombrado obispo auxiliar de Nueva York, y ese mismo año lanzó el programa de televisión 'Life Is Worth Living' ('Vale la pena vivir'), usando solo un pizarrón, su ingenio y su fe. Millones de estadounidenses de todos los orígenes lo veían cada semana, y en 1952 ganó un premio Emmy. También dirigió la Sociedad para la Propagación de la Fe, recaudando un enorme apoyo para las misiones, escribió decenas de libros, ayudó a muchas personas a entrar en la Iglesia y más tarde fue obispo de Rochester.\n\nMurió el 9 de diciembre de 1979 en su capilla privada de Nueva York, ante el Santísimo Sacramento. Fue declarado Venerable en 2012, y en 2019 se aprobó un milagro: la recuperación de un bebé, James Fulton Engstrom, que nació sin vida y estuvo sin pulso cerca de una hora antes de revivir. Fue beatificado el 24 de septiembre de 2026 en San Luis, Misuri, y su fiesta se fijó el 9 de diciembre, aniversario de su muerte. Como beato, se le celebra especialmente en la Diócesis de Peoria, donde está sepultado en la Catedral de Santa María, y en otros lugares que lo honran localmente.",
+      "whyConfirmationSaint": "El beato Fulton Sheen fue uno de los primeros grandes evangelizadores de la era de los medios: usó la tecnología más nueva de su tiempo, la televisión, para compartir el Evangelio con millones de personas, y lo hizo con humor, calidez y una claridad brillante. Si te gusta crear contenido, hablar en público o explicar grandes ideas, él muestra cómo esos dones pueden usarse para Dios.\n\nPero el secreto de su éxito no era la cámara, sino la hora que pasaba con Jesús en la Eucaristía todos los días. Es un gran patrono para quien quiera compartir su fe con valentía en el mundo digital de hoy sin dejar de estar arraigado en la oración.",
+      "image": {
+        "filename": "fulton-sheen.jpg",
+        "attribution": "Dominio público, Harris & Ewing (Biblioteca del Congreso), vía Wikimedia Commons"
+      },
+      "sources": [
+        {
+          "name": "Vatican News",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-03/fulton-sheen-to-be-beatified-in-st-louis-on-24-september.html"
+        },
+        {
+          "name": "Archbishop Fulton J. Sheen Foundation",
+          "url": "https://www.celebratesheen.com/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fulton_J._Sheen"
         }
       ]
     }

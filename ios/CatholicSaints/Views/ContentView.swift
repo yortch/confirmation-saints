@@ -25,11 +25,17 @@ struct ContentView: View {
                 }
                 .tag(2)
 
+            SaintCalendarView(viewModel: viewModel)
+                .tabItem {
+                    Label(AppStrings.localized("Calendar", language: language), systemImage: "calendar")
+                }
+                .tag(3)
+
             SettingsView(viewModel: viewModel)
                 .tabItem {
                     Label(AppStrings.localized("Settings", language: language), systemImage: "gearshape.fill")
                 }
-                .tag(3)
+                .tag(4)
         }
         .tint(.red)
         .onAppear {

@@ -33,12 +33,14 @@ import com.yortch.confirmationsaints.util.DateFormatting
 @Composable
 fun SaintRow(saint: Saint, modifier: Modifier = Modifier) {
     val language = LocalAppLanguage.current
-    val feastDay = DateFormatting.formatFeastDay(saint.feastDay, language)
+    val feastDay = saint.feastDay?.takeIf { it.isNotBlank() }?.let {
+        DateFormatting.formatFeastDay(it, language)
+    }
     val country = saint.country
 
     val accessibilityLabel = buildString {
         append(saint.name)
-        append(", ").append(feastDay)
+        if (feastDay != null) append(", ").append(feastDay)
         if (country != null) append(", ").append(country)
         if (saint.isYoung) append(", ").append(AppStrings.localized("Young Saint", language))
     }
@@ -54,19 +56,21 @@ fun SaintRow(saint: Saint, modifier: Modifier = Modifier) {
         Spacer(Modifier.width(12.dp))
         Column(Modifier.fillMaxWidth().weight(1f, fill = false), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(saint.name, style = MaterialTheme.typography.titleMedium)
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(
-                    Icons.Default.DateRange,
-                    contentDescription = null,
-                    modifier = Modifier.size(14.dp),
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.width(4.dp))
-                Text(
-                    feastDay,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
+            if (feastDay != null) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Default.DateRange,
+                        contentDescription = null,
+                        modifier = Modifier.size(14.dp),
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.width(4.dp))
+                    Text(
+                        feastDay,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
             }
             if (country != null) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
