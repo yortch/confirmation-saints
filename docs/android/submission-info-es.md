@@ -8,7 +8,7 @@ Metadatos de versión: `versionName` 1.2.0 / `versionCode` 7. Apunta a Android 1
 
 ## Novedades en la versión 1.2.0
 
-- Nueva pestaña **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
+- Nueva pestaña de **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
 - Los días con la fiesta de un santo se marcan con un pequeño punto; toca una fecha para ver esos santos justo debajo del calendario compacto.
 - Las fechas en español ahora muestran el día de la semana y el mes con mayúscula inicial (por ejemplo, "Miércoles, 8 de Julio de 2026").
 - 32 nuevos perfiles bilingües de santos, ampliando la biblioteca a 150 — entre ellos san Nicolás, san Francisco Javier, santa Bernardita, san Vicente de Paúl, san Jerónimo, san Francisco de Sales, san Damián de Molokai, san Junípero Serra, san Juan María Vianney, santa Rita de Casia, santa Marta, san Valentín, santo Toribio Romo, santo Toribio de Mogrovejo, el beato Ceferino Namuncurá y el beato Fulton Sheen.
@@ -17,7 +17,7 @@ Metadatos de versión: `versionName` 1.2.0 / `versionCode` 7. Apunta a Android 1
 ### Notas de la versión de Google Play (Español)
 
 ```
-• Nueva pestaña Calendario: encuentra santos por su día de fiesta.
+• Nueva pestaña de Calendario: encuentra santos por su día de fiesta.
 • 32 nuevos santos — ahora 150 en total, entre ellos san Nicolás, santa Bernardita, san Juan María Vianney, santa Rita y el beato Fulton Sheen.
 ```
 

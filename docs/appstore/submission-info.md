@@ -55,7 +55,7 @@ Onboarding copy has been cleaned up by removing an unimplemented Feast Day featu
 
 ---
 
-## 1. Screenshots (1284 × 2778px recommended for iPhone)
+## 1. Screenshots (iPhone 6.3" 1206 × 2622px required; 6.9" 1320 × 2868px in `6.9-inch/`)
 
 You'll need to capture these from the simulator. Here are the recommended screens:
 
@@ -78,7 +78,7 @@ Or use Cmd+S in the Simulator app.
 
 ## 2. Promotional Text (170 chars max)
 
-Find your Catholic Confirmation saint! Browse over 100 saints, filter by interest, age, region & more. Bilingual in English & Spanish. 100% offline & private.
+Find your Confirmation saint! Browse 150 saints, see who is celebrated each day on the new feast-day calendar, and filter by interest, age & region. Offline & private.
 
 ---
 
@@ -86,14 +86,18 @@ Find your Catholic Confirmation saint! Browse over 100 saints, filter by interes
 
 Preparing for Catholic Confirmation? Confirmation Saints helps you find and choose the perfect patron saint for your Confirmation journey.
 
-Browse over 100 Catholic saints with rich biographies, inspirational quotes, feast days, and beautiful images — all sourced from trusted Catholic resources including Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow, and the Catholic Encyclopedia.
+Browse 150 Catholic saints with rich biographies, inspirational quotes, feast days, and beautiful images — all sourced from trusted Catholic resources including Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow, and the Catholic Encyclopedia.
 
 FIND YOUR SAINT
 • Search by name, patron association, or country of origin
 • Filter by interest — sports, music, science, education, medicine & more
 • Discover young saints, married saints, religious, and martyrs
-• Explore by region: Europe, Americas, Africa, Asia, and Middle East
+• Explore by region: Europe, Americas, Africa, Asia, Middle East, and Oceania
 • Browse by historical era from the Early Church to contemporary saints
+
+FEAST-DAY CALENDAR
+• Browse the calendar month by month
+• Tap any date to see which saints are celebrated
 
 LEARN ABOUT CONFIRMATION
 • Understand what the Sacrament of Confirmation is
@@ -127,9 +131,9 @@ Optimized for iPhone and iPad with native SwiftUI design, VoiceOver accessibilit
 ## 4. Keywords (100 chars max, comma-separated)
 
 ```
-confirmation,saint,catholic,patron,sacrament,holy,spirit,choose,finder,saints,church,sponsor,name
+confirmation,saint,catholic,patron,sacrament,feast,spirit,choose,finder,saints,church,sponsor,name
 ```
-(97 characters)
+(98 characters)
 
 ---
 

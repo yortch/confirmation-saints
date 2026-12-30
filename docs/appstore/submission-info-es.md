@@ -4,7 +4,7 @@ Estas notas son solo para el lanzamiento de iOS/App Store. Las notas de Android/
 
 ## Novedades en iOS versión 1.2.0
 
-- Nueva pestaña **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
+- Nueva pestaña de **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
 - Los días con la fiesta de un santo se marcan con un pequeño punto; toca una fecha para ver esos santos justo debajo del calendario compacto.
 - Las fechas en español ahora muestran el día de la semana y el mes con mayúscula inicial (por ejemplo, "Miércoles, 8 de Julio de 2026").
 - 32 nuevos perfiles bilingües de santos, ampliando la biblioteca a 150 — entre ellos san Nicolás, san Francisco Javier, santa Bernardita, san Vicente de Paúl, san Jerónimo, san Francisco de Sales, san Damián de Molokai, san Junípero Serra, san Juan María Vianney, santa Rita de Casia, santa Marta, san Valentín, santo Toribio Romo, santo Toribio de Mogrovejo, el beato Ceferino Namuncurá y el beato Fulton Sheen.
@@ -13,7 +13,7 @@ Estas notas son solo para el lanzamiento de iOS/App Store. Las notas de Android/
 ### Notas de la versión para App Store Connect (español)
 
 ```
-• Nueva pestaña Calendario: encuentra santos por su día de fiesta.
+• Nueva pestaña de Calendario: encuentra santos por su día de fiesta.
 • 32 nuevos santos — ahora 150 en total, entre ellos san Nicolás, santa Bernardita, san Juan María Vianney, santa Rita y el beato Fulton Sheen.
 ```
 
@@ -55,7 +55,7 @@ El texto de introducción se limpió al quitar la mención de una función de d�
 
 ---
 
-## 1. Capturas de pantalla (se recomiendan 1284 × 2778 px para iPhone)
+## 1. Capturas de pantalla (iPhone 6.3" 1206 × 2622 px obligatorio; 6.9" 1320 × 2868 px en `6.9-inch/`)
 
 Deberás capturarlas desde el simulador. Estas son las pantallas recomendadas:
 
@@ -78,7 +78,7 @@ O usa Cmd+S en la app Simulator.
 
 ## 2. Texto promocional (máximo 170 caracteres)
 
-¡Encuentra tu santo de Confirmación católica! Explora más de 100 santos, filtra por interés, edad, región y más. Bilingüe en inglés y español. 100% offline y privada.
+¡Encuentra tu santo de Confirmación! Explora 150 santos, descubre quién se celebra cada día en el nuevo calendario de fiestas y filtra por interés, edad y región.
 
 ---
 
@@ -86,14 +86,18 @@ O usa Cmd+S en la app Simulator.
 
 ¿Te estás preparando para la Confirmación católica? Confirmation Saints te ayuda a encontrar y elegir el santo patrono perfecto para tu camino de Confirmación.
 
-Explora más de 100 santos católicos con biografías detalladas, citas inspiradoras, días de fiesta e imágenes hermosas, todo tomado de recursos católicos confiables, incluidos Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow y la Catholic Encyclopedia.
+Explora 150 santos católicos con biografías detalladas, citas inspiradoras, días de fiesta e imágenes hermosas, todo tomado de recursos católicos confiables, incluidos Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow y la Catholic Encyclopedia.
 
 ENCUENTRA TU SANTO
 • Busca por nombre, patronazgo o país de origen
 • Filtra por interés: deportes, música, ciencia, educación, medicina y más
 • Descubre santos jóvenes, santos casados, religiosos y mártires
-• Explora por región: Europa, Américas, África, Asia y Medio Oriente
+• Explora por región: Europa, Américas, África, Asia, Medio Oriente y Oceanía
 • Navega por época histórica, desde la Iglesia primitiva hasta santos contemporáneos
+
+CALENDARIO DE FIESTAS
+• Recorre el calendario mes a mes
+• Toca cualquier fecha para ver qué santos se celebran
 
 APRENDE SOBRE LA CONFIRMACIÓN
 • Comprende qué es el Sacramento de la Confirmación
@@ -127,9 +131,9 @@ Optimizada para iPhone y iPad con diseño nativo en SwiftUI, accesibilidad Voice
 ## 4. Palabras clave (máximo 100 caracteres, separadas por comas)
 
 ```
-confirmación,santo,católico,patrono,sacramento,espíritu,santos,iglesia,padrino,nombre,fe
+confirmación,santo,católico,patrono,sacramento,espíritu,santos,iglesia,padrino,nombre,fe,fiesta
 ```
-(88 caracteres)
+(95 caracteres)
 
 ---
 

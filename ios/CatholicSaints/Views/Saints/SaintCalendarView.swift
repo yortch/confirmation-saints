@@ -84,8 +84,7 @@ struct FeastDayCalendar: View {
                     }
                 } label: {
                     Label {
-                        Text(month.formatted(Date.FormatStyle(locale: locale, calendar: calendar, timeZone: calendar.timeZone)
-                            .month(.wide).year()).capitalized(with: locale))
+                        Text(monthTitle(for: month, locale: locale))
                     } icon: {
                         Image(systemName: "chevron.down")
                             .font(.caption2)
@@ -119,6 +118,12 @@ struct FeastDayCalendar: View {
                 }
             }
         }
+    }
+
+    private func monthTitle(for month: Date, locale: Locale) -> String {
+        let title = month.formatted(Date.FormatStyle(locale: locale, calendar: calendar, timeZone: calendar.timeZone)
+            .month(.wide).year())
+        return title.prefix(1).uppercased(with: locale) + title.dropFirst()
     }
 
     private func monthButton(_ step: Int, month: Date, next: Bool) -> some View {
