@@ -18,10 +18,7 @@ Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API
 
 ```
 • New Calendar tab: find saints by feast day.
-• Dots mark dates that have a saint's feast — tap a date to see who is celebrated.
-• Improved Spanish date formatting.
 • 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
-• New Oceania region in Explore.
 ```
 
 ---

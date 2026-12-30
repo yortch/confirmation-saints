@@ -18,10 +18,7 @@ Metadatos de versión: `versionName` 1.2.0 / `versionCode` 7. Apunta a Android 1
 
 ```
 • Nueva pestaña Calendario: encuentra santos por su día de fiesta.
-• Un punto marca las fechas con la fiesta de un santo; toca una fecha para ver a quién se celebra.
-• Mejor formato de fechas en español.
 • 32 nuevos santos — ahora 150 en total, entre ellos san Nicolás, santa Bernardita, san Juan María Vianney, santa Rita y el beato Fulton Sheen.
-• Nueva región Oceanía en Explorar.
 ```
 
 ---
