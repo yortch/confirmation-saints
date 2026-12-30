@@ -2,11 +2,28 @@
 
 These notes are Android-specific. Keep App Store/iOS submission copy in `docs/appstore/submission-info.md` so platform-only fixes do not accidentally appear in the wrong store listing. Spanish release notes live in `docs/android/submission-info-es.md`.
 
-## Android v1.1.1 Update Notes (pending — not yet uploaded)
+## Android v1.2.0 Update Notes (pending — not yet uploaded)
 
-This release prepares the v1.1.1 rollout on Google Play. Version metadata: `versionName` 1.1.1 / `versionCode` 6 (see "Version code note" below).
+Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API 36), satisfying Google Play's target API level requirement.
 
-## What's New in v1.1.1
+## What's New in v1.2.0
+
+- New **Calendar** tab: browse month by month and see which saints celebrate their feast on any date.
+- Days with a saint's feast are marked with a small dot; tap a date to see those saints directly below the compact calendar.
+- Spanish dates now capitalize the weekday and month (for example, "Miércoles, 8 de Julio de 2026").
+- 32 new bilingual saint profiles, bringing the library to 150 saints — including St. Nicholas, St. Francis Xavier, St. Bernadette, St. Vincent de Paul, St. Jerome, St. Francis de Sales, St. Damien of Molokai, St. Junípero Serra, St. John Vianney, St. Rita of Cascia, St. Martha, St. Valentine, St. Toribio Romo, St. Turibius of Mogrovejo, Bl. Zeferino Namuncurá, and Bl. Fulton Sheen.
+- New **Oceania** region in Explore, and saints from North and South America now appear under **Americas**.
+
+### Google Play Release Notes (English)
+
+```
+• New Calendar tab: find saints by feast day.
+• 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
+```
+
+---
+
+## What's New in v1.1.1 (previous release — live, versionCode 6)
 
 - Added a **Rate & Review** action in Settings (between "App Info" and "Onboarding"), using the Google Play In-App Review API with a Play Store fallback link, so users can rate the app without leaving it.
 - Corrected St. María Troncatti's profile: her portrait attribution now correctly credits the official FMA (Salesian Sisters) canonization logo and its authorized use, fixing a labeling issue from the prior release.
@@ -54,12 +71,12 @@ The Android app is built with native Kotlin and Jetpack Compose, supports Englis
 
 | Field | Value |
 |---|---|
-| Version name (pending) | `1.1.1` |
-| Version code (pending) | `6` (see "Version code note" above) |
-| Version name (current production) | `1.0.2` |
-| Version code (current production) | `3` |
+| Version name (pending) | `1.2.0` |
+| Version code (pending) | `7` |
+| Version name (current production) | `1.1.1` |
+| Version code (current production) | `6` |
 | Package | `com.yortch.confirmationsaints` |
 | Min SDK | API 26 |
 | Target SDK | API 36 (Android 16) |
 | Privacy | No data collected |
-| Release status | Production — 1.0.2 live on Google Play; 1.1.0 was prepared locally but never uploaded; 1.1.1 prepared locally, not yet uploaded |
+| Release status | Production — 1.1.1 live on Google Play; 1.2.0 prepared locally, not yet uploaded |

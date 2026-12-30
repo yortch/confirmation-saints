@@ -17,12 +17,14 @@ sealed interface Screen {
     @Serializable data object About : Screen
     @Serializable data object Explore : Screen
     @Serializable data object Saints : Screen
+    @Serializable data object Calendar : Screen
     @Serializable data object Settings : Screen
 
     // Start destinations inside each tab graph — the actual leaf screens.
     @Serializable data object AboutHome : Screen
     @Serializable data object ExploreHome : Screen
     @Serializable data object SaintsHome : Screen
+    @Serializable data object CalendarHome : Screen
     @Serializable data object SettingsHome : Screen
 
     // Detail destinations — pushed onto the CURRENT tab's back stack.

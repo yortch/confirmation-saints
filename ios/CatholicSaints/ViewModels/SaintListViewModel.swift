@@ -68,6 +68,14 @@ final class SaintListViewModel {
         return result.sorted { sortableName($0.name).localizedCaseInsensitiveCompare(sortableName($1.name)) == .orderedAscending }
     }
 
+    /// Feast days are stored as Gregorian MM-DD, independent of the selected year.
+    func saints(on date: Date, timeZone: TimeZone) -> [Saint] {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = timeZone
+        let feastDay = SaintDateFormatter.feastDayKey(date, calendar: calendar)
+        return saints.filter { $0.feastDay == feastDay }
+    }
+
     /// Saints matching a specific category value (for category browsing).
     func saints(forCategoryGroup groupId: String, valueId: String) -> [Saint] {
         saints.filter { saint in

@@ -2,11 +2,28 @@
 
 Estas notas son solo para el lanzamiento de Android/Google Play. Las notas de iOS/App Store se gestionan por separado en `docs/appstore/submission-info-es.md` porque las correcciones específicas de cada plataforma pueden ser diferentes. La versión en inglés de estas notas está en `docs/android/submission-info.md`.
 
-## Novedades en Android versión 1.1.1 (pendiente — aún no publicada)
+## Novedades en Android versión 1.2.0 (pendiente — aún no publicada)
 
-Esta versión prepara el lanzamiento de la 1.1.1 en Google Play. Metadatos de versión: `versionName` 1.1.1 / `versionCode` 6 (ver la nota de código de versión más abajo).
+Metadatos de versión: `versionName` 1.2.0 / `versionCode` 7. Apunta a Android 16 (API 36), cumpliendo el requisito de nivel de API objetivo de Google Play.
 
-## Novedades en la versión 1.1.1
+## Novedades en la versión 1.2.0
+
+- Nueva pestaña de **Calendario**: recorre el año mes a mes y descubre qué santos celebran su fiesta en cualquier fecha.
+- Los días con la fiesta de un santo se marcan con un pequeño punto; toca una fecha para ver esos santos justo debajo del calendario compacto.
+- Las fechas en español ahora muestran el día de la semana y el mes con mayúscula inicial (por ejemplo, "Miércoles, 8 de Julio de 2026").
+- 32 nuevos perfiles bilingües de santos, ampliando la biblioteca a 150 — entre ellos san Nicolás, san Francisco Javier, santa Bernardita, san Vicente de Paúl, san Jerónimo, san Francisco de Sales, san Damián de Molokai, san Junípero Serra, san Juan María Vianney, santa Rita de Casia, santa Marta, san Valentín, santo Toribio Romo, santo Toribio de Mogrovejo, el beato Ceferino Namuncurá y el beato Fulton Sheen.
+- Nueva región **Oceanía** en Explorar, y los santos de Norteamérica y Sudamérica ahora aparecen en **Américas**.
+
+### Notas de la versión de Google Play (Español)
+
+```
+• Nueva pestaña de Calendario: encuentra santos por su día de fiesta.
+• 32 nuevos santos — ahora 150 en total, entre ellos san Nicolás, santa Bernardita, san Juan María Vianney, santa Rita y el beato Fulton Sheen.
+```
+
+---
+
+## Novedades en la versión 1.1.1 (versión anterior — publicada, versionCode 6)
 
 - Se agregó la acción **Calificar y Reseñar** en Configuración (entre "Información de la app" e "Introducción"), usando la API de reseñas en la app de Google Play con un enlace de respaldo a Play Store, para calificar la app sin salir de ella.
 - Se corrigió el perfil de santa María Troncatti: la atribución de su retrato ahora acredita correctamente el logo oficial de canonización de las FMA (Hermanas Salesianas) y su uso autorizado, corrigiendo un error de etiquetado de la versión anterior.
@@ -38,12 +55,12 @@ La versión en producción actual en Google Play es `versionName` 1.0.2 / `versi
 
 | Campo | Valor |
 |---|---|
-| Nombre de versión (pendiente) | `1.1.1` |
-| Código de versión (pendiente) | `6` (ver la nota de código de versión en `submission-info.md`) |
-| Nombre de versión (producción actual) | `1.0.2` |
-| Código de versión (producción actual) | `3` |
+| Nombre de versión (pendiente) | `1.2.0` |
+| Código de versión (pendiente) | `7` |
+| Nombre de versión (producción actual) | `1.1.1` |
+| Código de versión (producción actual) | `6` |
 | Paquete | `com.yortch.confirmationsaints` |
 | SDK mínimo | API 26 |
 | SDK objetivo | API 36 (Android 16) |
 | Privacidad | No se recopilan datos |
-| Estado de lanzamiento | Producción — 1.0.2 activa en Google Play; la 1.1.0 se preparó localmente pero nunca se subió; la 1.1.1 está preparada localmente, aún no subida |
+| Estado de lanzamiento | Producción — 1.1.1 activa en Google Play; la 1.2.0 está preparada localmente, aún no subida |

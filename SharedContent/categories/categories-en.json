@@ -188,6 +188,10 @@
         {
           "id": "americas",
           "label": "Americas"
+        },
+        {
+          "id": "oceania",
+          "label": "Oceania"
         }
       ]
     },

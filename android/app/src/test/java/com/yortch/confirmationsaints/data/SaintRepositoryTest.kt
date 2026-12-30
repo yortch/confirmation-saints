@@ -19,7 +19,7 @@ import org.robolectric.RobolectricTestRunner
  * Contract under test (from docs/android-architecture.md §3.5 and the
  * "SharedContent/ is the Canonical Cross-Platform Data Source" decision):
  *  - Repository loads from `assets/saints-{en,es}.json`.
- *  - Both languages must expose the same 118 saint ids.
+ *  - Both languages must expose the same 150 saint ids.
  */
 @RunWith(RobolectricTestRunner::class)
 class SaintRepositoryTest {
@@ -47,11 +47,11 @@ class SaintRepositoryTest {
     }
 
     @Test
-    fun should_return_exactly_118_saints_for_each_language() {
+    fun should_return_exactly_150_saints_for_each_language() {
         val enSaints = repository.loadSaints(AppLanguage.EN)
         val esSaints = repository.loadSaints(AppLanguage.ES)
-        assertEquals("EN should have 118 saints", 118, enSaints.size)
-        assertEquals("ES should have 118 saints", 118, esSaints.size)
+        assertEquals("EN should have 150 saints", 150, enSaints.size)
+        assertEquals("ES should have 150 saints", 150, esSaints.size)
     }
 
     @Test

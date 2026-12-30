@@ -13,13 +13,13 @@ import kotlinx.serialization.Serializable
  *   language files.
  * - Display equivalents for localized rendering live in [displayPatronOf],
  *   [displayTags], [displayAffinities] (Spanish file only; may be null).
- * - [feastDay] is `"MM-DD"`. Formatting to "October 1" / "1 de octubre" is a UI concern.
+ * - [feastDay], when known, is `"MM-DD"`. Localized formatting is a UI concern.
  */
 @Serializable
 data class Saint(
     val id: String,
     val name: String,
-    val feastDay: String,
+    val feastDay: String? = null,
     val birthDate: String? = null,
     val deathDate: String? = null,
     val canonizationDate: String? = null,

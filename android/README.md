@@ -69,6 +69,10 @@ The canonical data source is [`../SharedContent/`](../SharedContent/). It is
 These generated files are gitignored; only `assets/README.md` is committed.
 Every build picks up the latest content automatically — no manual step.
 
+The **Calendar** tab opens on today's date. Choose another day to see every
+bundled saint whose feast falls on that month and day, regardless of year.
+The picker and results follow the in-app language and work offline.
+
 ## Project layout
 
 ```

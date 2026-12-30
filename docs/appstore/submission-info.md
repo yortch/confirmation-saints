@@ -2,7 +2,24 @@
 
 These notes are for the iOS/App Store release only. Android/Google Play notes are tracked separately in `docs/android/submission-info.md` because platform-specific fixes may differ.
 
-## What's New in iOS Version 1.1.1
+## What's New in iOS Version 1.2.0
+
+- New **Calendar** tab: browse month by month and see which saints celebrate their feast on any date.
+- Days with a saint's feast are marked with a small dot; tap a date to see those saints directly below the compact calendar.
+- Spanish dates now capitalize the weekday and month (for example, "Miércoles, 8 de Julio de 2026").
+- 32 new bilingual saint profiles, bringing the library to 150 saints — including St. Nicholas, St. Francis Xavier, St. Bernadette, St. Vincent de Paul, St. Jerome, St. Francis de Sales, St. Damien of Molokai, St. Junípero Serra, St. John Vianney, St. Rita of Cascia, St. Martha, St. Valentine, St. Toribio Romo, St. Turibius of Mogrovejo, Bl. Zeferino Namuncurá, and Bl. Fulton Sheen.
+- New **Oceania** region in Explore, and saints from North and South America now appear under **Americas**.
+
+### App Store Connect Release Notes (English)
+
+```
+• New Calendar tab: find saints by feast day.
+• 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
+```
+
+---
+
+## What's New in iOS Version 1.1.1 (previous release — build 16)
 
 - Added a **Rate & Review** action in Settings (between "App Info" and "Onboarding") that opens the App Store review page directly, so you can rate the app without leaving Settings.
 - Corrected St. María Troncatti's profile: her portrait attribution now correctly credits the official FMA (Salesian Sisters) canonization logo and its authorized use, fixing a labeling issue from the prior release.
@@ -38,7 +55,7 @@ Onboarding copy has been cleaned up by removing an unimplemented Feast Day featu
 
 ---
 
-## 1. Screenshots (1284 × 2778px recommended for iPhone)
+## 1. Screenshots (iPhone 6.3" 1206 × 2622px required; 6.9" 1320 × 2868px in `6.9-inch/`)
 
 You'll need to capture these from the simulator. Here are the recommended screens:
 
@@ -61,7 +78,7 @@ Or use Cmd+S in the Simulator app.
 
 ## 2. Promotional Text (170 chars max)
 
-Find your Catholic Confirmation saint! Browse over 100 saints, filter by interest, age, region & more. Bilingual in English & Spanish. 100% offline & private.
+Find your Confirmation saint! Browse 150 saints, see who is celebrated each day on the new feast-day calendar, and filter by interest, age & region. Offline & private.
 
 ---
 
@@ -69,14 +86,18 @@ Find your Catholic Confirmation saint! Browse over 100 saints, filter by interes
 
 Preparing for Catholic Confirmation? Confirmation Saints helps you find and choose the perfect patron saint for your Confirmation journey.
 
-Browse over 100 Catholic saints with rich biographies, inspirational quotes, feast days, and beautiful images — all sourced from trusted Catholic resources including Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow, and the Catholic Encyclopedia.
+Browse 150 Catholic saints with rich biographies, inspirational quotes, feast days, and beautiful images — all sourced from trusted Catholic resources including Loyola Press, FOCUS, Lifeteen, Ascension Press, Hallow, and the Catholic Encyclopedia.
 
 FIND YOUR SAINT
 • Search by name, patron association, or country of origin
 • Filter by interest — sports, music, science, education, medicine & more
 • Discover young saints, married saints, religious, and martyrs
-• Explore by region: Europe, Americas, Africa, Asia, and Middle East
+• Explore by region: Europe, Americas, Africa, Asia, Middle East, and Oceania
 • Browse by historical era from the Early Church to contemporary saints
+
+FEAST-DAY CALENDAR
+• Browse the calendar month by month
+• Tap any date to see which saints are celebrated
 
 LEARN ABOUT CONFIRMATION
 • Understand what the Sacrament of Confirmation is
@@ -110,9 +131,9 @@ Optimized for iPhone and iPad with native SwiftUI design, VoiceOver accessibilit
 ## 4. Keywords (100 chars max, comma-separated)
 
 ```
-confirmation,saint,catholic,patron,sacrament,holy,spirit,choose,finder,saints,church,sponsor,name
+confirmation,saint,catholic,patron,sacrament,feast,spirit,choose,finder,saints,church,sponsor,name
 ```
-(97 characters)
+(98 characters)
 
 ---
 
@@ -168,12 +189,12 @@ https://yortch.github.io/confirmation-saints/privacy-policy.html
 
 ### Version
 ```
-1.1.1
+1.2.0
 ```
 
 ### Build
 ```
-15
+17
 ```
 
 ### Bundle ID

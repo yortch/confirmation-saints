@@ -16,12 +16,13 @@ A SwiftUI iOS app (iPhone + iPad) that helps Catholic Confirmation candidates �
 - **Secondary:** Adults receiving Confirmation later in life
 - **Also useful for:** Catechists, youth ministers, RCIA leaders
 
-## 📱 Features (shipped in v1.0.0)
+## 📱 Features
 
 - **Welcome / Onboarding** — 4-page first-launch walkthrough (replayable from Settings)
 - **About Confirmation** — In-app explanation of the sacrament and patron-saint tradition
 - **Explore by Category** — Browse saints grouped by: *Patron Of*, *Interests & Affinities*, *Age*, *Region of Origin*, *Life State*, *Century / Era*, *Gender*
 - **Saints List with Search** — Diacritic-insensitive search across name, patronage, affinities, tags, and country (via shared `String+Diacritics` extension)
+- **Feast-Day Calendar** — Choose a date in the Calendar tab to see saints from the app’s collection who share that feast day, then tap a saint to learn more.
 - **Filter Chips** — Quick filters for region, life state, age category, gender, affinity
 - **Saint Detail** — Image + attribution, quote, "Why a Confirmation Saint?", biography, feast day, birth/death/canonization dates, patronage, tags, affinities, and source links
 - **Bilingual** — Full English and Spanish (UI strings + saint content). Language auto-detects from the system locale and is switchable from Settings.
@@ -73,7 +74,7 @@ confirmation-saints/
 - **Models** (`Models/Saint.swift`, `Models/Category.swift`) — `Codable`, `Sendable` structs
 - **ViewModel** (`ViewModels/SaintListViewModel.swift`) — `@Observable` (iOS 17 macro), `@MainActor`; owns loaded saints/categories/sections and all filter state; exposes `filteredSaints` and `saints(forCategoryGroup:valueId:)`
 - **Service** (`Services/SaintDataService.swift`) — singleton, `@MainActor`; loads per-language JSON from the bundled `SharedContent/` folder reference
-- **Views** — SwiftUI; entry is `CatholicSaintsApp` → `SplashView` overlay + (`WelcomeView` if first launch else `ContentView` with a 4-tab `TabView`: About / Explore / Saints / Settings)
+- **Views** — SwiftUI; entry is `CatholicSaintsApp` → `SplashView` overlay + (`WelcomeView` if first launch else `ContentView` with a 5-tab `TabView`: About / Explore / Saints / Calendar / Settings)
 - **State persistence** — `@AppStorage("appLanguage")`, `@AppStorage("hasSeenWelcome")`
 
 ### Localization Strategy (important — this changed)

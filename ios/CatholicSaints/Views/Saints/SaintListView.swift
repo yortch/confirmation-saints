@@ -91,7 +91,7 @@ struct SaintListView: View {
                     }
                 }
 
-                ForEach(["Europe", "Americas", "Africa", "Asia", "Middle East"], id: \.self) { region in
+                ForEach(["Europe", "Americas", "Africa", "Asia", "Middle East", "Oceania"], id: \.self) { region in
                     FilterChip(
                         title: AppStrings.localized(region, language: language),
                         systemImage: "globe",
