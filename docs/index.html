@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Confirmation Saints — Find Your Patron Saint</title>
-    <meta name="description" content="Discover and choose the perfect patron saint for your Catholic Confirmation. Browse over 100 saints by interest, region, and more.">
+    <meta name="description" content="Discover and choose the perfect patron saint for your Catholic Confirmation. Browse 150 saints by interest, region, feast day, and more.">
     <meta property="og:title" content="Confirmation Saints">
     <meta property="og:description" content="Find your patron saint for Catholic Confirmation. Available in English and Spanish.">
     <meta property="og:image" content="images/app-icon.png">
@@ -253,6 +253,7 @@
         .feature-icon.purple { background: #f4ecf7; }
         .feature-icon.orange { background: #fef5e7; }
         .feature-icon.teal { background: #e8f6f3; }
+        .feature-icon.gold { background: #fdf6e3; }
         .feature-card h3 {
             font-size: 1.15rem; font-weight: 700;
             margin-bottom: 8px;
@@ -277,52 +278,18 @@
         .phone-scroll::-webkit-scrollbar { display: none; }
         .phone-frame {
             flex: 0 0 auto;
-            width: 280px;
+            width: 260px;
+            margin: 0;
             scroll-snap-align: center;
         }
-        .phone-bezel {
-            background: #1a1a1a;
-            border-radius: 36px;
-            padding: 12px 12px 16px;
-            box-shadow: var(--shadow-lg), inset 0 0 0 2px rgba(255,255,255,0.1);
+        .phone-shot {
+            display: block;
+            width: 100%; height: auto;
+            border-radius: 32px;
+            border: 1px solid rgba(0,0,0,0.06);
+            box-shadow: var(--shadow-lg);
+            background: var(--light);
         }
-        .phone-notch {
-            width: 100px; height: 28px;
-            background: #1a1a1a;
-            border-radius: 0 0 16px 16px;
-            margin: 0 auto -14px;
-            position: relative; z-index: 2;
-        }
-        .phone-screen {
-            background: var(--white);
-            border-radius: 24px;
-            overflow: hidden;
-            aspect-ratio: 9/19.5;
-            display: flex;
-            flex-direction: column;
-        }
-        .screen-status {
-            padding: 14px 24px 8px;
-            display: flex; justify-content: space-between;
-            font-size: 0.7rem; font-weight: 600;
-        }
-        .screen-header {
-            padding: 4px 20px 12px;
-            font-size: 1.4rem; font-weight: 800;
-        }
-        .screen-content {
-            flex: 1;
-            padding: 0 16px;
-            overflow: hidden;
-        }
-        .screen-tab-bar {
-            display: flex; justify-content: space-around;
-            padding: 8px 0 6px;
-            border-top: 1px solid #eee;
-            font-size: 0.55rem; font-weight: 500;
-            color: var(--gray);
-        }
-        .screen-tab-bar .tab-active { color: var(--red); }
         .phone-label {
             text-align: center; margin-top: 16px;
             font-weight: 700; font-size: 0.95rem;
@@ -331,112 +298,6 @@
             text-align: center; color: var(--gray);
             font-size: 0.85rem;
         }
-
-        /* Mock screen elements */
-        .mock-search {
-            background: #f2f2f7; border-radius: 10px;
-            padding: 10px 14px; margin-bottom: 10px;
-            font-size: 0.75rem; color: #999;
-        }
-        .mock-chips {
-            display: flex; gap: 6px; overflow: hidden;
-            margin-bottom: 12px;
-        }
-        .mock-chip {
-            padding: 4px 10px;
-            border-radius: 100px;
-            font-size: 0.6rem; font-weight: 600;
-            white-space: nowrap;
-        }
-        .mock-chip.active { background: var(--red); color: white; }
-        .mock-chip.inactive { background: #f2f2f7; color: #666; }
-        .mock-saint-row {
-            display: flex; align-items: center; gap: 10px;
-            padding: 8px 0;
-            border-bottom: 1px solid #f2f2f7;
-        }
-        .mock-avatar {
-            width: 40px; height: 40px;
-            border-radius: 50%; object-fit: cover;
-            background: #f2f2f7;
-        }
-        .mock-saint-name { font-size: 0.8rem; font-weight: 600; }
-        .mock-saint-sub { font-size: 0.65rem; color: #999; }
-        .mock-detail-img {
-            width: 80px; height: 80px;
-            border-radius: 50%; object-fit: cover;
-            margin: 16px auto 8px; display: block;
-        }
-        .mock-detail-name {
-            text-align: center; font-size: 1rem; font-weight: 700;
-            margin-bottom: 4px;
-        }
-        .mock-detail-date {
-            text-align: center; font-size: 0.7rem; color: #999;
-            margin-bottom: 12px;
-        }
-        .mock-quote {
-            background: #fef5f5; border-radius: 10px;
-            padding: 10px; margin-bottom: 12px;
-            font-size: 0.65rem; font-style: italic;
-            text-align: center; color: #555;
-        }
-        .mock-section-title {
-            font-size: 0.75rem; font-weight: 700;
-            margin-bottom: 6px; display: flex;
-            align-items: center; gap: 4px;
-        }
-        .mock-text {
-            font-size: 0.65rem; color: #666;
-            line-height: 1.4; margin-bottom: 10px;
-        }
-        .mock-tag {
-            display: inline-block; padding: 3px 8px;
-            background: rgba(192,57,43,0.1);
-            border-radius: 100px;
-            font-size: 0.55rem; font-weight: 500;
-            margin: 2px;
-        }
-        .mock-grid {
-            display: grid; grid-template-columns: 1fr 1fr 1fr;
-            gap: 8px; margin-bottom: 12px;
-        }
-        .mock-grid-card {
-            background: #f8f9fa; border-radius: 10px;
-            padding: 12px; text-align: center;
-        }
-        .mock-grid-icon { font-size: 1.4rem; margin-bottom: 6px; }
-        .mock-grid-label { font-size: 0.55rem; color: #999; font-weight: 600; }
-        .mock-grid-value { font-size: 0.7rem; font-weight: 700; }
-        .mock-welcome-icon {
-            font-size: 3rem; text-align: center;
-            margin: 30px 0 12px;
-        }
-        .mock-welcome-title {
-            text-align: center; font-size: 1.1rem;
-            font-weight: 800; margin-bottom: 8px;
-            padding: 0 10px;
-        }
-        .mock-welcome-text {
-            text-align: center; font-size: 0.7rem;
-            color: #666; padding: 0 20px;
-            margin-bottom: 20px;
-        }
-        .mock-btn {
-            display: block; margin: 0 20px;
-            padding: 12px; text-align: center;
-            background: var(--red); color: white;
-            border-radius: 12px;
-            font-size: 0.8rem; font-weight: 700;
-        }
-        .mock-lang-row {
-            display: flex; justify-content: space-between;
-            align-items: center;
-            padding: 12px 0;
-            border-bottom: 1px solid #f2f2f7;
-        }
-        .mock-lang-label { font-size: 0.8rem; font-weight: 500; }
-        .mock-lang-check { color: var(--red); font-weight: 700; }
 
         /* ── Saints Gallery ── */
         .gallery {
@@ -526,8 +387,7 @@
             .nav-links { display: none; }
             .features-grid { grid-template-columns: 1fr; }
             .stats-grid { gap: 32px; }
-            .phone-frame { width: 240px; }
-            .mock-grid { grid-template-columns: 1fr 1fr; }
+            .phone-frame { width: 220px; }
         }
     </style>
 </head>
@@ -556,7 +416,7 @@
     <h1>Confirmation Saints</h1>
     <p class="tagline">Discover the perfect patron saint for your Catholic Confirmation journey. Browse, search, and explore — in English and Spanish.</p>
     <div class="hero-badges">
-        <span class="badge"><span class="emoji">⛪</span> Over 100 Saints</span>
+        <span class="badge"><span class="emoji">⛪</span> 150 Saints</span>
         <span class="badge"><span class="emoji">🌎</span> Bilingual EN/ES</span>
         <span class="badge"><span class="emoji">🔒</span> 100% Offline</span>
         <span class="badge"><span class="emoji">✨</span> No Ads</span>
@@ -591,12 +451,17 @@
         <div class="feature-card">
             <div class="feature-icon blue">🏷️</div>
             <h3>Filter & Explore</h3>
-            <p>Filter by young saints, gender, life state, and region. Explore categories like sports, music, science, and more.</p>
+            <p>Filter by young saints, gender, life state, and region — from the Americas and Europe to Africa, Asia, the Middle East, and Oceania. Explore categories like sports, music, science, and more.</p>
         </div>
         <div class="feature-card">
             <div class="feature-icon green">📖</div>
             <h3>Rich Biographies</h3>
             <p>Each saint includes a detailed biography, inspirational quote, feast day, and why they make a great confirmation saint.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon gold">📅</div>
+            <h3>Feast-Day Calendar</h3>
+            <p>Browse the calendar month by month and tap any date to see which saints are celebrated.</p>
         </div>
         <div class="feature-card">
             <div class="feature-icon purple">🌍</div>
@@ -622,186 +487,48 @@
     <p class="section-subtitle">Beautiful, intuitive design that makes exploring saints a joy.</p>
 
     <div class="phone-scroll">
-        <!-- Screen 1: Welcome -->
-        <div class="phone-frame">
-            <div class="phone-bezel">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <div class="screen-status"><span>9:41</span><span>📶 🔋</span></div>
-                    <div class="screen-content" style="display:flex;flex-direction:column;justify-content:center;">
-                        <div class="mock-welcome-icon">✝️</div>
-                        <div class="mock-welcome-title">Find Your Confirmation Saint</div>
-                        <div class="mock-welcome-text">Discover the perfect patron saint for your Catholic Confirmation journey.</div>
-                        <div class="mock-btn">Let's Go!</div>
-                    </div>
-                </div>
-            </div>
-            <p class="phone-label">Welcome</p>
-            <p class="phone-label-desc">Guided onboarding experience</p>
-        </div>
-
-        <!-- Screen 2: Saints List -->
-        <div class="phone-frame">
-            <div class="phone-bezel">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <div class="screen-status"><span>9:41</span><span>📶 🔋</span></div>
-                    <div class="screen-header">Saints</div>
-                    <div class="screen-content">
-                        <div class="mock-search">🔍 Name, interest, country...</div>
-                        <div class="mock-chips">
-                            <span class="mock-chip active">✨ Young</span>
-                            <span class="mock-chip inactive">♀ Female</span>
-                            <span class="mock-chip inactive">♂ Male</span>
-                            <span class="mock-chip inactive">🌍 Europe</span>
-                        </div>
-                        <div class="mock-saint-row">
-                            <img src="images/carlo-acutis.jpg" class="mock-avatar" alt="">
-                            <div><div class="mock-saint-name">St. Carlo Acutis</div><div class="mock-saint-sub">📅 October 12 · 🌍 Italy</div></div>
-                        </div>
-                        <div class="mock-saint-row">
-                            <img src="images/joan-of-arc.jpg" class="mock-avatar" alt="">
-                            <div><div class="mock-saint-name">St. Joan of Arc</div><div class="mock-saint-sub">📅 May 30 · 🌍 France</div></div>
-                        </div>
-                        <div class="mock-saint-row">
-                            <img src="images/therese-of-lisieux.jpg" class="mock-avatar" alt="">
-                            <div><div class="mock-saint-name">St. Thérèse of Lisieux</div><div class="mock-saint-sub">📅 October 1 · 🌍 France</div></div>
-                        </div>
-                        <div class="mock-saint-row">
-                            <img src="images/francis-of-assisi.jpg" class="mock-avatar" alt="">
-                            <div><div class="mock-saint-name">St. Francis of Assisi</div><div class="mock-saint-sub">📅 October 4 · 🌍 Italy</div></div>
-                        </div>
-                    </div>
-                    <div class="screen-tab-bar">
-                        <span>📖 About</span>
-                        <span>🔲 Explore</span>
-                        <span class="tab-active">👥 Saints</span>
-                        <span>⚙️ Settings</span>
-                    </div>
-                </div>
-            </div>
-            <p class="phone-label">Browse Saints</p>
-            <p class="phone-label-desc">Search, filter, and discover</p>
-        </div>
-
-        <!-- Screen 3: Saint Detail -->
-        <div class="phone-frame">
-            <div class="phone-bezel">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <div class="screen-status"><span>9:41</span><span>📶 🔋</span></div>
-                    <div class="screen-content">
-                        <img src="images/therese-of-lisieux.jpg" class="mock-detail-img" alt="">
-                        <div class="mock-detail-name">St. Thérèse of Lisieux</div>
-                        <div class="mock-detail-date">📅 October 1 · 🌍 France · Religious</div>
-                        <div class="mock-quote">"Miss no single opportunity of making some small sacrifice, here by a smiling look, there by a kindly word."</div>
-                        <div class="mock-section-title">❤️ Why Choose This Saint?</div>
-                        <div class="mock-text">Known as the "Little Flower," Thérèse showed that holiness doesn't require grand gestures...</div>
-                        <div class="mock-section-title">🛡️ Patron Of</div>
-                        <div>
-                            <span class="mock-tag">Missionaries</span>
-                            <span class="mock-tag">Florists</span>
-                            <span class="mock-tag">Pilots</span>
-                            <span class="mock-tag">France</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <p class="phone-label">Saint Detail</p>
-            <p class="phone-label-desc">Rich profiles with quotes & history</p>
-        </div>
-
-        <!-- Screen 4: Explore -->
-        <div class="phone-frame">
-            <div class="phone-bezel">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <div class="screen-status"><span>9:41</span><span>📶 🔋</span></div>
-                    <div class="screen-header">Explore</div>
-                    <div class="screen-content">
-                        <div class="mock-text" style="color:#333;font-size:0.75rem;margin-bottom:16px;">Browse, search, and discover the saint who will walk with you.</div>
-                        <div class="mock-grid">
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">👤</div>
-                                <div class="mock-grid-label">BY NAME</div>
-                            </div>
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">📅</div>
-                                <div class="mock-grid-label">FEAST DAY</div>
-                            </div>
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">⭐</div>
-                                <div class="mock-grid-label">INTEREST</div>
-                            </div>
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">🌍</div>
-                                <div class="mock-grid-label">COUNTRY</div>
-                            </div>
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">🏃</div>
-                                <div class="mock-grid-label">LIFE STAGE</div>
-                            </div>
-                            <div class="mock-grid-card">
-                                <div class="mock-grid-icon">✨</div>
-                                <div class="mock-grid-label">YOUNG</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="screen-tab-bar">
-                        <span>📖 About</span>
-                        <span class="tab-active">🔲 Explore</span>
-                        <span>👥 Saints</span>
-                        <span>⚙️ Settings</span>
-                    </div>
-                </div>
-            </div>
-            <p class="phone-label">Explore Categories</p>
-            <p class="phone-label-desc">Browse by name, interest, region</p>
-        </div>
-
-        <!-- Screen 5: Settings/Language -->
-        <div class="phone-frame">
-            <div class="phone-bezel">
-                <div class="phone-notch"></div>
-                <div class="phone-screen">
-                    <div class="screen-status"><span>9:41</span><span>📶 🔋</span></div>
-                    <div class="screen-header">Settings</div>
-                    <div class="screen-content">
-                        <div class="mock-section-title">🌐 Language</div>
-                        <div class="mock-lang-row">
-                            <span class="mock-lang-label">English</span>
-                            <span class="mock-lang-check">✓</span>
-                        </div>
-                        <div class="mock-lang-row">
-                            <span class="mock-lang-label">Español</span>
-                            <span></span>
-                        </div>
-                        <div class="mock-text" style="margin: 8px 0 20px;">Changing the language updates all saint content and app text.</div>
-                        <div class="mock-section-title">ℹ️ App Info</div>
-                        <div class="mock-lang-row">
-                            <span class="mock-lang-label">Version</span>
-                            <span class="mock-saint-sub">0.1.0</span>
-                        </div>
-                        <div class="mock-lang-row">
-                            <span class="mock-lang-label">Saints Included</span>
-                            <span class="mock-saint-sub">80</span>
-                        </div>
-                        <div class="mock-lang-row">
-                            <span class="mock-lang-label">Languages</span>
-                            <span class="mock-saint-sub">English, Spanish</span>
-                        </div>
-                    </div>
-                    <div class="screen-tab-bar">
-                        <span>📖 About</span>
-                        <span>🔲 Explore</span>
-                        <span>👥 Saints</span>
-                        <span class="tab-active">⚙️ Settings</span>
-                    </div>
-                </div>
-            </div>
-            <p class="phone-label">Settings</p>
-            <p class="phone-label-desc">Switch language, manage preferences</p>
-        </div>
+        <figure class="phone-frame">
+            <img src="images/screenshots/09-calendar.jpg" class="phone-shot" alt="Calendar tab showing December 2026 with feast days marked and the saints celebrated on December 27" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">Feast-Day Calendar</p>
+                <p class="phone-label-desc">Tap any date to see its saints</p>
+            </figcaption>
+        </figure>
+        <figure class="phone-frame">
+            <img src="images/screenshots/03-saints-list.jpg" class="phone-shot" alt="Saints tab with a search bar, filter chips such as Young Saints and Modern Day Saints, and an alphabetical list of saints" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">Browse Saints</p>
+                <p class="phone-label-desc">Search, filter, and discover</p>
+            </figcaption>
+        </figure>
+        <figure class="phone-frame">
+            <img src="images/screenshots/05-saint-detail.jpg" class="phone-shot" alt="Saint detail page for St. Carlo Acutis with his portrait, feast day, a quote, and why to choose him" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">Saint Detail</p>
+                <p class="phone-label-desc">Rich profiles with quotes &amp; history</p>
+            </figcaption>
+        </figure>
+        <figure class="phone-frame">
+            <img src="images/screenshots/04-explore.jpg" class="phone-shot" alt="Explore tab listing patronage categories such as Athletes and Sports, Students and Scholars, and Missionaries" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">Explore Categories</p>
+                <p class="phone-label-desc">Browse by patronage, interest, region</p>
+            </figcaption>
+        </figure>
+        <figure class="phone-frame">
+            <img src="images/screenshots/02-about.jpg" class="phone-shot" alt="About tab explaining what Confirmation is and what happens during the ceremony" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">About Confirmation</p>
+                <p class="phone-label-desc">Learn what the sacrament means</p>
+            </figcaption>
+        </figure>
+        <figure class="phone-frame">
+            <img src="images/screenshots/01-welcome.jpg" class="phone-shot" alt="Welcome screen with a red cross and the title Find Your Confirmation Saint" width="600" height="1304" loading="lazy" decoding="async">
+            <figcaption>
+                <p class="phone-label">Welcome</p>
+                <p class="phone-label-desc">Guided onboarding experience</p>
+            </figcaption>
+        </figure>
     </div>
 </section>
 
@@ -888,7 +615,7 @@
 <!-- Saints Gallery -->
 <section class="gallery">
     <h2 class="section-title">Meet the Saints</h2>
-    <p class="section-subtitle">Over 100 saints from across the world and throughout history</p>
+    <p class="section-subtitle">150 saints from across the world and throughout history</p>
     <div class="saints-strip" id="saints-strip">
         <div class="saint-card">
             <img src="images/francis-of-assisi.jpg" alt="St. Francis of Assisi">
@@ -968,7 +695,7 @@
 <section class="stats">
     <div class="stats-grid">
         <div class="stat">
-            <div class="stat-number">100+</div>
+            <div class="stat-number">150</div>
             <div class="stat-label">Saints</div>
         </div>
         <div class="stat">
@@ -976,12 +703,8 @@
             <div class="stat-label">Languages</div>
         </div>
         <div class="stat">
-            <div class="stat-number">5</div>
+            <div class="stat-number">6</div>
             <div class="stat-label">Regions</div>
-        </div>
-        <div class="stat">
-            <div class="stat-number">20</div>
-            <div class="stat-label">Young Saints</div>
         </div>
         <div class="stat">
             <div class="stat-number">0</div>
