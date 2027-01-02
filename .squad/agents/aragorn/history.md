@@ -155,3 +155,8 @@ Root cause was data: 27 saints had `sources` arrays that didn't match `sourceURL
 - Bumped `versionName` to 1.1.1 and `versionCode` to 6 in `android/app/build.gradle.kts`.
 - 46/46 unit tests pass; instrumentation tests compile; built and verified a signed upload-key AAB at `android/app/build/outputs/bundle/release/app-release.aab`.
 - Gandalf approved v1.1.1 release readiness. Play Console upload of the verified AAB remains a manual, credentialed step outside this batch.
+
+### 2026-12-31 — Play screenshots recaptured with Calendar tab (EN + ES)
+- Recaptured all 14 phone screenshots (`docs/android/phone-screenshot-{1..7}-*.png` + `-es`) at 1080×2160 via `adb shell wm size 1080x2160` on Medium_Phone_API_37.0; flattened to RGB with Pillow (Play rejects alpha and >2:1 ratio).
+- API 37 snapshot boot left `/sdcard` broken (ANR, "Transport endpoint is not connected"); cold boot with `-no-snapshot` fixed it.
+- API 37 SystemUI demo-mode mobile icon renders garbled ("3G !!!!"); use `network -e mobile hide` (wifi + battery only). Snooze stray notifications with `cmd notification snooze --for <ms> '<key>'` since `notifications -e visible false` doesn't hide them.

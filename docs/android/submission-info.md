@@ -2,7 +2,7 @@
 
 These notes are Android-specific. Keep App Store/iOS submission copy in `docs/appstore/submission-info.md` so platform-only fixes do not accidentally appear in the wrong store listing. Spanish release notes live in `docs/android/submission-info-es.md`.
 
-## Android v1.2.0 Update Notes (pending — not yet uploaded)
+## Android v1.2.0 Update Notes (ready to upload — awaiting upload key reset confirmation)
 
 Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API 36), satisfying Google Play's target API level requirement.
 
@@ -20,6 +20,23 @@ Version metadata: `versionName` 1.2.0 / `versionCode` 7. Targets Android 16 (API
 • New Calendar tab: find saints by feast day.
 • 32 new saints — now 150 in all, including St. Nicholas, St. Bernadette, St. John Vianney, St. Rita and Bl. Fulton Sheen.
 ```
+
+## Release Steps for v1.2.0
+
+1. **Confirm the upload key reset is complete.** Play Console → Confirmation Saints → Test and release → App integrity → App signing. The upload key certificate should match `~/Documents/confirmation-saints-keys/upload_certificate.pem` and no reset request should be pending. Bundles signed with the new key are rejected until the reset takes effect.
+2. **Check local signing config.** `android/keystore.properties` (gitignored) must point to `upload-keystore.jks` with alias `upload`; PKCS12 uses the same password for `storePassword` and `keyPassword`.
+3. **Build the signed bundle from the release tag:**
+   ```bash
+   git checkout v1.2.0
+   cd android
+   JAVA_HOME=$(/usr/libexec/java_home -v 17) ./gradlew --no-configuration-cache clean :app:bundleRelease
+   keytool -printcert -jarfile app/build/outputs/bundle/release/app-release.aab | grep -E 'SHA1|Owner'
+   git checkout develop
+   ```
+   Output: `android/app/build/outputs/bundle/release/app-release.aab`. The SHA-1 must match the new upload certificate.
+4. **Create the release.** Test and release → Production (or Internal testing first) → Create new release → upload the `.aab` → confirm Play shows **1.2.0 (7)** → release name `1.2.0 (7)` → paste the release notes below (English and Spanish) → Next → Save → Send for review. Optionally use a staged rollout.
+5. **Update the store listing** (Grow users → Store presence → Main store listing) with the short/full descriptions in "Store Listing Highlights", and replace the phone screenshots with `docs/android/phone-screenshot-1..7-*.png` (English) and `docs/android/es/phone-screenshot-1..7-*.png` (Spanish). All are 1080×2160 without alpha and show the Calendar tab.
+6. **After approval:** update the metadata table below to show 1.2.0 / 7 live in production.
 
 ---
 
@@ -55,15 +72,18 @@ The production release on Google Play is currently `versionName` 1.0.2 / `versio
 
 ### Short Description
 
-Find your Catholic Confirmation saint. Browse 100+ saints, search by interest, and use English or Spanish offline.
+```
+Find your Confirmation saint: 150 saints, feast-day calendar, English & Spanish.
+```
+(80 characters — Play's limit)
 
 ### Full Description
 
 Preparing for Catholic Confirmation? Confirmation Saints helps you find and choose the perfect patron saint for your Confirmation journey.
 
-Browse over 100 Catholic saints with biographies, inspirational quotes, feast days, patron associations, and beautiful images. Search by name or interest, explore categories, and learn why choosing a Confirmation name is a meaningful Catholic tradition.
+Browse 150 Catholic saints with biographies, inspirational quotes, feast days, patron associations, and beautiful images. Search by name or interest, explore categories by region (including Oceania), era and more, and use the new feast-day calendar to see which saints are celebrated on any date. Learn why choosing a Confirmation name is a meaningful Catholic tradition.
 
-The Android app is built with native Kotlin and Jetpack Compose, supports English and Spanish, and works completely offline. No accounts, ads, analytics, or tracking.
+Built natively for Android with Material Design, TalkBack accessibility, and dark theme. Supports English and Spanish and works completely offline. No accounts, ads, analytics, or tracking.
 
 ---
 
@@ -79,4 +99,4 @@ The Android app is built with native Kotlin and Jetpack Compose, supports Englis
 | Min SDK | API 26 |
 | Target SDK | API 36 (Android 16) |
 | Privacy | No data collected |
-| Release status | Production — 1.1.1 live on Google Play; 1.2.0 prepared locally, not yet uploaded |
+| Release status | Production — 1.1.1 live on Google Play; 1.2.0 tagged (`v1.2.0`) and ready to upload once the upload key reset is confirmed |
